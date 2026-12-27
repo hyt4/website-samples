@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>2 Sweet Desserts, Olean NY</title><meta name="description" content="Fresh baked desserts, bread and coffee at 113 North Union Street, Olean.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gluten:wght@800&family=DM+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--y:#ffdf2b;--v:#5a17c4}
+body{background:var(--y);color:#2a0b57;font-family:"DM Sans",sans-serif;font-size:1.18rem}
+h1,h2{font-family:Gluten,sans-serif;font-weight:800;line-height:.95}h1{font-size:clamp(3.8rem,10.6vw,8.8rem);color:var(--v)}h2{font-size:clamp(2.1rem,4.6vw,3.5rem)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:center;padding-top:2rem;padding-bottom:2.4rem}.hero p{font-size:1.3rem;margin-top:.8rem}#b{margin-top:1.1rem;background:var(--v);color:#fff;border:0;border-radius:99px;padding:.95rem 1.8rem;font:700 1.15rem "DM Sans",sans-serif;cursor:pointer}#say{min-height:3.2em}
+#ck{width:100%;cursor:pointer;touch-action:manipulation}.br{background:var(--v);color:#fff;padding:3.7rem 0}.br p{font-size:1.36rem;max-width:44ch;margin-top:.7rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:.6rem}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div><h1>2 Sweet Desserts</h1><p>Life is short, so eat dessert first. <b data-status></b>.</p><button id="b">Take a bite</button><p id="say" aria-live="polite">Or just tap the cookie wherever you like.</p></div>
+<svg id="ck" viewBox="0 0 600 600" role="img" aria-label="A giant chocolate chip cookie"><defs><mask id="m"><path d="M0 0h600v600H0z" fill="#fff"/><g id="bt" fill="#000"></g></mask></defs><g id="cr" fill="#c98a45"></g><g mask="url(#m)"><circle cx="300" cy="300" r="270" fill="#b97634"/><circle cx="300" cy="294" r="258" fill="#dda055"/><g id="ch"></g></g></svg></div></section>
+<section class="br"><div class="wrap"><h2>Baked on North Union Street</h2><p>Fresh desserts and bread, plus coffee, drinks and smoothies. Come in for one thing. Leave with a box.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[9,16],[9,16],[9,16],[9,14],[9,14]]'></table></div><div><h2>Find us</h2><p>113 North Union Street<br>Olean, NY 14760</p><a href="https://www.google.com/maps/search/?api=1&query=2+Sweet+Desserts+113+N+Union+St+Olean+NY">Get directions</a><a href="tel:+15854036150">Call 585-403-6150</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let q=11;const R=()=>(q=q*16807%2147483647)/2147483647;let h='';for(let i=0;i<30;i++){const a=i*2.4,r=Math.sqrt((i+.5)/30)*232,x=300+Math.cos(a)*r,y=294+Math.sin(a)*r,s=13+R()*13;h+=`<ellipse cx="${x}" cy="${y}" rx="${s}" ry="${s*.8}" fill="#4a2411" transform="rotate(${R()*180} ${x} ${y})"/>`}ch.innerHTML=h;
+const T=['Good start.','Nobody saw that.','Dinner can wait.','Still counts as breakfast.','You\'re not sharing, are you?','There\'s no going back now.','Just the good part left.'];let n=0,P=[];const G=[];for(let i=0;i<9;i++){const a=-.7+i*.698;G.push([300+Math.cos(a)*225,300+Math.sin(a)*225])}G.push([300,300]);
+function bite(x,y){if(n>=10){n=0;P=[];bt.innerHTML=cr.innerHTML='';say.textContent='Fresh cookie. Go on.';b.textContent='Take a bite';return}n++;P.push([x,y]);let s='';for(let k=0;k<7;k++){const a=k*.9;s+=`<circle cx="${x+Math.cos(a)*58}" cy="${y+Math.sin(a)*58}" r="40"/>`}bt.insertAdjacentHTML('beforeend',s+`<circle cx="${x}" cy="${y}" r="66"/>`);if(n==10){bt.innerHTML='<path d="M0 0h600v600H0z"/>';let c='';for(let k=0;k<26;k++)c+=`<circle cx="${130+R()*340}" cy="${200+R()*220}" r="${3+R()*8}"/>`;cr.innerHTML=c;say.textContent='Nothing but crumbs. Worth it.';b.textContent='Bake another'}else say.textContent=T[Math.min(n-1,6)]}
+b.onclick=()=>{const g=G.find(g=>!P.some(p=>Math.hypot(p[0]-g[0],p[1]-g[1])<70))||[300,300];bite(...g)};ck.onclick=e=>{const r=ck.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*600,y=(e.clientY-r.top)/r.height*600;bite(x,y)};</script></body></html>
