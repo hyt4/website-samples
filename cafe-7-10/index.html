@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Cafe 7-10, Erie PA</title><meta name="description" content="Coffee, brownies and cheesecake at 7 West 10th Street, downtown Erie.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Figtree:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--w:#5e0b2a;--h:#ffb48f}
+body{background:var(--h);color:#3d0419;font-family:Figtree,sans-serif;font-size:1.2rem}
+h1,h2{font-family:Shrikhand,serif;font-weight:400;line-height:1}h1{font-size:clamp(4rem,12vw,10rem);color:var(--w)}h2{font-size:clamp(2rem,4.4vw,3.3rem)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;padding-top:1.8rem;padding-bottom:2.6rem}.hero p{font-size:1.32rem;margin-top:.7rem}#tm{font:400 2.2rem Shrikhand,serif;display:block;margin-top:1.3rem}#say{min-height:3.1em;margin-top:.2rem!important}input{width:100%;max-width:460px;height:44px;accent-color:var(--w);cursor:pointer}
+#ck{width:100%;max-width:520px;margin:0 auto;display:block}.mn{background:var(--w);color:#fff;padding:3.6rem 0}.mn p{font-size:1.36rem;max-width:46ch;margin-top:.8rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:1rem}#ck{max-width:310px;grid-row:2}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div><h1>Cafe 7-10</h1><p>It's on 7 West 10th. It also opens at 7:10 most days. <b data-status></b>.</p><output id="tm" for="r">7:10 am</output><p id="say" aria-live="polite"></p><input id="r" type="range" min="430" max="1150" step="10" value="430" aria-label="Time of day"></div><svg id="ck" viewBox="0 0 500 500" role="img" aria-label="A coffee cup clock with spoons for hands"></svg></div></section>
+<section class="mn"><div class="wrap"><h2>Sweet, with a sensible side</h2><p>Brownies, cheesecake, snickerdoodles and peanut butter banana chocolate bread. Salads, wraps and smoothies too, for balance.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[8.5,19.16667],[7.16667,19.16667],[7.16667,19.16667],[7.16667,19.16667],[7.16667,19.16667]]'></table></div><div><h2>Find us</h2><p>7 West 10th Street<br>Erie, PA 16501</p><a href="https://www.google.com/maps/search/?api=1&query=Cafe+7-10+7+W+10th+St+Erie+PA">Get directions</a><a href="tel:+18145720985">Call 814-572-0985</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const sp=(l,w,c)=>`<path d="M250 ${250+34}V${250-l+w}" stroke="${c}" stroke-width="${w*.42}" stroke-linecap="round"/><ellipse cx="250" cy="${250-l+w}" rx="${w*.78}" ry="${w*1.25}" fill="${c}"/>`;let t='';for(let i=0;i<12;i++){const a=i*Math.PI/6;t+=`<circle cx="${250+Math.sin(a)*216}" cy="${250-Math.cos(a)*216}" r="${i%3?6:12}" fill="#5e0b2a"/>`}
+ck.innerHTML=`<circle cx="250" cy="250" r="244" fill="#fff"/>${t}<path d="M420 226h50q22 0 22 24t-22 24h-50z" fill="#ff5a3c"/><circle cx="250" cy="250" r="184" fill="#ff5a3c"/><circle cx="250" cy="250" r="164" fill="#4a2110"/><circle cx="250" cy="250" r="150" fill="#6b3218"/><g id="hh">${sp(104,25,'#ffe3b8')}</g><g id="mm">${sp(150,19,'#fff')}</g><circle cx="250" cy="250" r="13" fill="#5e0b2a"/>`;
+const T=[[430,'Coffee first. Everything else can wait.'],[540,'Peanut butter banana chocolate bread. It has fruit in it.'],[700,'A salad or a wrap. Very responsible.'],[800,'A brownie, to make up for the salad.'],[950,'Frappuccino o\'clock.'],[1060,'Cheesecake counts as dinner if you sit down.'],[1140,'7:10 again. You\'ve had a lovely day.']];const H=document.getElementById('hh'),M=document.getElementById('mm');
+r.oninput=()=>{const v=+r.value,h=Math.floor(v/60),m=v%60;H.setAttribute('transform',`rotate(${v/2} 250 250)`);M.setAttribute('transform',`rotate(${m*6} 250 250)`);tm.textContent=`${(h+11)%12+1}:${String(m).padStart(2,'0')} ${h<12?'am':'pm'}`;const s=T.filter(x=>x[0]<=v).pop()[1];if(say.textContent!=s)say.textContent=s};r.oninput();</script></body></html>

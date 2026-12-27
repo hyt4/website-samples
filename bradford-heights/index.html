@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Bradford Heights Delights, Auburn NY</title><meta name="description" content="Scratch-baked cookies and treats made in Auburn, New York.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sniglet:wght@800&family=Nunito+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--l:#d6ccff;--k:#371359}
+body{background:var(--l);color:var(--k);font-family:"Nunito Sans",sans-serif;font-size:1.2rem}
+h1,h2{font-family:Sniglet,sans-serif;font-weight:800;line-height:.98}h1{font-size:clamp(3rem,7.6vw,6.4rem)}h2{font-size:clamp(1.9rem,4vw,3rem)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:end;padding-top:2.2rem}.tx{align-self:center;padding-bottom:2rem}.hero p{font-size:1.32rem;margin-top:.9rem}#b{margin-top:1.1rem;background:var(--k);color:#fff;border:0;border-radius:14px;padding:.95rem 1.7rem;font:700 1.15rem "Nunito Sans",sans-serif;cursor:pointer}#say{min-height:3.1em}
+#tw{width:100%;display:block}.dl{background:#ef7d22;color:#2a0d00;padding:3.6rem 0}.dl p{font-size:1.36rem;max-width:44ch;margin-top:.8rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:0}.tx{padding-bottom:.4rem}#tw{max-width:420px;margin:0 auto}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div class="tx"><h1>Bradford Heights Delights</h1><p>Scratch-baked in Auburn, and better in a stack.</p><button id="b">Stack a pumpkin cookie</button><p id="say" aria-live="polite">How high can you go?</p></div><svg id="tw" viewBox="0 0 500 470" role="img" aria-label="A growing stack of frosted pumpkin cookies"><g id="cam"></g></svg></div></section>
+<section class="dl"><div class="wrap"><h2>Back to its roots</h2><p>Baked from scratch every day, frosted pumpkin cookies included. Call to see what's fresh and place an order.</p></div></section>
+<section class="wrap visit"><div><h2>Ordering</h2><p style="margin-top:1rem">Call ahead to ask what's baked today and to order.</p></div><div><h2>Where</h2><p>Auburn, New York<br>Call for pickup details</p><a href="tel:+13157048609">Call 315-704-8609</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const X=[0,16,-10,22,4,-20,10,28,-6,18,38,58],T=['Solid foundation.','Two is a snack.','Three is a serving, if nobody asks.','Now it\'s architecture.','Good view from up here.','Steady.','You can see Owasco Lake.','That lean is fine. Probably.','Don\'t breathe.','One more. What could happen?'];let n=1,busy=0;
+const ck=i=>{const y=412-i*46;return `<g class="c" transform="translate(${250+X[i]} ${y})"><ellipse cx="0" cy="14" rx="122" ry="25" fill="#b9551a"/><ellipse cx="0" cy="6" rx="122" ry="25" fill="#e98336"/><path d="M-104 0q10-26 104-26t104 26q-8 12-28 8-12 14-32 4-20 14-42 3-24 12-44-1-24 8-34-6-20 4-28-8z" fill="#fff6e6"/></g>`};
+function draw(){let h='<path d="M110 440h280l-24 26H134z" fill="#fff"/>';for(let i=0;i<n;i++)h+=ck(i);cam.innerHTML=h;cam.style.transition='transform .4s';cam.style.transform=`translateY(${Math.max(0,n-7)*46}px)`}draw();
+b.onclick=()=>{if(busy)return;const R=matchMedia('(prefers-reduced-motion:reduce)').matches;if(n<11){n++;draw();const c=cam.lastElementChild,t=c.getAttribute('transform');if(!R)c.animate([{transform:t.replace(/translate\((\S+) (\S+)\)/,(m,x,y)=>`translate(${x}px,${y-170}px)`)},{transform:t.replace(/translate\((\S+) (\S+)\)/,'translate($1px,$2px)')}],{duration:380,easing:'cubic-bezier(.4,0,.8,1)'});say.textContent=T[n-2];return}
+busy=1;say.textContent='And that\'s why they come in a box.';const cs=[...cam.querySelectorAll('.c')];cs.forEach((c,i)=>{const [x,y]=c.getAttribute('transform').match(/-?[\d.]+/g).map(Number);if(i)c.animate([{transform:`translate(${x}px,${y}px)`},{transform:`translate(${x+90+i*34}px,${y+120+i*70}px) rotate(${30+i*14}deg)`}],{duration:R?1:900,easing:'ease-in',fill:'forwards'})});setTimeout(()=>{n=1;draw();busy=0},R?50:1000)};</script></body></html>
