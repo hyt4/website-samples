@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Bertha's Diner, breakfast on Hertel Avenue in Buffalo</title>
+<meta name="description" content="A small 1950s-style diner at 1430 Hertel Avenue in North Buffalo. Breakfast from 7 am.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Cabin:wght@400;600;700&family=Nanum+Pen+Script&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--vinyl:#8fd3c8;--navy:#17264d;--cherry:#c0122d;--butter:#ffdf7e;--check:#e3f1dc;--rule:#8db98a}
+body{background:var(--vinyl);color:var(--navy);font-family:Cabin,sans-serif;font-size:1.125rem}
+h1,h2{font-family:Shrikhand,serif;font-weight:400;line-height:1.02}
+h2{font-size:clamp(2rem,5vw,3.2rem)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:3.5rem;align-items:center;padding:4rem 0 5rem}
+h1{font-size:clamp(3.4rem,9.5vw,7.6rem);color:var(--cherry);transform:rotate(-4deg);transform-origin:left;margin:1rem 0 2rem;text-shadow:3px 3px 0 #fff}
+.lede{font-size:1.35rem;max-width:30ch}
+.status{font-weight:700;margin-top:1.25rem}
+.btn{display:inline-block;background:var(--cherry);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1.4rem;border-radius:99px;margin:1.25rem .6rem 0 0}
+.btn.alt{background:var(--navy)}
+.check{background:var(--check);padding:1.5rem 1.5rem 2rem;transform:rotate(2deg);box-shadow:0 14px 0 -6px rgba(23,38,77,.22);clip-path:polygon(0 0,100% 0,100% 98%,96% 100%,92% 98%,88% 100%,84% 98%,80% 100%,76% 98%,72% 100%,68% 98%,64% 100%,60% 98%,56% 100%,52% 98%,48% 100%,44% 98%,40% 100%,36% 98%,32% 100%,28% 98%,24% 100%,20% 98%,16% 100%,12% 98%,8% 100%,4% 98%,0 100%)}
+.check h2{font-family:Cabin;font-weight:700;font-size:1.25rem;border-bottom:3px solid var(--navy);padding-bottom:.5rem}
+.check ol{min-height:17.5rem;background:repeating-linear-gradient(transparent 0 2.4rem,var(--rule) 2.4rem 2.5rem)}
+.check li{font:1.9rem/2.5rem "Nanum Pen Script",cursive;height:2.5rem;overflow:hidden;white-space:nowrap}
+.check p{font-size:1rem;margin-top:.9rem}
+.menu{background:var(--butter);padding:4.5rem 0}
+.menu .intro{max-width:46ch;margin:1rem 0 2rem}
+.dishes{display:grid;grid-template-columns:repeat(2,1fr);column-gap:3rem}
+.dishes button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:none;border:0;border-bottom:2px solid var(--navy);padding:1rem 0;text-align:left;font-size:1.3rem;font-weight:700}
+.dishes button::after{content:"Add";font-size:1rem;background:#fff;border-radius:99px;padding:.25rem .9rem;flex:none}
+.dishes button[aria-pressed=true]::after{content:"On your check";background:var(--cherry);color:#fff}
+.visit{padding:4.5rem 0 6rem;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}
+.visit h2{margin-bottom:1.25rem}
+.visit li{padding:.35rem 0}
+@media(max-width:800px){.hero,.visit{grid-template-columns:1fr;gap:2.5rem}.hero{padding:2.5rem 0 4rem}.dishes{grid-template-columns:1fr}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main>
+<section class="wrap hero">
+ <div>
+  <h1>Bertha's Diner</h1>
+  <p class="lede">Breakfast on Hertel Avenue, in a little diner that takes you back a few years.</p>
+  <p class="status" data-status></p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Bertha%27s+Diner+1430+Hertel+Ave+Buffalo+NY">Get directions</a><a class="btn alt" href="tel:+17168363100">Call 716-836-3100</a>
+ </div>
+ <div class="check" aria-live="polite">
+  <h2>Your guest check</h2>
+  <ol id="lines"></ol>
+  <p id="hint">Pick from the menu below, then show this at the counter.</p>
+ </div>
+</section>
+<section class="menu"><div class="wrap">
+ <h2>What people come in for</h2>
+ <p class="intro">Tap a plate to write it on your check. Seats are limited and mornings get busy, so it helps to know your order.</p>
+ <ul class="dishes" id="dishes">
+  <li><button aria-pressed="false">Corned beef hash</button></li>
+  <li><button aria-pressed="false">Eggs Benedict</button></li>
+  <li><button aria-pressed="false">Chicken and waffles</button></li>
+  <li><button aria-pressed="false">Pancakes</button></li>
+  <li><button aria-pressed="false">Breakfast burrito</button></li>
+  <li><button aria-pressed="false">French toast</button></li>
+  <li><button aria-pressed="false">Western omelet</button></li>
+  <li><button aria-pressed="false">Home fries</button></li>
+ </ul>
+</div></section>
+<section class="wrap visit">
+ <div><h2>Hours</h2><table class="hours" data-hours='[[7,13],[7,13],null,[7,13],[7,13],[7,13],[7,13]]'></table></div>
+ <div><h2>Before you come</h2><ul>
+  <li><strong>1430 Hertel Avenue</strong>, North Buffalo, near the North Park Theatre.</li>
+  <li>Bring cash. There's an ATM inside.</li>
+  <li>The room seats about 40, so come early on weekends.</li>
+  <li>The restroom is down a flight of stairs. Call ahead with any access questions.</li>
+ </ul></div>
+</section>
+</main>
+<script src="../shared/hours.js"></script>
+<script>
+const lines=document.getElementById('lines'),hint=document.getElementById('hint'),btns=[...document.querySelectorAll('#dishes button')];
+function draw(){const on=btns.filter(b=>b.getAttribute('aria-pressed')==='true');
+ lines.replaceChildren(...on.slice(0,7).map(b=>{const l=document.createElement('li');l.textContent=b.textContent;return l}));
+ hint.textContent=on.length?(on.length>7?'That is a full check. '+(on.length-7)+' more not shown.':'Show this at the counter when you order.'):'Pick from the menu below, then show this at the counter.'}
+btns.forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');draw()});
+btns[0].setAttribute('aria-pressed','true');draw();
+</script>
+</body></html>

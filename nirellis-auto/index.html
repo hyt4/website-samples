@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Nirelli's Auto Service & Collision, Main Street, Buffalo</title>
+<meta name="description" content="Family auto repair, collision work, tires and inspections at 1512 Main Street, Buffalo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75,700;75,800;100,400;100,600&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--blue:#123f8c;--sun:#ffc51f;--primer:#d3d7d9;--ink:#13203a}
+body{background:var(--primer);color:var(--ink);font-family:Saira,sans-serif;font-size:1.1rem}
+h1,h2{font-stretch:75%;font-weight:800;line-height:1}
+h1{font-size:clamp(2.8rem,7.5vw,6rem);max-width:15ch}
+h2{font-size:clamp(2rem,4.5vw,3.2rem)}
+header{background:var(--blue);color:#fff;padding:1.25rem 0 9rem}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:3rem}
+.name{font-stretch:75%;font-weight:700;font-size:1.5rem}
+.call{background:var(--sun);color:var(--ink);font-weight:600;text-decoration:none;padding:.7rem 1.2rem;border-radius:4px}
+header p.lede{font-size:1.25rem;max-width:44ch;margin-top:1.25rem}
+.bay{margin-top:-8rem}
+.bay svg{width:100%;overflow:visible}
+.spot{cursor:pointer}
+.spot circle{fill:var(--sun);stroke:var(--ink);stroke-width:4;transition:r .15s}
+.spot text{font:700 24px Saira,sans-serif;text-anchor:middle;fill:var(--ink)}
+.spot[aria-pressed=true] circle{fill:#fff;r:30px}
+.spot:focus-visible{outline:none}.spot:focus-visible circle{stroke:#fff;stroke-width:8}
+.info{display:grid;grid-template-columns:auto 1fr;gap:2.5rem;padding:2rem 0 5rem;align-items:start}
+.tabs{display:grid;gap:.25rem}
+.tabs button{background:none;border:0;text-align:left;padding:.55rem 1rem;border-left:6px solid transparent;font-weight:600}
+.tabs button[aria-pressed=true]{border-color:var(--blue);background:#fff}
+.panel{background:#fff;padding:2rem;min-height:15rem}
+.panel p{margin-top:.9rem;max-width:56ch}
+.req{background:var(--sun);padding:4.5rem 0}
+.req .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.req p{margin-top:1rem;max-width:42ch}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:600}
+input,textarea{font:inherit;padding:.7rem;border:2px solid var(--ink);border-radius:4px;background:#fff;width:100%}
+form button{background:var(--blue);color:#fff;border:0;border-radius:4px;padding:.9rem;font-weight:600}
+.visit{padding:4.5rem 0 5rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.visit h2{margin-bottom:1rem}
+@media(max-width:800px){.info,.req .wrap,.visit{grid-template-columns:1fr;gap:2rem}.tabs{grid-template-columns:1fr 1fr}.bay{margin-top:-7rem}header{padding-bottom:8rem}.spot circle{r:34px}.spot[aria-pressed=true] circle{r:40px}.spot text{font-size:32px}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<header><div class="wrap">
+ <div class="top"><span class="name">Nirelli's Auto Service & Collision</span><a class="call" href="tel:+17168845030">Call 716-884-5030</a></div>
+ <h1>Tell us what the car is doing.</h1>
+ <p class="lede">A family shop on Main Street for repairs, body work, tires and inspections. <span data-status></span>.</p>
+</div></header>
+<main>
+<section class="wrap bay" aria-label="Services by part of the car">
+ <svg viewBox="0 0 1100 400">
+  <ellipse cx="550" cy="362" rx="500" ry="16" fill="#9aa1a6"/>
+  <path fill="#c4202e" stroke="#13203a" stroke-width="6" stroke-linejoin="round" d="M60 300C48 240 62 205 120 192L285 172C345 105 400 70 500 66H640C735 68 790 112 842 168L985 190C1040 200 1056 240 1048 300Q1046 318 1020 318H92Q64 318 60 300z"/>
+  <path fill="#cfe5f2" stroke="#13203a" stroke-width="5" stroke-linejoin="round" d="M335 172C385 118 425 96 505 93H545V172zM572 93H636C705 95 750 125 790 172H572z"/>
+  <path fill="none" stroke="#13203a" stroke-width="4" d="M558 93V310M325 178C318 235 325 290 345 312M805 178V235M590 205H630M365 205H405"/>
+  <path fill="#fff3bf" stroke="#13203a" stroke-width="4" d="M1002 205 1036 222 1040 246 1006 240z"/><path fill="#8b0f1c" stroke="#13203a" stroke-width="4" d="M66 215 96 208 98 244 60 246z"/>
+  <g fill="#20242c" stroke="#13203a" stroke-width="5"><circle cx="245" cy="310" r="62"/><circle cx="865" cy="310" r="62"/></g>
+  <g fill="#c9ced2" stroke="#13203a" stroke-width="4"><circle cx="245" cy="310" r="32"/><circle cx="865" cy="310" r="32"/></g>
+  <g class="spot" data-k="engine" role="button" tabindex="0" aria-label="Engine and maintenance"><circle cx="930" cy="215" r="25"/><text x="930" y="223">1</text></g>
+  <g class="spot" data-k="tires" role="button" tabindex="0" aria-label="Tires"><circle cx="865" cy="310" r="25"/><text x="865" y="318">2</text></g>
+  <g class="spot" data-k="body" role="button" tabindex="0" aria-label="Collision and paint"><circle cx="450" cy="255" r="25"/><text x="450" y="263">3</text></g>
+  <g class="spot" data-k="inspect" role="button" tabindex="0" aria-label="Inspection"><circle cx="735" cy="140" r="25"/><text x="735" y="148">4</text></g>
+ </svg>
+ <div class="info"><div class="tabs" id="tabs">
+  <button data-k="engine">1. Under the hood</button><button data-k="tires">2. Tires</button><button data-k="body">3. Body and paint</button><button data-k="inspect">4. Inspection</button></div>
+  <div class="panel" aria-live="polite"><h2 id="pt"></h2><p id="pb"></p><p id="ps"></p></div></div>
+</section>
+<section class="req"><div class="wrap">
+ <div><h2>Can't get through by phone?</h2><p>It's a small shop and everyone may be under a car. Leave the details here and get a call back.</p></div>
+ <form id="f"><label>Your name<input name="n" autocomplete="name" required></label><label>Phone number<input name="p" type="tel" autocomplete="tel" required></label><label>Car and what it's doing<textarea name="m" rows="3" required></textarea></label><button>Request a call back</button><p id="done" role="status"></p></form>
+</div></section>
+<section class="wrap visit">
+ <div><h2>Hours</h2><table class="hours" data-hours='[null,[8,17],[8,17],[8,17],[8,17],[8,17],null]'></table></div>
+ <div><h2>Bring it in</h2><p>1512 Main Street<br>Buffalo, NY 14209</p><p style="margin-top:1rem"><a href="https://www.google.com/maps/search/?api=1&query=Nirelli%27s+Auto+Service+1512+Main+St+Buffalo+NY">Get directions</a></p></div>
+</section>
+</main>
+<script src="../shared/hours.js"></script>
+<script>
+const S={engine:['Under the hood','Oil changes, scheduled maintenance and general mechanical repairs.','Good to mention: any warning lights, when the noise happens, and the mileage.'],
+tires:['Tires','New tires, rotations and flat repairs. Winter tire storage is available, so the off-season set does not have to live in your garage.','Good to mention: the size printed on the sidewall, like 215/55R17.'],
+body:['Body and paint','Collision repair and paint work, from a parking lot scrape to a bigger hit.','Good to mention: whether an insurance claim is open, and if the car still drives.'],
+inspect:['Inspection','New York State vehicle inspections. Bring your registration.','Good to mention: the month on your windshield sticker and any dashboard lights that are on.']};
+const all=[...document.querySelectorAll('[data-k]')];
+function pick(k){all.forEach(e=>e.setAttribute('aria-pressed',e.dataset.k===k));pt.textContent=S[k][0];pb.textContent=S[k][1];ps.textContent=S[k][2]}
+all.forEach(e=>{e.onclick=()=>pick(e.dataset.k);if(e.matches('.spot'))e.onkeydown=v=>{if(v.key==='Enter'||v.key===' '){v.preventDefault();pick(e.dataset.k)}}});pick('engine');
+f.onsubmit=e=>{e.preventDefault();done.textContent='This is a sample, so nothing was sent. On a live site this goes straight to the shop.'};
+</script>
+</body></html>

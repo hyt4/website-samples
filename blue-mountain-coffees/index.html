@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Blue Mountain Coffees, beans and loose tea on Elmwood in Buffalo</title>
+<meta name="description" content="Coffee by the pound, ground how you brew it, and loose-leaf tea at 509 Elmwood Avenue, Buffalo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--ridge:#1d3b73;--mid:#5579b3;--far:#a9c0e0;--sky:#e4edf8;--leaf:#2c7350;--bean:#43271a}
+body{background:var(--sky);color:var(--ridge);font-family:"Hanken Grotesk",sans-serif;font-size:1.125rem}
+h1,h2{font-family:"Young Serif",serif;font-weight:400;line-height:1.08}
+h1{font-size:clamp(2.7rem,7vw,5.4rem);max-width:13ch}
+h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+.hero{padding-top:1.5rem;position:relative}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 2rem;font-weight:700;margin-bottom:4rem}
+.hero p.lede{font-size:1.3rem;max-width:38ch;margin:1.25rem 0 0}
+.hero svg{width:100%;margin-bottom:-2px;height:clamp(200px,48vw,640px);margin-top:clamp(-22rem,-24vw,-3rem)}.hero .wrap{position:relative;z-index:1}
+.grind{position:relative;background:var(--ridge);color:#fff;padding:3rem 0 5rem}
+.grind .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.grind p{max-width:44ch;margin:1rem 0 1.75rem}
+.brew{display:flex;flex-wrap:wrap;gap:.6rem}
+.brew button{background:none;border:2px solid var(--far);border-radius:6px;padding:.6rem 1rem;font-weight:600}
+.brew button[aria-pressed=true]{background:#fff;color:var(--ridge);border-color:#fff}
+#plate{display:block;width:100%;max-width:400px;margin:auto}
+#say{text-align:center;font-size:1.25rem;font-weight:700;margin:1.25rem auto 0;min-height:3.2em}
+.shelf{padding:5rem 0;display:grid;grid-template-columns:1.3fr 1fr;gap:4rem}
+.shelf p{margin-top:1rem;max-width:52ch}
+.tea{color:#1f5a3d}
+.visit{background:#fff;padding:5rem 0}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.visit h2{margin-bottom:1.25rem}
+.act{display:inline-block;margin:1.5rem 1.5rem 0 0;font-weight:700;text-underline-offset:.25em;text-decoration-thickness:2px}
+@media(max-width:800px){.grind .wrap,.shelf,.visit .wrap{grid-template-columns:1fr;gap:2.5rem}.top{margin-bottom:2.5rem}.hero svg{margin-top:1rem;height:200px}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div class="top"><span>Blue Mountain Coffees</span><span data-status></span></div>
+  <h1>Coffee by the pound, ground how you brew it.</h1>
+  <p class="lede">A neighborhood shop for fresh beans and loose-leaf tea, on Elmwood Avenue for more than 40 years.</p>
+ </div>
+ <svg viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+  <path fill="#c7d7ed" d="M0 300 200 262 420 285 600 215 700 150 790 170 930 20 1040 120 1110 85 1200 160V400H0z"/>
+  <path fill="#8dabd6" d="M0 325 180 290 380 318 560 275 720 235 820 260 1000 150 1200 250V400H0z"/>
+  <path fill="#5579b3" d="M0 335 180 280 340 335 520 260 700 335 880 275 1060 340 1200 300V400H0z"/>
+  <path fill="#1d3b73" d="M0 380 220 335 420 375 640 325 860 380 1020 345 1200 375V400H0z"/>
+ </svg>
+</section>
+<section class="grind"><div class="wrap">
+ <div>
+  <h2>How do you make coffee at home?</h2>
+  <p>Beans can be ground in the shop while you wait. Pick your brewer to see the grind to ask for.</p>
+  <div class="brew" id="brew">
+   <button data-s="9" data-t="coarse">French press</button><button data-s="6" data-t="medium-coarse">Chemex</button><button data-s="4.6" data-t="medium" aria-pressed="true">Drip machine</button><button data-s="3.6" data-t="medium-fine">Pour-over cone</button><button data-s="2.5" data-t="fine">Moka pot</button><button data-s="1.7" data-t="extra fine">Espresso</button>
+  </div>
+ </div>
+ <div><canvas id="plate" width="800" height="800" role="img" aria-label="Coffee grounds shown at the chosen grind size"></canvas><p id="say" aria-live="polite"></p></div>
+</div></section>
+<section class="wrap shelf">
+ <div><h2>On the coffee side</h2><p>Single origins, blends, dark roasts and water-process decaf, plus flavored coffees. Buy whole beans or have them ground, and ask what's fresh this week.</p></div>
+ <div class="tea"><h2>And the tea side</h2><p>Loose-leaf teas by weight. Pick up the printed tea list at the counter to see them all.</p></div>
+</section>
+<section class="visit"><div class="wrap">
+ <div><h2>Hours</h2><table class="hours" data-hours='[[8,14],null,[8,18],[8,18],[8,18],[8,18],[8,17]]'></table></div>
+ <div><h2>Find the shop</h2><p>509 Elmwood Avenue<br>Buffalo, NY 14222</p>
+ <a class="act" href="https://www.google.com/maps/search/?api=1&query=Blue+Mountain+Coffees+509+Elmwood+Ave+Buffalo+NY">Get directions</a><a class="act" href="tel:+17168835983">Call 716-883-5983</a></div>
+</div></section>
+</main>
+<script src="../shared/hours.js"></script>
+<script>
+const c=document.getElementById('plate'),x=c.getContext('2d'),say=document.getElementById('say'),bs=[...document.querySelectorAll('#brew button')];
+function draw(b){let seed=7;const r=()=>(seed=(seed*16807)%2147483647)/2147483647,s=+b.dataset.s*2.1;
+ x.clearRect(0,0,800,800);x.fillStyle='#fff';x.beginPath();x.arc(400,400,395,0,7);x.fill();x.save();x.beginPath();x.arc(400,400,330,0,7);x.clip();x.fillStyle='#2e1a10';x.fillRect(0,0,800,800);
+ const n=Math.min(42000,900000/(s*s));const tone=['#43271a','#5a3724','#6d4630','#331c11','#805640'];
+ for(let i=0;i<n;i++){const px=60+r()*680,py=60+r()*680,q=s*(.6+r()*.8);x.fillStyle=tone[r()*5|0];x.beginPath();for(let k=0;k<5;k++){const a=k*1.257+r()*.7;x.lineTo(px+Math.cos(a)*q,py+Math.sin(a)*q)}x.fill()}
+ x.restore();bs.forEach(o=>o.setAttribute('aria-pressed',o===b));say.textContent='For your '+b.textContent.toLowerCase().replace('french','French').replace('chemex','Chemex')+', ask for '+b.dataset.t+'.'}
+bs.forEach(b=>b.onclick=()=>draw(b));draw(bs[2]);
+</script>
+</body></html>

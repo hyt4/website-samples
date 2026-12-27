@@ -1,0 +1,18 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;line-height:1.55}
+h1,h2,h3,p,ul,ol,dl,dd,table,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.concept{background:#fff;color:#222;font:14px/1.4 system-ui,sans-serif;padding:.6rem 1.25rem;text-align:center;border-bottom:1px solid #ccc}
+.hours{border-collapse:collapse;width:100%;max-width:24rem;font-variant-numeric:tabular-nums}
+.hours th{text-align:left;font-weight:inherit}
+.hours td{text-align:right}
+.hours th,.hours td{padding:.4rem 0}
+.hours .today{font-weight:700}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
