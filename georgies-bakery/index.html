@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Georgie's Bakery & Cafe, Rochester NY</title><meta name="description" content="Pressed Cubanos, fresh bread and Puerto Rican cooking at 857 South Clinton Avenue, Rochester.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Karla:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--y:#ffc629;--g:#7a1531}
+body{background:var(--y);color:#3b1210;font-family:Karla,sans-serif;font-size:1.2rem}
+h1,h2{font-family:"Titan One",sans-serif;font-weight:400;line-height:1}h1{font-size:clamp(3.4rem,12vw,9.5rem);color:var(--g)}h2{font-size:clamp(1.8rem,3.8vw,2.9rem);color:var(--g)}
+.hero{padding:2rem 0 0;text-align:center}.hero p{margin-top:.6rem;font-size:1.3rem}
+.press{background:var(--g);color:#fff;border:0;border-radius:99px;padding:.8rem 1.8rem;font-weight:700;margin-top:1.1rem;cursor:pointer}
+.hero svg{width:min(820px,100%);margin:0 auto}
+#lid{transition:transform .7s cubic-bezier(.5,0,.3,1.3);transform-origin:120px 250px;transform:rotate(-24deg)}.shut #lid{transform:none}
+#sub{transition:transform .5s .2s;transform-origin:410px 330px}.shut #sub{transform:scale(1.05,.6)}
+#ch path{transition:transform .6s .5s;transform:scaleY(.2);transform-origin:0 292px}.shut #ch path{transform:none}
+.wk{background:#fff;padding:3.8rem 0}.wk dl{margin-top:1.4rem;display:grid;grid-template-columns:auto 1fr;gap:1rem 2rem;font-size:1.25rem}.wk dt{font-weight:700;color:var(--g)}.wk dd{margin:0;max-width:44ch}
+@media(max-width:600px){.wk dl{grid-template-columns:1fr;gap:.2rem}.wk dd{margin-bottom:1rem}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Georgie's</h1><p id="say" aria-live="polite">Roast pork, ham and melted cheese on bread baked here.</p><button class="press" id="b">Press the Cubano</button>
+<svg id="s" viewBox="0 -85 820 470" role="img" aria-label="A Cuban sandwich in a press"><g id="sub"><path d="M190 292q0-62 70-62h300q70 0 70 62z" fill="#d98b36"/><path d="M200 330q-10-22 6-24h408q16 2 6 24z" fill="#d98b36"/><path d="M186 292h448v8H186z" fill="#ffe27a"/><path d="M194 299h432v8H194z" fill="#ee8f8f"/><path d="M194 284h432v9H194z" fill="#b86b45"/></g><g id="ch" fill="#ffe27a"><path d="M250 292h34v34q-17 16-34 0z"/><path d="M400 292h26v46q-13 12-26 0z"/><path d="M530 292h40v28q-20 16-40 0z"/></g><path d="M96 330h628v36q0 14-14 14H110q-14 0-14-14z" fill="#2c2f36"/><g id="lid"><path d="M110 226h600q14 0 14 14v24H96v-24q0-14 14-14z" fill="#2c2f36"/><path d="M640 226v-34q0-14 14-14h110v26h-96v22z" fill="#7a1531"/><path d="M150 264v10M230 264v10M310 264v10M390 264v10M470 264v10M550 264v10M630 264v10" stroke="#2c2f36" stroke-width="16"/></g><circle cx="110" cy="290" r="20" fill="#7a1531"/></svg></div></section>
+<section class="wk"><div class="wrap"><h2>Three days, all good</h2><dl><dt>Every day we're open</dt><dd>Cubanos until they sell out, chicken and beef empanadas, breads, pastelillos and quesitos.</dd><dt>Friday</dt><dd>Fish fry with homemade coleslaw or mac salad.</dd><dt>Saturday</dt><dd>Puerto Rican home cooking from 10 am until it's gone.</dd></dl></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,null,null,[8,15],[8,15],[8,15]]'></table></div><div><h2>Find us</h2><p>857 South Clinton Avenue<br>Rochester, NY 14620</p><a href="https://www.google.com/maps/search/?api=1&query=Georgies+Bakery+857+S+Clinton+Ave+Rochester+NY">Get directions</a><a href="tel:+15852413987">Call 585-241-3987</a></div></section></main>
+<script src="../shared/hours.js"></script><script>b.onclick=()=>{const u=s.classList.toggle('shut');b.textContent=u?'Open the press':'Press the Cubano';say.textContent=u?'Crisp outside, melted inside. Call ahead before they sell out.':'Roast pork, ham and melted cheese on bread baked here.'};</script></body></html>

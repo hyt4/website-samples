@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Stella's Diner, Syracuse NY</title><meta name="description" content="Build-your-own omelets and big diner breakfasts at two Syracuse locations.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Rubik:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--b:#2340b8}
+body{background:#fff;color:#14205c;font-family:Rubik,sans-serif;font-size:1.15rem}
+h1,h2{font-family:"Bowlby One",sans-serif;font-weight:400;line-height:1}h1{font-size:clamp(3.3rem,12.5vw,10rem)}h2{font-size:clamp(1.6rem,3.3vw,2.5rem);color:var(--b)}
+.hero{background:var(--b);color:#fff;padding:1.8rem 0 2.5rem}.g{display:grid;grid-template-columns:1fr 1.3fr;gap:2rem;align-items:center}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:700;font-size:1.35rem;margin-bottom:.6rem}.hero label{display:flex;align-items:center;gap:.7rem;padding:.35rem 0;font-size:1.25rem;cursor:pointer}.hero input{width:1.5rem;height:1.5rem;accent-color:#ffcf33}
+#say{margin-top:.8rem;font-weight:700;min-height:3.2em;color:#ffdf6b}.f{opacity:0;transform:translateY(-40px);transition:.35s}.f.on{opacity:1;transform:none}
+.loc{padding:3.8rem 0 0}.loc>div{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:1.3rem}.loc p{font-size:1.25rem}.loc a{font-weight:700}
+@media(max-width:800px){.g,.loc>div{grid-template-columns:1fr;gap:1.4rem}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Stella's Diner</h1><div class="g"><form><fieldset><legend>Build your omelet</legend><label><input type="checkbox" value="bacon" checked>Bacon</label><label><input type="checkbox" value="mushroom">Mushroom</label><label><input type="checkbox" value="spinach">Spinach</label><label><input type="checkbox" value="cheese" checked>Cheese</label><label><input type="checkbox" value="pepper">Pepper</label></fieldset><p id="say" aria-live="polite"></p></form>
+<svg viewBox="0 0 640 420" role="img" aria-label="An omelet that fills as you choose"><ellipse cx="320" cy="225" rx="312" ry="188" fill="#fff"/><ellipse cx="320" cy="225" rx="250" ry="146" fill="#dfe6ff"/><path d="M110 235q10-120 210-120t210 120q-210 60-420 0z" fill="#ffcf33"/><g id="fl"></g><path d="M110 235q210 60 420 0-10 100-210 100T110 235z" fill="#ffdf6b"/></svg></div></div></section>
+<section class="wrap loc"><h2>Two places to eat</h2><div><p><b>110 Wolf Street</b><br>Syracuse, NY 13208<br><a href="tel:+13154250353">Call 315-425-0353</a></p><p><b>3709 West Genesee Street</b><br>Syracuse, NY 13219<br><a href="tel:+13158024195">Call 315-802-4195</a></p></div></section>
+<section class="wrap visit"><div><h2>Wolf Street hours</h2><table class="hours" data-hours='[[6,14.5],[6,14.5],[6,14.5],[6,14.5],[6,14.5],[6,20],[6,20]]'></table></div><div><h2>Get to Wolf Street</h2><p>110 Wolf Street<br>Syracuse, NY 13208</p><a href="https://www.google.com/maps/search/?api=1&query=Stellas+Diner+110+Wolf+St+Syracuse+NY">Get directions</a><a href="tel:+13154250353">Call 315-425-0353</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const D={bacon:'<path d="M0 0q14-12 28 0t28 0v16q-14 12-28 0t-28 0z" fill="#c0392b"/><path d="M0 6q14-12 28 0t28 0" stroke="#ffc9bd" stroke-width="4" fill="none"/>',mushroom:'<path d="M0 18a22 18 0 0 1 44 0z" fill="#c9a27c"/><path d="M15 18h14v16H15z" fill="#f2e2cf"/>',spinach:'<path d="M0 14q22-30 46 0-24 26-46 0z" fill="#2e8b3d"/><path d="M4 14h38" stroke="#9bd68a" stroke-width="3"/>',cheese:'<path d="M0 0h42l-8 34H8z" fill="#ff9d1c"/>',pepper:'<path d="M4 4q16-12 32 0l-6 10q-10-8-20 0z" fill="#e23b2e"/>'};const P={bacon:[[170,190],[360,170]],mushroom:[[240,150],[440,195]],spinach:[[205,218],[395,140],[300,212]],cheese:[[285,165],[350,212],[470,215]],pepper:[[160,225],[330,130],[430,232]]};
+let h='';for(const k in P)P[k].forEach(p=>h+=`<g transform="translate(${p})"><g class="f ${k}">${D[k]}</g></g>`);fl.innerHTML=h;
+const I=[...document.querySelectorAll('input')];function d(){I.forEach(i=>document.querySelectorAll('.f.'+i.value).forEach(e=>e.classList.toggle('on',i.checked)));const c=I.filter(i=>i.checked).map(i=>i.value);say.textContent=c.length==0?'Plain and simple. Home fries on the side?':c.length==5?'The works. Clear your afternoon.':(c.length>1?c.slice(0,-1).join(', ')+' and '+c.at(-1):c[0]).replace(/^./,x=>x.toUpperCase())+', with home fries and toast.'}I.forEach(i=>i.onchange=d);d();</script></body></html>

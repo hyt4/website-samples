@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Eastwood Hair & Beauty Co., Syracuse NY</title><meta name="description" content="Cuts and color at 3517 James Street in Eastwood, Syracuse.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Figtree:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--l:#cbb4f2;--d:#33124f}
+body{background:var(--l);color:var(--d);font-family:Figtree,sans-serif;font-size:1.15rem}
+h1,h2{font-family:"Yeseva One",serif;font-weight:400;line-height:1}h1{font-size:clamp(2.9rem,7vw,6.2rem)}h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:2.5rem;align-items:center;padding-top:2rem}.hero label{display:block;font-weight:700;font-size:1.3rem;margin-top:1.7rem}.hero input{width:min(26rem,100%);height:2.6rem;accent-color:var(--d)}#say{font-size:1.3rem;min-height:3.2em}
+.hero svg{width:100%;max-height:640px}
+.svc{background:var(--d);color:#fff;padding:3.6rem 0}.svc p{font-size:1.35rem;max-width:44ch;margin-top:.8rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:1rem}.hero svg{max-height:430px}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div><h1>Eastwood Hair & Beauty Co.</h1><label for="r">How much are we taking off?</label><input id="r" type="range" min="0" max="100" value="0"><p id="say" aria-live="polite"></p></div><svg viewBox="0 0 460 640" role="img" aria-label="A head of long hair, seen from behind, that gets shorter"><path d="M196 230h68v70q70 14 110 60 26 34 30 280H56q4-246 30-280 40-46 110-60z" fill="#fff"/><path d="M196 230h68v80q-34 26-68 0z" fill="#e9b392"/><path id="hr" fill="#c4501b"/><g id="st" stroke="#e9823f" stroke-width="5" fill="none" stroke-linecap="round"></g></svg></div></section>
+<section class="svc"><div class="wrap"><h2>On James Street in Eastwood</h2><p>Haircuts, color and massage from a small team. Call to book, and bring a picture if you have one.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[9.5,19],[9.5,19],[9.5,19],[9.5,19],[8,16]]'></table></div><div><h2>Find us</h2><p>3517 James Street<br>Syracuse, NY 13206</p><a href="https://www.google.com/maps/search/?api=1&query=Eastwood+Hair+Beauty+3517+James+St+Syracuse+NY">Get directions</a><a href="tel:+13154314527">Call 315-431-4527</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+function d(){const v=+r.value,y=610-v*3.45,w=v>85?100:112;hr.setAttribute('d',`M230 40C130 40 104 118 ${230-w} ${Math.min(230,y-20)}L${230-w-4} ${y}Q230 ${y+34} ${230+w+4} ${y}L${230+w} ${Math.min(230,y-20)}C356 118 330 40 230 40z`);let h='';[-72,-38,0,38,72].forEach(x=>h+=`<path d="M${230+x*.35} 78Q${230+x*1.1} 150 ${230+x} ${y-6}"/>`);st.innerHTML=h;say.textContent=v<8?'Nothing yet. Take your time.':v<30?'Just the ends. Very sensible.':v<55?'A few inches. You\'ll feel lighter.':v<80?'Shoulder length. Now we\'re talking.':'The big chop. No looking back.'}r.oninput=d;d();</script></body></html>

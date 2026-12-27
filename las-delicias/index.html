@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Las Delicias, Westcott Street, Syracuse NY</title><meta name="description" content="Dominican cooking at 552 Westcott Street, Syracuse. In English and Spanish.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Hind:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--t:#00a39b;--c:#ff5a4a}
+body{background:var(--t);color:#fff;font-family:Hind,sans-serif;font-size:1.2rem}
+h1,h2{font-family:"Paytone One",sans-serif;font-weight:400;line-height:1}h1{font-size:clamp(3rem,11.5vw,9.5rem)}h2{font-size:clamp(1.8rem,3.6vw,2.8rem)}
+.hero{padding:2rem 0 3.4rem;background:#04524f}.lang{display:inline-flex;background:#fff;border-radius:99px;padding:5px}.lang button{border:0;background:none;color:#04524f;padding:.55rem 1.3rem;border-radius:99px;font-weight:700;cursor:pointer}.lang [aria-pressed=true]{background:var(--c);color:#2a0905}
+.hero h1{margin-top:1.4rem}.hero p{margin-top:.9rem;font-size:1.35rem;max-width:36ch}
+.menu{padding:3.6rem 0 0}.menu ul{list-style:none;padding:0;margin:1.4rem 0 0}.menu li{display:flex;gap:1.2rem;align-items:center;padding:.8rem 0;border-bottom:3px solid #04524f;font:400 clamp(1.35rem,3.4vw,2.5rem)/1.1 "Paytone One",sans-serif;color:#042f2d}.menu svg{width:74px;flex:none}
+.visit a,.visit{color:#042f2d}.menu h2{color:#042f2d}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">English</button><button data-l="es" aria-pressed="false">Español</button></div><h1>Las Delicias</h1><p data-t="Dominican cooking on Westcott Street, with enough for tomorrow's lunch.|Cocina dominicana en la calle Westcott, y te sobra para mañana.">Dominican cooking on Westcott Street, with enough for tomorrow's lunch.</p></div></section>
+<section class="wrap menu"><h2 data-t="What to order|Qué pedir">What to order</h2><ul>
+<li><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M12 34h56l-10 34H22z" fill="#8a4a20"/><path d="M14 34q26-40 52 0z" fill="#ffd45c"/></svg><span data-t="Mofongo with garlic shrimp|Mofongo con camarones al ajillo">Mofongo with garlic shrimp</span></li>
+<li><svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="56" rx="38" ry="14" fill="#fff"/><path d="M12 50q4-30 34-28 24 2 22 26-26 14-56 2z" fill="#a8502a"/><path d="M22 38q18-12 36 0" stroke="#ffd45c" stroke-width="5" fill="none"/></svg><span data-t="Roast pork|Pernil">Roast pork</span></li>
+<li><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M6 54a34 34 0 0 1 68 0z" fill="#ffd45c"/><path d="M6 54h68" stroke="#c97a1c" stroke-width="8" stroke-dasharray="7 5"/></svg><span data-t="Empanadas|Empanadas">Empanadas</span></li>
+<li><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="28" cy="34" r="20" fill="#ffd45c"/><circle cx="52" cy="50" r="20" fill="#ffc02e"/><path d="M20 34h16M44 50h16" stroke="#c97a1c" stroke-width="4"/></svg><span data-t="Fried green plantains|Tostones">Fried green plantains</span></li>
+<li><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M22 20h36l-5 54H27z" fill="#ff9a3c"/><path d="M44 22 54 2" stroke="#ff5a4a" stroke-width="5"/></svg><span data-t="Mango or papaya shake|Batida de mango o papaya">Mango or papaya shake</span></li></ul></section>
+<section class="wrap visit"><div><h2>Hours</h2><p class="nt" lang="en">Tuesday to Saturday, 11 am to 8 pm<br>Closed Sunday and Monday</p><p class="nt" lang="es" hidden>Martes a sábado, 11 am a 8 pm<br>Domingo y lunes cerrado</p></div><div><h2>Find us</h2><p>552 Westcott Street<br>Syracuse, NY 13210</p><a href="https://www.google.com/maps/search/?api=1&query=Las+Delicias+552+Westcott+St+Syracuse+NY">Get directions</a><a href="tel:+13154220208">Call 315-422-0208</a></div></section></main>
+<script src="../shared/hours.js"></script><script>const H={'Hours':'Horario','Find us':'Dónde estamos','Get directions':'Cómo llegar','Call 315-422-0208':'Llama al 315-422-0208'};document.querySelectorAll('.visit h2,.visit a').forEach(e=>e.dataset.t=e.textContent+'|'+H[e.textContent]);
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{const es=b.dataset.l=='es';document.documentElement.lang=b.dataset.l;document.querySelectorAll('.lang button').forEach(x=>x.setAttribute('aria-pressed',x==b));document.querySelectorAll('[data-t]').forEach(e=>e.textContent=e.dataset.t.split('|')[+es]);document.querySelectorAll('.nt').forEach(e=>e.hidden=(e.lang!=b.dataset.l))});</script></body></html>

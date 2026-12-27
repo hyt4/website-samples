@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Gangnam Style Korean Kitchen, Syracuse NY</title><meta name="description" content="Family-run Korean cooking at 115 Harvard Place, Syracuse.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--r:#e0262c}
+body{background:#fff;color:#191919;font-family:"Gothic A1",sans-serif;font-size:1.15rem}
+h1,h2{font-family:"Black Han Sans",sans-serif;font-weight:400;line-height:.95}h1{font-size:clamp(3.2rem,8.6vw,7.4rem)}h2{font-size:clamp(1.9rem,4vw,3rem)}
+.hero{background:var(--r);color:#fff}.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;padding-top:2rem;padding-bottom:2rem}.hero p{margin-top:1rem;font-size:1.3rem;max-width:28ch}
+.mix{margin-top:1.3rem;background:#fff;color:#191919;border:0;padding:.8rem 1.7rem;font-weight:700;border-radius:6px;cursor:pointer}
+#top g{transition:transform 1.3s cubic-bezier(.4,0,.2,1);transform-origin:250px 250px}
+.d{padding:3.8rem 0 0}.d ul{list-style:none;padding:0;margin:1.2rem 0 0;display:flex;flex-wrap:wrap;gap:.7rem}.d li{padding:.6rem 1.1rem;border-radius:6px;font-weight:700;color:#fff}.d li:nth-child(5n+1){background:#1551b5}.d li:nth-child(5n+2){background:#c91f25}.d li:nth-child(5n+3){background:#ffcb2e;color:#191919}.d li:nth-child(5n+4){background:#191919}.d li:nth-child(5n){background:#187a45}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div><h1>Gangnam Style Korean Kitchen</h1><p id="say" aria-live="polite">Bibimbap looks lovely like this. That isn't how you eat it.</p><button class="mix" id="b">Mix it</button></div><svg viewBox="0 0 500 500" role="img" aria-label="A stone bowl of bibimbap"><circle cx="250" cy="250" r="240" fill="#191919"/><circle cx="250" cy="250" r="204" fill="#fff"/><g id="top"></g></svg></div></section>
+<section class="wrap d"><h2>Also from the kitchen</h2><ul><li>Bulgogi</li><li>Tteokbokki</li><li>Seafood pancake</li><li>Korean fried chicken</li><li>Gimbap</li><li>Dumplings</li><li>Tofu soup</li></ul></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[11,22.5],[11,22.5],null,[11,22.5],[11,22.5],[11,22.5],[11,22.5]]'></table></div><div><h2>Find us</h2><p>115 Harvard Place<br>Syracuse, NY 13210</p><a href="https://www.google.com/maps/search/?api=1&query=Gangnam+Style+Korean+Kitchen+115+Harvard+Pl+Syracuse+NY">Get directions</a><a href="tel:+13154221219">Call 315-422-1219</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const C=['#ff8a1f','#2f8a43','#8a4b2a','#f6e9b8','#c9a27c','#e8433a','#5fae4b'];let h='',z=7;const R=()=>(z=z*16807%2147483647)/2147483647;C.forEach((c,i)=>{for(let k=0;k<15;k++){const a=(i+.12+R()*.76)/7*Math.PI*2,r=78+R()*106,x=250+Math.cos(a)*r,y=250+Math.sin(a)*r;h+=`<g><rect x="${x-24}" y="${y-6}" width="48" height="12" rx="6" fill="${c}" transform="rotate(${a*57.3+(R()-.5)*30} ${x} ${y})"/></g>`}});h+='<g class="egg"><circle cx="250" cy="250" r="62" fill="#fffdf2" stroke="#eee3b5" stroke-width="3"/><circle cx="250" cy="250" r="28" fill="#ffb31a"/></g>';document.getElementById('top').innerHTML=h;let m=false;
+b.onclick=()=>{m=!m;document.querySelectorAll('#top g:not(.egg)').forEach((g,i)=>g.style.transform=m?`rotate(${(i*137.5)%360+180}deg) scale(${.35+((i*61)%64)/100})`:'');document.querySelector('.egg').style.transform=m?'rotate(200deg) translate(46px,20px) scale(.8)':'';b.textContent=m?'Start again':'Mix it';say.textContent=m?'Better. Now eat it while the bowl is hot.':'Bibimbap looks lovely like this. That isn\'t how you eat it.'};</script></body></html>
