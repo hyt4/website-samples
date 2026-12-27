@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Eat More Cake, Keene NH</title><meta name="description" content="A boutique bakery at 35 Main Street in downtown Keene.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Outfit:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--r:#e0004d;--a:#bdf5ea}
+body{background:var(--a);color:#4a0020;font-family:Outfit,sans-serif;font-size:1.2rem}
+h1,h2{font-family:"Bagel Fat One",sans-serif;font-weight:400;line-height:.88}h1{font-size:clamp(4.2rem,12.2vw,10.4rem);color:var(--r)}h1 span{display:block}#mo{font-size:1em}h2{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:1.6rem;align-items:center;padding-top:2rem;padding-bottom:2.4rem}.hero p{font-size:1.3rem;margin-top:1rem}#b{margin-top:1rem;background:var(--r);color:#fff;border:0;border-radius:99px;padding:.95rem 1.9rem;font:700 1.2rem Outfit,sans-serif;cursor:pointer}#say{min-height:3em}#ck{width:100%;display:block}
+.mn{background:var(--r);color:#fff;padding:3.5rem 0}.mn p{font-size:1.36rem;max-width:45ch;margin-top:.8rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:.6rem}#ck{max-width:330px;margin:0 auto}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div><h1><span>Eat</span><span id="mo">More</span><span>Cake</span></h1><p>It's a name and an instruction.</p><button id="b">Have a slice</button><p id="say" aria-live="polite">Eight slices. No pressure.</p></div><svg id="ck" viewBox="0 0 520 520" role="img" aria-label="A whole cake cut into eight slices"><circle cx="260" cy="260" r="254" fill="#fff"/><circle cx="260" cy="260" r="236" fill="#ffd1e0"/><g id="sl"></g></svg></div></section>
+<section class="mn"><div class="wrap"><h2>Made from scratch, in stock daily</h2><p>Cupcakes, macarons and cinnamon rolls to grab and go. Custom cakes for any size of celebration, or for no reason whatsoever.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><p style="margin-top:1rem">Listings say 9 am to 8 pm daily.<br>Call before a special trip.</p></div><div><h2>Find us</h2><p>35 Main Street<br>Keene, NH 03431</p><a href="https://www.google.com/maps/search/?api=1&query=Eat+More+Cake+35+Main+St+Keene+NH">Get directions</a><a href="tel:+16037624285">Call 603-762-4285</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const A=Math.PI/4,pt=(a,d)=>`${(Math.sin(a)*d).toFixed(1)} ${(-Math.cos(a)*d).toFixed(1)}`;let h='';for(let i=0;i<8;i++){const a=i*A+.03,z=(i+1)*A-.03,m=(a+z)/2;h+=`<g class="s" transform="translate(${260+Math.sin(m)*5} ${260-Math.cos(m)*5})"><path d="M0 0L${pt(a,196)}A196 196 0 0 1 ${pt(z,196)}Z" fill="#6b1f0e"/><path d="M0 0L${pt(a,184)}A184 184 0 0 1 ${pt(z,184)}Z" fill="${i%2?'#ff8db5':'#fff3f7'}"/><circle cx="${Math.sin(m)*150}" cy="${-Math.cos(m)*150}" r="24" fill="${i%2?'#fff3f7':'#ff8db5'}"/><circle cx="${Math.sin(m)*150}" cy="${-Math.cos(m)*150}" r="13" fill="#e0004d"/></g>`}sl.innerHTML=h;
+const W=['More','More','Even more','Much more','Still more','Yet more','Way more','So much','All the'],T=['','One down. Hardly counts.','Now it\'s even.','You\'re just tidying it up.','Half a cake. Or, half a cake left.','Past the point of saving any.','Two left. One each?','One left. Somebody has to.','Well done. There\'s more on Main Street.'];let n=0;
+b.onclick=()=>{const S=[...sl.children];if(n==8){n=0;S.forEach(s=>s.style.display='');say.textContent='Eight slices. No pressure.'}else{S[n].style.display='none';n++;say.textContent=T[n]}mo.textContent=W[n];mo.style.fontSize=W[n].length>5?(W[n].length>8?'.5em':'.56em'):'';b.textContent=n==8?'Get another cake':n?'Have another':'Have a slice'};</script></body></html>

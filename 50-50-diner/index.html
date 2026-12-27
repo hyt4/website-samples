@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>The 50/50 Diner, Fitchburg MA</title><meta name="description" content="Breakfast and lunch at 440 River Street, Fitchburg.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Rubik:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--p:#ff6fae;--g:#06603a}
+body{background:var(--p);color:#22000f;font-family:Rubik,sans-serif;font-size:1.2rem}
+h1,h2{font-family:"Rubik Mono One",sans-serif;font-weight:400;line-height:1}h2{font-size:clamp(1.4rem,2.9vw,2.2rem)}
+#sp{position:relative;height:clamp(470px,52vw,600px);overflow:hidden;background:var(--p);--x:50%}.hf{position:absolute;inset:0}.hf.r{background:var(--g);color:#fff;clip-path:inset(0 0 0 var(--x))}
+.hf h1{position:absolute;top:6%;left:0;right:0;text-align:center;font-size:clamp(2.7rem,12.4vw,9.6rem);white-space:nowrap}.hf h1 span{display:block;font-size:.42em;margin-top:.25em}
+.pl{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);width:clamp(230px,27vw,320px)}#ln{position:absolute;top:0;bottom:0;left:var(--x);width:6px;margin-left:-3px;background:#fff}
+.ct{background:#fff;padding:1.3rem 0 1.5rem}.ct label{display:flex;justify-content:space-between;font-weight:700}input{width:100%;height:44px;accent-color:var(--g);cursor:pointer}#say{font-size:1.32rem}.ct small{display:block;font-size:1.05rem;margin-top:.4rem}
+.mn{background:var(--g);color:#fff;padding:3.5rem 0}.mn p{font-size:1.34rem;max-width:46ch;margin-top:.8rem}
+@media(max-width:700px){.hf h1{font-size:18.5vw}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section id="sp"><div class="hf l"><h1>50/50<span>Diner</span></h1><svg class="pl" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="146" fill="#fff"/><circle cx="150" cy="150" r="112" fill="#ffe1ee"/><path d="M70 122q0-30 34-30h92q34 0 34 30 0 14-10 18v52q0 14-14 14H94q-14 0-14-14v-52q-10-4-10-18z" fill="#a8581c"/><path d="M82 124q0-20 24-20h88q24 0 24 20 0 10-10 12v50q0 8-8 8H100q-8 0-8-8v-50q-10-2-10-12z" fill="#f3b75e"/><path d="M96 128q26-16 54 0t54-2v24q-12 14-22 0-12 24-26 2-16 20-30 0-14 12-30-2z" fill="#d6123f"/><circle cx="124" cy="136" r="10" fill="#8f0a2b"/><circle cx="172" cy="138" r="10" fill="#8f0a2b"/></svg></div>
+<div class="hf r" aria-hidden="true"><h1 role="presentation">50/50<span>Diner</span></h1><svg class="pl" viewBox="0 0 300 300"><circle cx="150" cy="150" r="146" fill="#fff"/><circle cx="150" cy="150" r="112" fill="#dff3e4"/><path d="M62 158q-4-40 40-46 20-26 58-14 44-12 62 20 26 18 10 50 0 34-46 36-34 20-70 2-46 0-54-48z" fill="#8a2f22"/><g fill="#e8c071"><path d="M84 142h22v20H84zM196 128h22v20h-22zM112 184h22v18h-22zM180 182h22v18h-22z"/></g><path d="M92 146q8-38 52-34 44-10 62 22 8 38-34 46-32 14-58-2-26-6-22-32z" fill="#fff"/><circle cx="130" cy="144" r="17" fill="#ffb300"/><circle cx="172" cy="146" r="17" fill="#ffb300"/></svg></div><div id="ln"></div></section>
+<section class="ct"><div class="wrap"><label for="r"><span>Savory</span><span>Sweet</span></label><input id="r" type="range" min="0" max="100" value="50"><p id="say" aria-live="polite"></p><small><b data-status></b>.</small></div></section>
+<section class="mn"><div class="wrap"><h2>Both halves of breakfast</h2><p>Stuffed French toast on one side. Homemade corned beef hash, eggs Benedict, and chili and cheese omelets on the other. Lunch is in there too.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[6,13],[5,13],[5,13],[5,13],[5,13],[5,13],[5,13]]'></table></div><div><h2>Find us</h2><p>440 River Street<br>Fitchburg, MA 01420</p><a href="https://www.google.com/maps/search/?api=1&query=The+50%2F50+Diner+440+River+St+Fitchburg+MA">Get directions</a><a href="tel:+19783458030">Call 978-345-8030</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const T=v=>v==50?'Exactly 50/50. That\'s the spirit.':v<8?'All French toast. No notes.':v>92?'All hash. Bold.':v<42?'Mostly sweet, with a little hash for structure.':v>58?'Mostly hash, with something sweet to finish.':'So close to fair.';
+r.oninput=()=>{const v=+r.value;sp.style.setProperty('--x',v+'%');const t=T(100-v);if(say.textContent!=t)say.textContent=t;r.setAttribute('aria-valuetext',v+'% sweet')};r.oninput();</script></body></html>
