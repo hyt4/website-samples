@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Westgate Barber Shop, Albany NY</title><meta name="description" content="Haircuts at 911 Central Avenue, Suite 5, Albany.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--b:#a9c9e8;--k:#14233b;--r:#d62f2f}
+body{background:var(--b);color:var(--k);font-family:Barlow,sans-serif;font-size:1.2rem}
+h1,h2{font-family:"Big Shoulders Display",sans-serif;font-weight:900;line-height:.86}h1{font-size:clamp(4.4rem,12.5vw,10.5rem)}h2{font-size:clamp(2.4rem,4.8vw,3.7rem)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:end;padding-top:2.2rem}.hero p{font-size:1.3rem;margin-top:1rem}
+.gd{display:grid;grid-template-columns:repeat(5,minmax(0,4.2rem));gap:.5rem;margin:1rem 0 .4rem}.gd button{border:0;background:#fff;color:var(--k);font:900 2.1rem/1 "Big Shoulders Display",sans-serif;padding:.65rem 0;border-radius:6px;cursor:pointer}.gd [aria-pressed=true]{background:var(--r);color:#fff}
+#say{min-height:3.2em;margin-bottom:2rem}.hero svg{width:100%;max-height:560px}#hr{transition:stroke-width .4s}#tp{transition:stroke-width .4s}
+.vs{background:var(--k);color:#fff}.vs p{font-size:1.35rem;max-width:44ch;margin-top:.7rem}.vs .wrap{padding-top:3.4rem;padding-bottom:3.4rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:0}#say{margin-bottom:.5rem}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div><h1>Westgate Barber Shop</h1><p><b>What number do you want?</b></p><div class="gd" id="gd" role="group" aria-label="Clipper guard number"></div><p id="say" aria-live="polite"></p></div>
+<svg viewBox="0 0 420 520" role="img" aria-label="A head whose hair gets longer with the clipper number"><path d="M40 520q10-110 110-126h120q100 16 110 126z" fill="#d62f2f"/><path d="M160 330h100v82q-50 40-100 0z" fill="#c98a63"/><path id="hr" d="M108 236v-34q0-96 102-96t102 96v34" fill="none" stroke="#2a1a12" stroke-linejoin="round"/><path d="M110 200q0-92 100-92t100 92v70q0 100-100 104-100-4-100-104z" fill="#dda077"/><path id="tp" d="M118 176q16-62 92-62t92 62" fill="none" stroke="#2a1a12"/><path d="M96 236q-22-6-20 24t30 34zM324 236q22-6 20 24t-30 34z" fill="#dda077"/><circle cx="172" cy="236" r="8" fill="#14233b"/><circle cx="248" cy="236" r="8" fill="#14233b"/><path d="M152 212q20-12 38 0M230 212q20-12 38 0" stroke="#2a1a12" stroke-width="8" fill="none"/><path d="M210 244v36h-14M176 316q34 26 68 0" stroke="#8c5434" stroke-width="7" fill="none" stroke-linecap="round"/></svg></div></section>
+<section class="vs"><div class="wrap"><h2>Not a numbers person?</h2><p>Sit down and describe it. Bring a photo, or just say the usual.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[7.5,18],[7.5,18],[7.5,18],[7.5,18],[7.5,17]]'></table></div><div><h2>Find us</h2><p>911 Central Avenue, Suite 5<br>Albany, NY 12206</p><a href="https://www.google.com/maps/search/?api=1&query=Westgate+Barber+Shop+911+Central+Ave+Albany+NY">Get directions</a><a href="tel:+15184824237">Call 518-482-4237</a></div></section></main>
+<script src="../shared/hours.js"></script><script>const T=['Bald and proud.','Barely there.','Short and sharp.','Tidy. Your mother approves.','A solid middle.','Some left on top.','Longer, still neat.','Hardly a haircut.','You just came to talk.'];
+function go(k){hr.setAttribute('stroke-width',k*9);tp.setAttribute('stroke-width',k?6+k*4:0);say.textContent=T[k];[...gd.children].forEach((b,j)=>b.setAttribute('aria-pressed',j==k))}for(let k=0;k<9;k++){const b=document.createElement('button');b.textContent=k;b.onclick=()=>go(k);gd.append(b)}go(3);</script></body></html>

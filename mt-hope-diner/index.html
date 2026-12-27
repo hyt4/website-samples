@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Mt. Hope Diner, Rochester NY</title><meta name="description" content="A family-run diner since 1966. Breakfast and lunch at 1511 Mount Hope Avenue, Rochester.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Instrument+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--m:#a9e0cf;--r:#c8232c}
+body{background:var(--m);color:#22130c;font-family:"Instrument Sans",sans-serif;font-size:1.15rem}
+h1,h2{font-family:Shrikhand,serif;font-weight:400;line-height:1}h1{font-size:clamp(3.2rem,11vw,9rem);color:var(--r)}h2{font-size:clamp(1.9rem,4vw,3rem);color:var(--r)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:end;padding-top:2.2rem}.hero p{margin-top:.9rem;font-size:1.3rem;max-width:32ch}
+.pour{margin:1.4rem 0 2.6rem;background:var(--r);color:#fff;border:0;padding:1rem 1.8rem;font-weight:700;border-radius:8px;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+.hero svg{width:100%;max-height:480px}.st{opacity:0}.on .st{opacity:1}
+.eat{background:#fff;padding:3.8rem 0}.eat p{font-size:1.35rem;max-width:46ch;margin-top:.8rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:0}.pour{margin-bottom:.5rem}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div><h1>Mt. Hope Diner</h1><p>Family run since 1966. <b data-status></b>.</p><p id="say" aria-live="polite">Coffee? Hold the button and say when.</p><button class="pour" id="b">Hold to pour</button></div>
+<svg id="s" viewBox="0 0 440 470" role="img" aria-label="A diner mug filling with coffee"><defs><clipPath id="c"><path d="M92 190h226l-14 222q-4 28-32 28H138q-28 0-32-28z"/></clipPath></defs><path class="st" d="M196 0h18v420h-18z" fill="#4a2410"/><path d="M312 232h40q52 0 52 60t-62 74h-36" stroke="#fff" stroke-width="28" fill="none"/><path d="M78 176h254l-16 238q-4 40-44 40H138q-40 0-44-40z" fill="#fff"/><g clip-path="url(#c)"><path d="M80 180h260v270H80z" fill="#e9f3ef"/><path class="st" d="M196 180h18v260h-18z" fill="#4a2410"/><rect id="cf" x="80" y="440" width="260" height="270" fill="#4a2410"/></g><path d="M20 454h380v16H20z" fill="#c8232c"/></svg></div></section>
+<section class="eat"><div class="wrap"><h2>Breakfast, lunch and pie</h2><p>Omelets, eggs Benedict, chocolate chip pancakes and French toast. Then melts, clubs, roast turkey, haddock and homemade soup. Leave room for a sundae.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[6,15],[6,15],[6,15],[6,15],[6,15],[6,15],[6,15]]'></table></div><div><h2>Find us</h2><p>1511 Mount Hope Avenue<br>Rochester, NY 14620</p><a href="https://www.google.com/maps/search/?api=1&query=Mt+Hope+Diner+1511+Mt+Hope+Ave+Rochester+NY">Get directions</a><a href="tel:+15852561939">Call 585-256-1939</a></div></section></main>
+<script src="../shared/hours.js"></script><script>let v=0,t=0;const stop=()=>{if(!t)return;clearInterval(t);t=0;s.classList.remove('on');say.textContent=v<25?'Just a splash, then.':v<65?'Room for cream. Good thinking.':v<96?'Now that\'s a cup of coffee.':'We\'ll get you a napkin.'};
+const go=e=>{if(t||(e.key&&e.key!=' '&&e.key!='Enter'))return;e.preventDefault();b.focus();if(v>=100)v=0;s.classList.add('on');say.textContent='Say when...';t=setInterval(()=>{v=Math.min(100,v+1.6);cf.setAttribute('y',440-v*2.44);if(v>=100)stop()},40)};
+b.onpointerdown=go;window.addEventListener('pointerup',stop);window.addEventListener('pointercancel',stop);b.onkeydown=go;b.onkeyup=stop;b.onblur=stop;b.oncontextmenu=e=>e.preventDefault();</script></body></html>
