@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Biggi's, Bangor ME</title><meta name="description" content="Organic vegan breads and sweets from Bangor, Maine.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Coiny&family=Cabin:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--t:#00756f;--y:#ffe27a}
+body{background:var(--t);color:#fff;font-family:Cabin,sans-serif;font-size:1.24rem}
+h1,h2{font-family:Coiny,sans-serif;font-weight:400;line-height:.95}h1{font-size:clamp(5rem,17vw,14rem);color:var(--y);margin-bottom:.12em}h2{font-size:clamp(2.1rem,4.5vw,3.3rem)}
+.hero{padding-top:1.8rem;overflow:hidden}.hero p{font-size:1.34rem;max-width:36ch}#say{min-height:1.8em;margin-top:.6rem}
+#tb{display:block;width:100%;max-width:1000px;margin:.6rem auto 0;overflow:visible}.g{cursor:pointer;transition:transform .6s cubic-bezier(.5,0,.9,.6),opacity .6s}.g:focus-visible{outline:4px solid var(--y)}
+.mn{background:var(--y);color:#003b38;padding:3.4rem 0}.mn p{font-size:1.38rem;max-width:44ch;margin-top:.6rem}.visit a{color:#fff}
+@media(prefers-reduced-motion:reduce){.g{transition:none}}@media(max-width:700px){#say{min-height:3.2em}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Biggi's</h1><p>Organic breads from Bangor. Tap whatever doesn't belong.</p><p id="say" aria-live="polite"><b>Hint: three of these are out.</b></p></div><svg id="tb" viewBox="0 0 760 330"><path d="M-1200 286h3200v46h-3200z" fill="#00433f"/><g id="its"></g></svg></section>
+<section class="mn"><div class="wrap"><h2>No storefront, plenty of bread</h2><p>Vegan breads, scones and Love Bars, made with organic ingredients and fair trade ones where possible. Preorder, then pick up at the market.</p></div></section>
+<section class="wrap visit"><div><h2>Winter market</h2><p style="margin-top:1rem">First and third Sundays, 11 am to 1 pm.<br>Check the market before you go.</p></div><div><h2>Find Biggi's</h2><p>Bangor Farmers' Market<br>Sea Dog Brewing, Bangor</p><a href="https://www.google.com/maps/search/?api=1&query=Sea+Dog+Brewing+Bangor+ME">Get directions</a><a href="https://www.facebook.com/p/Biggis-100057035277155/">Preorder on Facebook</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const I=[['Eggs','No eggs. The hens send their thanks.','<ellipse cx="80" cy="252" rx="28" ry="35" fill="#fff"/><ellipse cx="132" cy="254" rx="27" ry="33" fill="#f3d9bd"/>'],['Loaf','That\'s the bread. The bread stays.','<path d="M206 286q-26-120 60-130 74-24 146 0 86 10 60 130z" fill="#8a4a1d"/><path d="M226 276q-18-92 50-100 64-20 126 0 68 8 50 100z" fill="#c57a34"/><path d="M270 184l30 42M326 176l30 44M382 184l28 40" stroke="#ffe9c2" stroke-width="13" stroke-linecap="round"/>'],['Milk','No milk either.','<path d="M536 170l16-34h44l16 34v116h-76z" fill="#fff"/><path d="M552 114h44v24h-44z" fill="#e0342b"/><path d="M536 202h76v40h-76z" fill="#7cc4ff"/>'],['Butter','Butter\'s out. Nobody noticed.','<path d="M644 238h92v36h-92z" fill="#ffd23f"/><path d="M644 238l14-14h92l-14 14zM736 238l14-14v36l-14 14z" fill="#ffe88a"/><path d="M632 274h122v12H632z" fill="#fff"/>']];
+let out=0;function start(){out=0;its.innerHTML='';I.forEach(([nm,t,p],i)=>{const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','g');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',nm);g.innerHTML=p;const go=()=>{if(nm=='Loaf'){if(out==3){start();say.textContent='Back on the table. Try again.'}else say.textContent=t;return}if(g.dataset.x)return;g.dataset.x=1;out++;g.style.transform=`translate(${i?260:-260}px,-120px) rotate(${i?50:-50}deg)`;g.style.opacity=0;g.style.pointerEvents='none';g.setAttribute('tabindex','-1');say.textContent=out==3?'All gone, and it\'s still very good bread. Tap the loaf to start over.':t};g.onclick=go;g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go()}};its.append(g)})}start();</script></body></html>

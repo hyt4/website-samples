@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Peter's Diner, Glens Falls NY</title><meta name="description" content="A family-owned diner at 36 South Street, Glens Falls, since 1961.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--c:#ff6a4d;--k:#17163a}
+body{background:var(--c);color:var(--k);font-family:Archivo,sans-serif;font-size:1.22rem}
+h1,h2{font-family:"Alfa Slab One",serif;font-weight:400;line-height:.96}h1{font-size:clamp(3.3rem,10.6vw,9rem)}h2{font-size:clamp(1.9rem,4.1vw,3rem)}
+.hero{padding-top:2rem}.hero p{font-size:1.32rem;margin-top:.6rem}.yr{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:center;max-width:640px;margin-top:1rem}#y{font:400 clamp(2.4rem,6vw,3.8rem) "Alfa Slab One",serif;color:#fff;min-width:4.2ch}input{width:100%;height:44px;accent-color:var(--k);cursor:pointer}#say{min-height:3em}
+#ct{width:100%;height:auto;display:block;margin-top:.4rem}.mn{background:var(--k);color:#fff;padding:3.4rem 0}.mn p{font-size:1.36rem;max-width:44ch;margin-top:.8rem}
+@media(max-width:700px){#ct{width:128%;max-width:none;margin-left:-14%}.hero{overflow:hidden}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Peter's Diner</h1><p>A lot has changed since 1961. Breakfast hasn't. <b data-status></b>.</p><label class="yr"><span id="y">1961</span><input id="r" type="range" min="1961" max="2026" value="1961" aria-label="Year"></label><p id="say" aria-live="polite"></p></div><svg id="ct" viewBox="0 0 1100 330" role="img" aria-label="A diner counter with a plate of eggs that never changes"><path d="M0 262h1100v68H0z" fill="#17163a"/><path d="M0 250h1100v18H0z" fill="#fff"/><g transform="translate(400 170)"><ellipse cx="0" cy="68" rx="176" ry="24" fill="#cfd6ea"/><ellipse cx="0" cy="60" rx="176" ry="24" fill="#fff"/><path d="M-120 56q4-34 50-30 20-20 56-6 44-4 42 30-60 22-148 6z" fill="#fff" stroke="#dfe4f2" stroke-width="4"/><circle cx="-74" cy="38" r="16" fill="#ffb300"/><circle cx="-22" cy="34" r="16" fill="#ffb300"/><path d="M52 58l8-62h74l8 62z" fill="#b8661f"/><path d="M62 52l6-48h58l6 48z" fill="#f0b45c"/></g><g id="ob"></g></svg></section>
+<section class="mn"><div class="wrap"><h2>Still family owned</h2><p>Omelets, French toast, pancakes and eggs any way you like, with lunch to follow. Closed January 1 and 2.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,[5,15],[5,15],[5,15],[5,15],[5,15],[5,12]]'></table></div><div><h2>Find us</h2><p>36 South Street<br>Glens Falls, NY 12801</p><a href="https://www.google.com/maps/search/?api=1&query=Peters+Diner+36+South+St+Glens+Falls+NY">Get directions</a><a href="tel:+15187929772">Call 518-792-9772</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const K='#17163a',O=[[1961,'Two eggs, toast. A radio on the counter.',`<path d="M700 130h190v120H700z" fill="#fff"/><circle cx="752" cy="190" r="36" fill="${K}"/><path d="M806 156h66v22h-66zM806 196h66v10h-66zM806 218h66v10h-66z" fill="${K}"/><path d="M870 130l52-90" stroke="${K}" stroke-width="7"/>`],
+[1974,'Two eggs, toast. A very small television.',`<path d="M690 100h210v150H690z" fill="#8a4a1d"/><path d="M706 116h138v112H706z" rx="9" fill="#bfe6ff"/><circle cx="872" cy="140" r="12" fill="#fff"/><circle cx="872" cy="178" r="12" fill="#fff"/><path d="M790 100l-50-72M800 100l50-72" stroke="${K}" stroke-width="7"/>`],
+[1986,'Two eggs, toast. Somebody brought a boombox.',`<path d="M660 130h280v120H660z" fill="${K}"/><path d="M700 130V94h200v36" fill="none" stroke="${K}" stroke-width="12"/><circle cx="722" cy="192" r="42" fill="#fff"/><circle cx="878" cy="192" r="42" fill="#fff"/><circle cx="722" cy="192" r="17" fill="${K}"/><circle cx="878" cy="192" r="17" fill="${K}"/><path d="M776 164h48v44h-48z" fill="#ffd23f"/>`],
+[2001,'Two eggs, toast. That phone will outlive us all.',`<path d="M760 74q0-16 16-16h64q16 0 16 16v176h-96z" fill="#2f4d8f"/><path d="M838 58V24h12v38z" fill="#2f4d8f"/><path d="M774 84h68v52h-68z" fill="#c9e265"/><g fill="#fff"><path d="M776 154h18v14h-18zM799 154h18v14h-18zM822 154h18v14h-18zM776 178h18v14h-18zM799 178h18v14h-18zM822 178h18v14h-18zM776 202h18v14h-18zM799 202h18v14h-18zM822 202h18v14h-18z"/></g>`],
+[2013,'Two eggs, toast. Someone is photographing them.',`<g transform="rotate(-9 800 160)"><path d="M746 62q0-16 16-16h80q16 0 16 16v190H746z" fill="${K}"/><path d="M756 70h92v150h-92z" fill="#fff"/><path d="M768 150q4-26 34-22 30-12 38 20-30 20-72 2z" fill="#ffe9b0"/><circle cx="802" cy="144" r="10" fill="#ffb300"/></g>`],
+[2024,'Now. Two eggs, toast. Why would you change it?',`<path d="M740 160h104v90H740z" fill="#fff"/><path d="M844 178h16q20 0 20 24t-20 24h-16" fill="none" stroke="#fff" stroke-width="12"/><path d="M740 160h104v14H740z" fill="#4a2814"/>`]];
+let was=-1;r.oninput=()=>{const v=+r.value;y.textContent=v;let i=O.length-1;while(O[i][0]>v)i--;if(i!=was){was=i;say.textContent=O[i][1];ob.innerHTML=O[i][2]}};r.oninput();</script></body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Dickinson's Delights, Glens Falls NY</title><meta name="description" content="Pies, crepes, breads and cakes at 122 Bay Street, Glens Falls.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Quicksand:wght@500;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--v:#4a1062;--p:#ffa3d1}
+body{background:var(--v);color:#fff;font-family:Quicksand,sans-serif;font-weight:500;font-size:1.2rem}
+h1,h2{font-family:"Titan One",sans-serif;font-weight:400;line-height:1}h1{font-size:clamp(2.7rem,7.4vw,6.2rem);color:var(--p)}h2{font-size:clamp(1.9rem,4.2vw,3.1rem)}
+.hero{padding-top:2rem}.hero p{font-size:1.32rem;margin-top:.7rem}#b{margin-top:1rem;background:var(--p);color:#2c0540;border:0;border-radius:99px;padding:.9rem 1.8rem;font:700 1.2rem Quicksand,sans-serif;cursor:pointer}#say{min-height:3em}
+.pi{position:relative;margin-top:1rem;background:#e2a04a;border-radius:34px 34px 0 0;padding:clamp(3.4rem,8vw,6rem) 0 clamp(2.4rem,5vw,3.6rem);text-align:center;overflow:hidden}.pi svg{position:absolute;top:0;left:0;width:100%;height:44px}
+#w{font:400 clamp(2.05rem,10.9vw,9rem)/1 "Titan One",sans-serif;color:#2c0540;display:flex;justify-content:center;white-space:nowrap}#a{display:inline-block;max-width:0;overflow:hidden;color:#d1122f;transition:max-width .8s cubic-bezier(.3,1.3,.5,1)}#a.in{max-width:3.2em}#gl{display:block;font:700 1.2rem Quicksand,sans-serif;color:#2c0540;margin-top:.8rem;min-height:1.6em}
+.mn{background:var(--p);color:#2c0540;padding:3.4rem 0}.mn p{font-size:1.34rem;max-width:46ch;margin-top:.8rem}.visit a{color:#fff}
+@media(prefers-reduced-motion:reduce){#a{transition:none}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Dickinson's Delights</h1><p>Sometimes one pie needs two fruits.</p><button id="b">Add the apple</button><p id="say" aria-live="polite">Right now it's just a berry pie with a spelling problem.</p></div><div class="pi"><svg viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1200v14q-25 30-50 0t-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0-50 0z" fill="#b8701f"/></svg><div id="w" aria-hidden="true"><span>br</span><span id="a">apple</span><span>berry</span></div><span id="gl"></span></div></section>
+<section class="mn"><div class="wrap"><h2>Pie is only the start</h2><p>Sweet and savory crepes, breads, brownies, cakes, soups and sandwiches. Catering and party platters too, so ask when you call.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><p style="margin-top:1rem">Open from 8:30 am midweek.<br>Call for this week's days and times.</p></div><div><h2>Find us</h2><p>122 Bay Street<br>Glens Falls, NY 12801</p><a href="https://www.google.com/maps/search/?api=1&query=Dickinsons+Delights+122+Bay+St+Glens+Falls+NY">Get directions</a><a href="tel:+15183076239">Call 518-307-6239</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let n=0;const S=[['Add the apple','Right now it\'s just a berry pie with a spelling problem.',''],['Say it three times','Brappleberry. Mixed berries and apple, one crust.','noun: the reason you came in'],['Take the apple out','Brappleberry, brappleberry, brappleberry. You\'ve earned a slice.','noun: also fun to order']];function d(){b.textContent=S[n][0];say.textContent=S[n][1];gl.textContent=S[n][2];a.className=n?'in':''}b.onclick=()=>{n=(n+1)%3;d()};d();</script></body></html>
