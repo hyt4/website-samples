@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Lisa Becker Bakery, Altoona PA</title><meta name="description" content="Custom wedding cakes, birthday cakes, cookies and pies, made to order in Altoona.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Mulish:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--s:#9cc3ff;--n:#0d1f52}
+body{background:var(--s);color:var(--n);font-family:Mulish,sans-serif;font-size:1.2rem}
+h1,h2{font-family:"Yeseva One",serif;font-weight:400;line-height:1}h1{font-size:clamp(3.2rem,8.2vw,6.8rem)}h2{font-size:clamp(2rem,4.2vw,3.1rem)}
+.hero .wrap{padding-top:2rem;padding-bottom:0}.hero p{font-size:1.32rem;margin-top:.8rem;max-width:40ch}.pk{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}.pk button{background:#fff;color:var(--n);border:3px solid #fff;border-radius:99px;padding:.6rem 1.3rem;min-height:46px;font:700 1.1rem Mulish,sans-serif;cursor:pointer}.pk button[aria-pressed=true]{background:var(--n);border-color:var(--n);color:#fff}#say{min-height:1.7em}
+#dc{width:100%;max-width:860px;display:block;margin:.6rem auto 0}.mn{background:var(--n);color:#fff;padding:3.5rem 0}.mn p{font-size:1.34rem;max-width:48ch;margin-top:.8rem}
+@media(max-width:700px){#say{min-height:3.2em}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Lisa Becker Bakery</h1><p>Bring a photo of the dress. Lisa can put it on the cake.</p><div class="pk" id="pk"></div><p id="say" aria-live="polite"></p><svg id="dc" viewBox="0 0 860 470" role="img" aria-label="A wedding dress beside a matching wedding cake"></svg></div></section>
+<section class="mn"><div class="wrap"><h2>More than 25 years of baking</h2><p>Birthday and novelty cakes, cupcakes, pies, cookies, cheesecakes, eclairs and gobs. Everything is made to order, so call before you come by.</p></div></section>
+<section class="wrap visit"><div><h2>Ordering</h2><p style="margin-top:1rem">Call Tuesday to Saturday to talk through your cake.</p></div><div><h2>Where</h2><p>Altoona, Pennsylvania<br>Made to order, not a walk-in shop</p><a href="tel:+18149464964">Call 814-946-4964</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const D={Buttons:['A row of buttons, straight down the front.',(x,y,w,h)=>{let s='';for(let i=y+13;i<y+h-4;i+=23)s+=`<circle cx="${x+w/2}" cy="${i}" r="7" fill="#0d1f52"/>`;return s}],
+Pearls:['Hand-placed pearls. Hundreds, probably.',(x,y,w,h)=>{let s='',r=0;for(let j=y+13;j<y+h-5;j+=24,r++)for(let i=x+15+(r%2)*14;i<x+w-9;i+=28)s+=`<circle cx="${i}" cy="${j}" r="6" fill="#7f9fe0"/>`;return s}],
+Ruffles:['Ruffles all the way around.',(x,y,w,h)=>{let s='';for(let j=y+16;j<y+h+2;j+=24){let d=`M${x} ${j-12}V${j}`;const c=Math.max(2,Math.round(w/28)),q=w/c;for(let i=0;i<c;i++)d+=`q${q/2} 17 ${q} 0`;s+=`<path d="${d}V${j-12}z" fill="${(j-y)%48<24?'#ffd3e2':'#fff'}" stroke="#e58bb0" stroke-width="2.5"/>`}return s}],
+Sash:['A ribbon at the waist, and on every tier.',(x,y,w,h)=>`<path d="M${x} ${y+h-26}h${w}v20h-${w}z" fill="#e0245e"/>`]};
+let cur='';const tiers=[[610,122,110,82],[570,204,190,96],[525,300,280,118]];
+function show(k){cur=k;const f=D[k][1];let s='<defs><clipPath id="dr"><path d="M172 84q8 26 38 26t38-26l22 8q-4 60-14 98 76 92 98 228H66q22-136 98-228-10-38-14-98z"/></clipPath></defs><path d="M172 84q8 26 38 26t38-26l22 8q-4 60-14 98 76 92 98 228H66q22-136 98-228-10-38-14-98z" fill="#fff"/><g clip-path="url(#dr)">';
+s+=k=='Sash'?'<path d="M140 180h140v24H140z" fill="#e0245e"/>':k=='Ruffles'?f(50,214,320,204):k=='Buttons'?f(150,112,120,306):f(50,100,320,318);if(k=='Sash')s+='';s+='</g>';if(k=='Sash')s+='<path d="M210 192l-34-18v36zM210 192l34-18v36z" fill="#b3124a"/><path d="M204 198l-16 78 18-10 8-64zM214 198l18 74-18-8-6-62z" fill="#e0245e"/>';
+s+='<path d="M490 418h350l-18 22H508z" fill="#0d1f52"/><path d="M210 84V52q0-16 14-16" fill="none" stroke="#0d1f52" stroke-width="7" stroke-linecap="round"/><path d="M172 86q38-34 76 0" fill="none" stroke="#0d1f52" stroke-width="7" stroke-linecap="round"/>';
+tiers.forEach(([x,y,w,h])=>{s+=`<path d="M${x} ${y}h${w}v${h}h-${w}z" fill="#fff"/>${f(x,y,w,h)}<path d="M${x} ${y+h-1.5}h${w}" stroke="#9cc3ff" stroke-width="3"/>`});s+='<path d="M665 120q-34-24-20-44 12-12 20 4 8-16 20-4 14 20-20 44z" fill="#e0245e"/>';dc.innerHTML=s;say.textContent=D[k][0];[...pk.children].forEach(x=>x.setAttribute('aria-pressed',x.textContent==k))}
+Object.keys(D).forEach(k=>{const x=document.createElement('button');x.textContent=k;x.onclick=()=>show(k);pk.append(x)});show('Buttons');</script></body></html>

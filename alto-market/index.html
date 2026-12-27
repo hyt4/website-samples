@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Alto Market, Altoona PA</title><meta name="description" content="Italian meats, cheeses, subs and takeout dinners at 5933 6th Avenue, Altoona.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Hanken+Grotesk:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--p:#c4e05a;--o:#5c0a18}
+body{background:var(--p);color:var(--o);font-family:"Hanken Grotesk",sans-serif;font-size:1.22rem}
+h1,h2{font-family:Caprasimo,serif;font-weight:400;line-height:.95}h1{font-size:clamp(4rem,11.5vw,9.6rem)}h2{font-size:clamp(2rem,4.4vw,3.3rem)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:1.6rem;align-items:end;padding-top:2rem}.tx{align-self:center;padding-bottom:2rem}.hero p{font-size:1.34rem;margin-top:.8rem}#b{margin-top:1rem;background:var(--o);color:#fff;border:0;border-radius:8px;padding:.9rem 1.7rem;font:700 1.2rem "Hanken Grotesk",sans-serif;cursor:pointer}#say{min-height:3.1em}#sc{width:100%;display:block}
+.mn{background:var(--o);color:#fff;padding:3.5rem 0}.mn p{font-size:1.36rem;max-width:46ch;margin-top:.8rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:0}.tx{padding-bottom:0}#sc{max-width:340px;margin:0 auto}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div class="tx"><h1>Alto Market</h1><p>Italian meats, cheeses and subs. Say when.</p><button id="b">Slice some salami</button><p id="say" aria-live="polite">The scale is at zero. That won't do.</p></div><svg id="sc" viewBox="0 0 460 500" role="img" aria-label="A deli scale"><path d="M60 214h340l-26 44H86z" fill="#fff"/><path d="M214 256h32v34h-32z" fill="#5c0a18"/><path d="M104 286h252l34 214H70z" fill="#e8402a"/><circle cx="230" cy="394" r="88" fill="#fff"/><g id="tk"></g><path id="nd" d="M224 394l6-74 6 74z" fill="#e8402a"/><circle cx="230" cy="394" r="11" fill="#5c0a18"/><g id="pi"></g></svg></div></section>
+<section class="mn"><div class="wrap"><h2>From the counter to the car</h2><p>Made-to-order subs, hot sandwiches, house-made soup, and home-style dinners to take home. Call ahead and it'll be waiting.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><p style="margin-top:1rem">Monday to Friday, 11 am to 6 pm.<br>Shorter on Saturday. Call for hours.</p></div><div><h2>Find us</h2><p>5933 6th Avenue<br>Altoona, PA 16602</p><a href="https://www.google.com/maps/search/?api=1&query=Alto+Markets+5933+6th+Ave+Altoona+PA">Get directions</a><a href="tel:+18142012055">Call 814-201-2055</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let k='';for(let i=0;i<8;i++){const a=i*Math.PI/4,s=Math.sin(a),c=-Math.cos(a);k+=`<path d="M${230+s*80} ${394+c*80}L${230+s*(i%2?68:58)} ${394+c*(i%2?68:58)}" stroke="#5c0a18" stroke-width="${i%2?4:7}"/>`}tk.innerHTML=k;nd.style.transformOrigin='230px 394px';nd.style.transition='transform .5s cubic-bezier(.3,1.7,.5,1)';
+const T=['The scale is at zero. That won\'t do.','One slice. That\'s a taste.','A quarter pound. Respectable.','Getting somewhere.','Half a pound. Sandwiches are now possible.','You have company coming, clearly.','Three quarters. Somebody hide the bread.','Almost.','One pound. Now we need provolone.'];let n=0;
+const sl=i=>{const x=[230,176,286,222,150,310,198,264][i],y=200-[0,2,2,24,26,26,48,48][i];return `<g class="z"><ellipse cx="${x}" cy="${y+5}" rx="62" ry="17" fill="#7d1220"/><ellipse cx="${x}" cy="${y}" rx="62" ry="17" fill="#c9303a"/><g fill="#ffd9d2"><ellipse cx="${x-28}" cy="${y-3}" rx="7" ry="3"/><ellipse cx="${x+6}" cy="${y+6}" rx="8" ry="3"/><ellipse cx="${x+30}" cy="${y-4}" rx="6" ry="3"/><ellipse cx="${x-6}" cy="${y-8}" rx="6" ry="2.5"/></g></g>`};
+b.onclick=()=>{n=(n+1)%9;if(n){pi.insertAdjacentHTML('beforeend',sl(n-1));if(!matchMedia('(prefers-reduced-motion:reduce)').matches)pi.lastElementChild.animate([{transform:'translateY(-150px)',opacity:0},{transform:'none',opacity:1}],{duration:300,easing:'ease-in'})}else pi.innerHTML='';nd.style.transform=`rotate(${n*45}deg)`;say.textContent=T[n];b.textContent=n==8?'Wrap it up':n?'A little more':'Slice some salami'};</script></body></html>
