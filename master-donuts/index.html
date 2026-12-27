@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Master Homemade Donuts, West Warwick RI</title><meta name="description" content="Donuts made fresh every day at 1745 Main Street, West Warwick, Rhode Island. Fill a box and call it in.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--pink:#f9a9c6;--hot:#cf2464;--choc:#48231a;--gold:#ffcf5c}
+body{background:var(--gold);color:var(--choc);font-family:Nunito,sans-serif;font-size:1.15rem}
+h1,h2{font-family:"Titan One",sans-serif;font-weight:400;line-height:1.02}h1{font-size:clamp(2.7rem,6.6vw,5.4rem)}h2{font-size:clamp(1.8rem,4vw,2.8rem)}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:3rem;align-items:center;padding:3rem 0 4.5rem}
+.hero p{margin-top:1rem;max-width:36ch}.status{font-weight:800}
+.box{background:var(--pink);border:6px solid var(--choc);border-radius:10px;padding:1.25rem;box-shadow:inset 0 0 0 10px #fbc3d7}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
+.slot{background:none;border:0;padding:0;aspect-ratio:1;border-radius:50%;box-shadow:inset 0 0 0 3px rgba(72,35,26,.25)}
+.slot svg{width:100%}
+.pick{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.pick button{background:#fff;border:3px solid var(--choc);border-radius:99px;padding:.45rem 1rem;font-weight:800}
+.call{background:#fff;padding:1.1rem 1.25rem;margin-top:1.2rem;border-radius:10px}
+.btn{display:inline-block;background:var(--hot);color:#fff;font-weight:800;text-decoration:none;padding:.8rem 1.4rem;border-radius:99px;margin-top:1.25rem}
+.story{background:var(--choc);color:#fff;padding:4.5rem 0}.story p{font-size:1.25rem;max-width:54ch;margin-top:1rem}
+.visit{background:#fff;padding:4.5rem 0}.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}.visit h2{margin-bottom:1rem}
+@media(max-width:800px){.hero,.visit .wrap{grid-template-columns:1fr;gap:2.25rem}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><div><h1>Master Homemade Donuts</h1><p>Made fresh every day on Main Street in West Warwick.</p><p class="status" data-status></p>
+<div class="pick" id="pick" role="group" aria-label="Add a donut to the box"></div></div>
+<div><div class="box"><div class="grid" id="grid"></div></div><p class="call" id="order" aria-live="polite"></p></div></section>
+<section class="story"><div class="wrap"><h2>A family shop, start to finish</h2><p>The family learned the trade in the independent donut shops of Long Beach, California, then brought it to New England. The case has bear claws, apple fritters, jelly-filled and Boston cream, plus bagel and croissant sandwiches, coffee and bubble tea.</p></div></section>
+<section class="visit"><div class="wrap"><div><h2>Hours</h2><table class="hours" data-hours='[[6,15],[6,15],[6,15],[6,15],[6,15],[6,15],[6,15]]'></table></div><div><h2>Come by early</h2><p>1745 Main Street<br>West Warwick, RI 02893</p><a class="btn" href="tel:+14016155375">Call 401-615-5375</a><p style="margin-top:1rem"><a href="https://www.google.com/maps/search/?api=1&query=Master+Homemade+Donuts+1745+Main+St+West+Warwick+RI">Get directions</a></p></div></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const D={Glazed:['#e8ab5c','#f8dfae',1],Chocolate:['#d99a52','#5a2c1f',1],Strawberry:['#e8ab5c','#f27ba5',1],'Jelly-filled':['#dc9a4a','#fff4ea',0],'Boston cream':['#e8b566','#43201a',0]};let bx=['Glazed','Strawberry','Chocolate','Boston cream','Glazed'];
+function art(n){const [d,t,h]=D[n];return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="${d}"/><path d="M50 12c24 0 39 16 38 38s-8 20-14 30-14 5-25 8-20-2-27-12-12-15-10-28 14-36 38-36z" fill="${t}"/>${h?`<circle cx="50" cy="50" r="15" fill="#f9a9c6" stroke="${d}" stroke-width="6"/>`:n==='Jelly-filled'?'<circle cx="50" cy="50" r="10" fill="#c3203f"/>':'<circle cx="50" cy="50" r="7" fill="#ffe9a8"/>'}${n==='Strawberry'?'<path d="M28 34l8 4M66 26l-6 7M76 54l-8 2M34 70l7-5M62 76l-2-8" stroke="#fff" stroke-width="5" stroke-linecap="round"/>':''}</svg>`}
+function draw(){grid.replaceChildren(...Array.from({length:12},(_,i)=>{const b=document.createElement('button');b.className='slot';if(bx[i]){b.innerHTML=art(bx[i]);b.setAttribute('aria-label','Remove '+bx[i]);b.onclick=()=>{bx.splice(i,1);draw()}}else{b.disabled=true;b.setAttribute('aria-label','Empty spot')}return b}));
+const c={};bx.forEach(n=>c[n]=(c[n]||0)+1);const l=Object.entries(c).map(([n,k])=>k+' '+(n==='Boston cream'?n:n.toLowerCase())).join(', ');order.textContent=bx.length?`Your box: ${l}. ${bx.length<12?'Room for '+(12-bx.length)+' more.':'That is a full dozen. Call it in!'}`:'Your box is empty. Pick a donut to start.'}
+Object.keys(D).forEach(n=>{const b=document.createElement('button');b.textContent='Add '+(n==='Boston cream'?n:n.toLowerCase());b.onclick=()=>{if(bx.length<12){bx.push(n);draw()}};pick.append(b)});draw();
+</script></body></html>

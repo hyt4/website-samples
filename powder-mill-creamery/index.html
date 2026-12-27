@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Powder Mill Creamery, ice cream by the water in Greenville RI</title><meta name="description" content="Homemade ice cream beside the Waterman Reservoir at 777 Putnam Pike, Greenville, Rhode Island.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--pine:#184a40;--water:#8fd0dc;--berry:#d93f6c;--cream:#fffaf0}
+body{background:var(--water);color:var(--pine);font-family:Grandstander,sans-serif;font-weight:500;font-size:1.15rem}
+h1,h2{font-weight:900;line-height:1}h1{font-size:clamp(2.9rem,7.6vw,6.2rem)}h2{font-size:clamp(1.9rem,4.4vw,3.2rem)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:end;padding:3rem 0 0}
+.hero .txt{padding-bottom:4rem}.hero p{font-size:1.25rem;margin:1.2rem 0;max-width:34ch}
+.fl{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+.fl button{border:0;background:var(--cream);border-radius:99px;padding:.6rem 1.1rem;font-weight:700;display:flex;align-items:center;gap:.5rem}
+.fl button i{width:1.1rem;height:1.1rem;border-radius:50%;border:2px solid var(--pine)}
+.fl .clr{background:none;text-decoration:underline}
+#cone{width:100%;max-width:360px;margin:auto}
+#cone .s{animation:plop .35s cubic-bezier(.3,1.6,.5,1)}@keyframes plop{from{transform:translateY(-60px);opacity:0}}
+.shore{height:70px;width:100%}
+.facts{background:var(--pine);color:var(--cream);padding:2.5rem 0 5rem}
+.facts .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem}.facts p{margin-top:1rem;max-width:42ch}
+.visit{background:var(--cream);padding:4.5rem 0}.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem}.visit p{margin-top:1rem}
+.visit a{color:var(--berry);font-weight:700;margin-right:1.2rem}
+@media(max-width:800px){.hero,.facts .wrap,.visit .wrap{grid-template-columns:1fr;gap:2.25rem}.hero .txt{padding-bottom:0}#cone{max-width:260px}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><div class="txt"><h1>Powder Mill Creamery</h1><p>Homemade ice cream at a picnic table by the Waterman Reservoir.</p><h2 style="font-size:1.4rem">Stack a cone</h2><div class="fl" id="fl"></div><p id="say" aria-live="polite"></p></div>
+<svg id="cone" viewBox="0 0 300 560" role="img" aria-label="An ice cream cone with the flavors you pick"><g id="sc"></g><path d="M72 330H228L150 555z" fill="#e2a355" stroke="#184a40" stroke-width="6" stroke-linejoin="round"/><path d="M100 332l74 150M140 332l54 110M182 332l30 58M200 332l-74 150M160 332l-54 110M118 332l-30 58" stroke="#a96a22" stroke-width="5"/><rect x="62" y="314" width="176" height="30" rx="12" fill="#f0bb74" stroke="#184a40" stroke-width="6"/></svg></section>
+<svg class="shore" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path fill="#184a40" d="M0 40Q75 10 150 40T300 40 450 40 600 40 750 40 900 40 1050 40 1200 40V71H0z"/></svg>
+<section class="facts"><div class="wrap"><div><h2>More than fifty flavors</h2><p>All made here, with no artificial flavoring or dyes. The board changes, so check the window for today's list.</p></div><div><h2>Bring the dog</h2><p>There's shade, benches and plenty of picnic tables by the water. Ask at the window for a pup cup.</p></div></div></section>
+<section class="visit"><div class="wrap"><div><h2>When we're open</h2><p>Warm months, daily from noon into the evening. Call for opening day and closing time.</p></div><div><h2>Find the window</h2><p>777 Putnam Pike<br>Greenville, RI 02828</p><p><a href="https://www.google.com/maps/search/?api=1&query=Powder+Mill+Creamery+777+Putnam+Pike+Greenville+RI">Get directions</a><a href="tel:+14019490025">Call 401-949-0025</a></p></div></div></section></main>
+<script>
+const F=[['Mudpie','#6b4630'],['Cookie dough','#f1ddb3'],['Fudge brownie','#4b2a1e'],['Caramel pistachio','#a9c77f'],['Orange pineapple','#ffbe55'],['Coffee Heath bar','#c79a6b']];let st=[0,1,3];
+function draw(){sc.innerHTML=st.map((f,i)=>{const y=270-i*78,c=F[f][1];return `<g class="${i===st.length-1?'s':''}"><path d="M70 ${y+42}Q58 ${y-62} 150 ${y-66}T230 ${y+42}Q214 ${y+62} 198 ${y+44} 182 ${y+64} 165 ${y+46} 148 ${y+66} 130 ${y+46} 112 ${y+64} 98 ${y+44} 82 ${y+60} 70 ${y+42}z" fill="${c}" stroke="#184a40" stroke-width="6" stroke-linejoin="round"/>${i===st.length-1?`<path d="M104 ${y-20}q12-22 34-26" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="8" stroke-linecap="round"/>`:''}</g>`}).join('');
+say.textContent=st.length?'At the window, ask for '+st.map(i=>F[i][0].toLowerCase().replace('heath','Heath')).join(', ')+'.':'Pick up to three flavors.'}
+F.forEach(([n,c],i)=>{const b=document.createElement('button'),d=document.createElement('i');d.style.background=c;b.append(d,n);b.onclick=()=>{if(st.length===3)st.shift();st.push(i);draw()};fl.append(b)});
+const x=document.createElement('button');x.className='clr';x.textContent='Start over';x.onclick=()=>{st=[];draw()};fl.append(x);draw();
+</script></body></html>

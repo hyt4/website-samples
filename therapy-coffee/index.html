@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Therapy Coffee and RPM Records, Westerly RI</title><meta name="description" content="Locally roasted coffee, fresh pastries and vinyl records in Franklin Plaza, Westerly, Rhode Island.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Karla:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--plum:#38204f;--tang:#ff8242;--sky:#c3e6ec;--side:var(--tang)}
+body{background:var(--sky);color:var(--plum);font-family:Karla,sans-serif;font-size:1.15rem}
+h1,h2{font-family:Unbounded,sans-serif;font-weight:800;line-height:1.08}
+h1{font-size:clamp(2.1rem,5vw,4.1rem)}h2{font-size:clamp(1.5rem,3.2vw,2.4rem)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;padding:3.5rem 0 4.5rem}
+.hero p{margin-top:1.2rem;max-width:36ch}.status{font-weight:700}
+.sides{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.sides button{border:3px solid var(--plum);background:none;border-radius:99px;padding:.7rem 1.3rem;font-weight:700}
+.sides button[aria-pressed=true]{background:var(--plum);color:#fff}
+.deck{background:var(--plum);border-radius:18px;padding:6%;position:relative}
+.disc{transition:transform .6s;transform-style:preserve-3d}
+.disc.flip{transform:rotateY(180deg)}
+.disc g{transform-origin:200px 200px;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arm{position:absolute;right:4%;top:5%;width:26%;height:auto}
+.list{background:#fff;padding:4.5rem 0}
+.list .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem}
+.list li{display:flex;gap:1.25rem;align-items:baseline;padding:.9rem 0;border-bottom:2px solid var(--plum);font-size:1.3rem;font-weight:700}
+.list li span{font-weight:400;font-size:1.05rem;margin-left:auto;text-align:right}
+.visit{padding:4.5rem 0;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}.visit h2{margin-bottom:1.1rem}
+.visit a{font-weight:700;display:inline-block;margin:1rem 1.25rem 0 0}
+@media(max-width:800px){.hero,.list .wrap,.visit{grid-template-columns:1fr;gap:2.25rem}.hero{padding-top:2.25rem}.list li{font-size:1.15rem}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><div>
+<h1>Therapy Coffee and RPM Records</h1><p>One room in Franklin Plaza with locally roasted coffee on one side and crates of vinyl on the other.</p><p class="status" data-status></p>
+<div class="sides"><button id="a" aria-pressed="true">Side A: coffee</button><button id="b" aria-pressed="false">Side B: records</button></div></div>
+<div class="deck"><svg class="disc" id="disc" viewBox="0 0 400 400" role="img" aria-label="A record turning on a turntable"><g><circle cx="200" cy="200" r="196" fill="#17101f"/><g fill="none" stroke="#3d2f4c" stroke-width="2"><circle cx="200" cy="200" r="180"/><circle cx="200" cy="200" r="162"/><circle cx="200" cy="200" r="144"/><circle cx="200" cy="200" r="126"/><circle cx="200" cy="200" r="108"/></g><path d="M200 20A180 180 0 0 1 327 73L271 129A101 101 0 0 0 200 99z" fill="#fff" opacity=".1"/><circle id="lab" cx="200" cy="200" r="78" fill="#ff8242"/><path d="M165 180h56v26a24 24 0 0 1-24 24h-8a24 24 0 0 1-24-24zM221 188h10a11 11 0 0 1 0 22h-10" fill="none" stroke="#38204f" stroke-width="7"/><circle cx="200" cy="200" r="6" fill="#38204f"/></g></svg>
+<svg class="arm" viewBox="0 0 100 240" aria-hidden="true"><circle cx="72" cy="28" r="22" fill="#c3e6ec"/><path d="M72 28V150L38 205" fill="none" stroke="#c3e6ec" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 196l22 13-12 22-22-13z" fill="#ff8242"/></svg></div></section>
+<section class="list"><div class="wrap"><h2 id="lt"></h2><ol id="ll" aria-live="polite"></ol></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,[5.5,13],[5.5,13],[5.5,13],[5.5,13],[5.5,13],[7,14]]'></table></div>
+<div><h2>Find the shop</h2><p>105 Franklin Street, Unit 35<br>Franklin Plaza, Westerly, RI 02891</p><a href="https://www.google.com/maps/search/?api=1&query=Therapy+Coffee+105+Franklin+St+Westerly+RI">Get directions</a><a href="tel:+14013524222">Call 401-352-4222</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const S={a:['On the coffee side','#ff8242',[['Locally roasted coffee','ask what is brewing'],['Fresh pastries','muffins, pound cake, bars'],['Breakfast quiche','ask if it is on today'],['Pressed paninis','ask about today\'s']]],b:['On the record side','#7fd0c0',[['Crates to dig through','open when the coffee is'],['Something for the turntable','ask what just came in'],['A seat and a coffee','stay as long as you like']]]};
+function side(k){const s=S[k];lt.textContent=s[0];lab.setAttribute('fill',s[1]);disc.classList.toggle('flip',k==='b');a.setAttribute('aria-pressed',k==='a');b.setAttribute('aria-pressed',k==='b');
+ll.replaceChildren(...s[2].map(([n,d])=>{const li=document.createElement('li'),sp=document.createElement('span');li.textContent=n;sp.textContent=d;li.append(sp);return li}))}
+a.onclick=()=>side('a');b.onclick=()=>side('b');side('a');
+</script></body></html>
