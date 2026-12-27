@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Mikey David's Barber Shop, Ithaca NY</title><meta name="description" content="Traditional and modern cuts, flat tops and hot towel shaves at 222 Elmira Road, Ithaca.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Libre+Franklin:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--mus:#f7c843;--red:#cf2e2e;--blue:#1f4fa3;--ink:#1d2a44}
+body{background:var(--mus);color:var(--ink);font-family:"Libre Franklin",sans-serif;font-size:1.1rem}
+h1,h2{font-family:"Bowlby One",sans-serif;font-weight:400;line-height:1}h1{font-size:clamp(2.7rem,7vw,5.8rem)}h2{font-size:clamp(1.6rem,3.5vw,2.5rem)}
+.hero{display:grid;grid-template-columns:110px 1fr 340px;gap:3rem;align-items:center;padding:3rem 0}
+.pole{height:480px;border-radius:60px;border:10px solid #fff;background:repeating-linear-gradient(-45deg,#fff 0 24px,var(--red) 24px 48px,#fff 48px 72px,var(--blue) 72px 96px);background-size:100% 135.76px;animation:p 3s linear infinite}@keyframes p{to{background-position:0 -135.76px}}
+.hero p{font-size:1.2rem;margin-top:1rem;max-width:36ch}.cut{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.5rem}
+.cut button{background:#fff;border:0;padding:.7rem 1.1rem;font-weight:800}.cut button[aria-pressed=true]{background:var(--blue);color:#fff}
+#say{font-weight:600;min-height:3.2em}
+.old{background:var(--blue);color:#fff;padding:4rem 0}.old p{font-size:1.3rem;max-width:48ch;margin-top:1rem}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:1.75rem;padding-top:0}.pole{height:52px;border-width:0;border-radius:0;margin:0 -1.25rem}.hero svg{max-width:270px;margin:auto}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><div class="pole" aria-hidden="true"></div><div><h1>Mikey David's Barber Shop</h1><p>Traditional and modern cuts for adults and kids. <span data-status></span>.</p><div class="cut" id="ct" role="group" aria-label="Pick a cut"></div><p id="say" aria-live="polite"></p></div>
+<svg viewBox="0 0 340 440" role="img" aria-label="A customer wearing the cut you picked"><path d="M20 440Q24 340 170 332T320 440z" fill="#cf2e2e"/><path d="M132 270h76v76q-38 30-76 0z" fill="#a86a48"/><path d="M88 170Q88 92 170 92T252 170V218Q248 300 170 304 92 300 88 218z" fill="#c4855f"/><g id="hair"></g><ellipse cx="84" cy="204" rx="13" ry="24" fill="#c4855f"/><ellipse cx="256" cy="204" rx="13" ry="24" fill="#c4855f"/><path d="M116 180h36M188 180h36" stroke="#1d1a18" stroke-width="9" stroke-linecap="round"/><circle cx="135" cy="203" r="7" fill="#1d1a18"/><circle cx="205" cy="203" r="7" fill="#1d1a18"/><path d="M170 206l-9 32h17" fill="none" stroke="#8a5133" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g id="face"></g></svg></section>
+<section class="old"><div class="wrap"><h2>A family tradition since 1924</h2><p>Barbering in this family goes back a century. Come in for the talk as much as the haircut, and expect company on a busy Saturday.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[7.5,17],[7.5,17],[7.5,17],[7.5,17],[7.5,14.5]]'></table></div><div><h2>Find the shop</h2><p>222 Elmira Road, Suite 400<br>Ithaca, NY 14850</p><a href="https://www.google.com/maps/search/?api=1&query=Mikey+Davids+Barber+Shop+222+Elmira+Rd+Ithaca+NY">Get directions</a><a href="tel:+16072732898">Call 607-273-2898</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const M='<path d="M142 264q28 20 56 0" fill="none" stroke="#6d2a22" stroke-width="7" stroke-linecap="round"/>',H='fill="#1d1a18"';
+const C={'Flat top':[`<path d="M84 172 78 62H262L256 172 240 122H100z" ${H}/>`,M,'Level across the top, tight on the sides.'],'Military':[`<path d="M88 160Q92 84 170 82T252 160Q236 112 170 110T88 160z" ${H}/>`,M,'Short all over and easy to keep.'],'Modern fade':[`<path d="M92 138Q74 66 150 60 236 34 256 92 260 118 248 138 234 112 170 114T92 138z" ${H}/><path d="M88 176Q86 150 94 134M252 176Q254 150 246 134" stroke="#1d1a18" stroke-opacity=".45" stroke-width="9" fill="none"/>`,M,'Length on top, blended down to the skin.'],'Hot towel shave':[`<path d="M86 172Q78 76 170 72T254 172Q238 118 170 116T86 172z" ${H}/>`,'<path d="M88 222Q170 262 252 222 250 304 170 312 90 304 88 222z" fill="#fff" stroke="#c9d3e6" stroke-width="5"/><path d="M100 250q70 34 140 0M112 278q58 24 116 0" fill="none" stroke="#c9d3e6" stroke-width="5"/>','Lean back. The towel does the first half of the work.']};
+function pick(n){hair.innerHTML=C[n][0];face.innerHTML=C[n][1];say.textContent=C[n][2];[...ct.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===n))}
+Object.keys(C).forEach(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>pick(n);ct.append(b)});pick('Flat top');</script></body></html>

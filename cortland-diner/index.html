@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Cortland Diner, 117 Main Street, Cortland NY</title><meta name="description" content="Breakfast all day, lunch and dinner on Main Street in Cortland, New York.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Josefin+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--night:#14505c;--neon:#ff4f5e;--glow:#ffd9d2;--chrome:#d5e3e4;--cream:#fff8e6}
+body{background:var(--night);color:#fff;font-family:"Josefin Sans",sans-serif;font-size:1.2rem}
+h1{font:400 clamp(3.4rem,11vw,9rem)/1.25 Pacifico,cursive;color:#7e9da2;transition:color .1s,text-shadow .1s}
+.lit h1{color:var(--glow);text-shadow:0 0 6px var(--neon),0 0 22px var(--neon),0 0 48px var(--neon)}
+h2{font-weight:700;font-size:clamp(1.8rem,3.8vw,2.8rem);line-height:1.1}
+.hero{text-align:center;padding:2rem 0 3.5rem}.hero p{font-size:1.35rem;margin-top:.6rem}
+.sw{margin-top:1.3rem;border:2px solid var(--chrome);background:none;border-radius:99px;padding:.7rem 1.3rem .55rem;font-weight:700}
+.juke{background:var(--chrome);color:#173a42;padding:4rem 0}.juke .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:3.5rem;align-items:center}
+.juke p{margin-top:.8rem}.keys{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#8aa5a9;border:10px solid #fff;border-radius:26px 26px 8px 8px;padding:10px}
+.keys button{background:var(--cream);border:0;text-align:left;padding:.85rem .9rem .65rem;font-weight:600}.keys button[aria-pressed=true]{background:var(--neon);color:#2a0a0e}
+#say{font-weight:700;font-size:1.35rem;min-height:3em}
+.more{background:var(--neon);color:#2a0a0e;padding:3.5rem 0}.more p{font-size:1.35rem;max-width:50ch;margin-top:.8rem}
+@media(max-width:800px){.juke .wrap{grid-template-columns:1fr;gap:1.75rem}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero lit" id="hero"><div class="wrap"><h1>Cortland Diner</h1><p>Breakfast all day on Main Street.</p><p><b data-status></b></p><button class="sw" id="sw" aria-pressed="true">Turn the sign off</button></div></section>
+<section class="juke"><div class="wrap"><div><h2>Can't decide? Press a button</h2><p>There are more than 150 things on the menu. Start with one of these.</p><p id="say" aria-live="polite"></p></div><div class="keys" id="ks"></div></div></section>
+<section class="more"><div class="wrap"><h2>Bring everybody</h2><p>There's a kids' menu for 12 and under, vegetarian choices, and ten percent off for seniors. The diner caters, too.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[7,15],null,[7,20],[7,20],[7,20],[7,20],[7,20]]'></table></div><div><h2>Find us</h2><p>117 Main Street<br>Cortland, NY 13045</p><a href="https://www.google.com/maps/search/?api=1&query=Cortland+Diner+117+Main+St+Cortland+NY">Get directions</a><a href="tel:+16077538304">Call 607-753-8304</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+sw.onclick=()=>{const o=hero.classList.toggle('lit');sw.setAttribute('aria-pressed',o);sw.textContent=o?'Turn the sign off':'Turn the sign on'};
+const D=['Chicken and waffles','Corned beef hash and eggs','The Cortland skillet','Blueberry pancakes','Eggs Benedict','Chipped beef on toast','Chicken parmigiana','Homemade soup','Broccoli and ham omelet','Surprise me'];let last='';
+function pick(n){let x=n;if(n==='Surprise me'){do x=D[Math.floor(Math.random()*9)];while(x===last)}last=x;say.textContent='Tonight\'s answer: '.replace('Tonight\'s','Your')+x.replace(/^The /,'the ').replace(/^[A-Z](?=[a-z]+ (and|beef|pancakes|soup|parm))/,c=>c.toLowerCase())+'.';[...ks.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===x))}
+D.forEach(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>pick(n);ks.append(b)});pick(D[0]);</script></body></html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>The Dairy Barn, ice cream in Big Flats NY</title><meta name="description" content="Perry's ice cream and homemade Dippity Do Dahs flavors at 107 Hibbard Road, Big Flats.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Nunito+Sans:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--barn:#b3261e;--hay:#f4b740;--grass:#5d8f3a;--deep:#2c4a1c}
+body{background:#fffdf6;color:#33251f;font-family:"Nunito Sans",sans-serif;font-size:1.12rem}
+h1,h2{font-family:"Rammetto One",sans-serif;font-weight:400;line-height:1.05}h1{font-size:clamp(2.7rem,8.4vw,6.8rem)}h2{font-size:clamp(1.6rem,3.5vw,2.5rem)}
+.sky{padding:2.5rem 0 0;transition:background .3s,color .3s;text-align:center}
+.sky label{display:block;font-weight:800;margin-top:1.2rem;font-size:1.2rem}.sky input{width:min(30rem,100%);accent-color:var(--barn);height:2.2rem}
+#say{font-weight:700;font-size:1.2rem;min-height:3.2em;max-width:40ch;margin:auto}.sky svg{width:100%;height:auto;margin-top:-1rem}#sun{transition:transform .3s}
+.fl{background:var(--grass);color:#fff;padding:3.5rem 0}.fl .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}.fl{background:var(--deep)}.fl p{margin-top:.8rem;font-size:1.2rem;max-width:42ch}.fl h2{color:var(--hay)}
+@media(max-width:800px){.fl .wrap{grid-template-columns:1fr;gap:2rem}.sky svg{width:170%;margin-left:-35%;max-width:none}.sky{overflow:hidden}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="sky" id="sky"><div class="wrap"><h1>The Dairy Barn</h1><label for="r">What time are you coming?</label><input id="r" type="range" min="14" max="21" step="0.5" value="18.5"><p id="say" aria-live="polite"></p></div>
+<svg viewBox="0 0 1200 420" role="img" aria-label="A red barn on a hill with the sun lower the later you come"><circle id="sun" cx="190" cy="90" r="52" fill="#fff0a8"/><path d="M0 330Q300 230 620 300T1200 270V420H0z" fill="#79ab4c"/><path d="M0 380Q400 300 800 360T1200 340V420H0z" fill="#2c4a1c"/><g stroke="#fff" stroke-width="9" stroke-linejoin="round"><path d="M430 350V190L490 110 600 62 710 110 770 190V350z" fill="#b3261e"/><path d="M530 350V240H670V350z" fill="#8d1a14"/><path d="M530 240 670 350M670 240 530 350" fill="none"/></g><path d="M562 190h76" stroke="#fff" stroke-width="7"/><path id="win" d="M568 128h64v56h-64z" fill="#ffe28a" stroke="#fff" stroke-width="7"/><g stroke="#33251f" stroke-width="6" stroke-linejoin="round"><path d="M850 268h84l-42 92z" fill="#f4b740"/><path d="M844 268q-8-54 48-58t48 58z" fill="#ffd3dc"/><circle cx="892" cy="196" r="24" fill="#fff"/></g></svg></section>
+<section class="fl"><div class="wrap"><div><h2>Perry's since 1989</h2><p>The same Perry's Ice Cream people have been driving out for, plus coffee and something to eat.</p></div><div><h2>Homemade from Corning</h2><p>New owners Ben and Anna Calkins also run Dippity Do Dahs on Market Street, and they're bringing some of those homemade flavors here.</p></div></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><p>In season, Tuesday to Sunday, 2 to 9 pm. Call before you drive out in the colder months.</p></div><div><h2>Find the barn</h2><p>107 Hibbard Road<br>Big Flats, NY 14814</p><a href="https://www.google.com/maps/search/?api=1&query=The+Dairy+Barn+107+Hibbard+Rd+Big+Flats+NY">Get directions</a><a href="tel:+16072590032">Call 607-259-0032</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const mix=(a,b,t)=>'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*t))+')';
+function rd(){const v=+r.value,t=(v-14)/7,a=[156,214,242],b=[255,178,110],c=[74,72,128];const lo=t<.65?mix(a,b,t/.65):mix(b,c,(t-.65)/.35);sky.style.background=lo;sky.style.color=t>.85?'#fff':'#33251f';sun.setAttribute('transform',`translate(${150-t*30} ${t*t*230})`);
+const h=Math.floor(v),s=(h>12?h-12:h)+(v%1?':30':'')+' pm';say.textContent=`${s[0].toUpperCase()+s.slice(1)}. ${v<16?'Beat the line and take your time choosing.':v<18?'A cone before dinner. Nobody has to know.':v<20?'After-dinner ice cream, right on schedule.':v<21?'Last light. Good time for a milkshake.':'That\'s closing time, so come a little earlier.'}`}r.oninput=rd;rd();</script></body></html>
