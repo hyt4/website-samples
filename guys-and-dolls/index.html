@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Guys & Dolls Salon with Kid's Quarters, Cortland NY</title><meta name="description" content="Family hair styling at 20 Groton Avenue in downtown Cortland.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Quicksand:wght@500;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--lilac:#cdb8f2;--plum:#43205f;--tan:#ff8a4c}
+body{background:var(--lilac);color:var(--plum);font-family:Quicksand,sans-serif;font-weight:500;font-size:1.15rem}
+h1,h2{font-family:Chango,sans-serif;font-weight:400;line-height:1.02}h1{font-size:clamp(2.5rem,8vw,6.4rem)}h2{font-size:clamp(1.5rem,3.2vw,2.3rem)}
+.hero{text-align:center;padding:2.5rem 0 0}.hero p{margin-top:.8rem;font-size:1.25rem}
+.fam{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;align-items:end;max-width:900px;margin:1.5rem auto 0}
+.fam button{background:none;border:0;padding:0}.fam svg{width:100%;height:auto}.fam button:hover .h{transform:translateY(-4px)}.h{transition:transform .2s}
+#say{font-weight:700;background:var(--plum);color:#fff;padding:1rem;margin:0}
+.kid{background:var(--tan);color:#2c1040;padding:4rem 0}.kid p{margin-top:.9rem;font-size:1.25rem;max-width:46ch}
+@media(max-width:800px){.fam{gap:0}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Guys &amp; Dolls</h1><p>Hair for the whole family, in downtown Cortland.</p><p><b>Tap anybody to try a new style.</b></p><div class="fam" id="fam"></div></div><p id="say" aria-live="polite">Three chairs, three opinions.</p></section>
+<section class="kid"><div class="wrap"><h2>Kid's Quarters is in here too</h2><p>Bring the little ones along. The salon has a spot of its own for them, so one trip covers everybody.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[9,17],[9,17],[13,17],[10,17],[8,12]]'></table></div><div><h2>Find the salon</h2><p>20 Groton Avenue<br>Cortland, NY 13045</p><a href="https://www.google.com/maps/search/?api=1&query=Guys+and+Dolls+Salon+20+Groton+Ave+Cortland+NY">Get directions</a><a href="tel:+16077585437">Call 607-758-5437</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const P=[['Dad','#8d5a3b','#2f7f79',235,0],['Mom','#e0a680','#ffffff',235,0],['Kid','#c98a62','#ffd84d',300,0]],H=[
+[['A short, neat cut','<path d="M72 118Q70 52 130 50T188 118Q176 88 130 88T72 118z"/>'],['Curls up top','<circle cx="86" cy="82" r="24"/><circle cx="114" cy="62" r="26"/><circle cx="148" cy="62" r="26"/><circle cx="174" cy="84" r="23"/>'],['A side part','<path d="M70 126Q62 50 128 46 206 44 190 126 180 96 100 82 82 96 70 126z"/>']],
+[['A bob','<path d="M60 190V112Q62 42 130 42T200 112V190H172V108Q130 100 100 84 90 104 88 112V190z"/>'],['A big bun','<circle cx="130" cy="28" r="27"/><path d="M70 126Q66 46 130 46T190 126Q174 86 130 86T70 126z"/>'],['Long and loose','<path d="M52 262V112Q60 40 130 40T208 112V262H172V112Q130 104 102 84 90 104 88 112V262z"/>']],
+[['Pigtails','<circle cx="50" cy="112" r="25"/><circle cx="210" cy="112" r="25"/><path d="M68 120Q68 48 130 48T192 120Q172 84 130 84T68 120z"/>'],['Spikes','<path d="M70 118 62 62 92 78 104 34 130 66 158 34 168 78 200 62 190 118Q170 88 130 88T70 118z"/>'],['A bowl cut','<path d="M66 128Q62 46 130 46T194 128z"/>']]],C=['#2b1a14','#7b2d1f','#33203f'];
+P.forEach((p,i)=>{let k=0;const b=document.createElement('button');function d(){b.innerHTML=`<svg viewBox="0 0 260 ${p[3]+55}" aria-hidden="true"><g transform="translate(0 ${i===2?70:10})"><path d="M30 ${p[3]+60}Q34 214 130 212T230 ${p[3]+60}z" fill="${p[2]}"/><g class="h" fill="${C[(k+i)%3]}">${i===1?H[1][k][1]:''}</g><path d="M108 178h44v46q-22 16-44 0z" fill="${p[1]}" style="filter:brightness(.85)"/><ellipse cx="130" cy="134" rx="58" ry="64" fill="${p[1]}"/><g class="h" fill="${C[(k+i)%3]}">${i===1?H[1][k][1].replace(/V(190|262)H172V/,'V118H188V').replace(/V(190|262)z/,'V118z').replace(/M(60|52) (190|262)/,'M72 118'):H[i][k][1]}</g><circle cx="108" cy="140" r="5.5" fill="#1f1420"/><circle cx="152" cy="140" r="5.5" fill="#1f1420"/><path d="M110 166q20 16 40 0" fill="none" stroke="#1f1420" stroke-width="5" stroke-linecap="round"/></g></svg>`;b.setAttribute('aria-label',`${p[0]}: ${H[i][k][0].toLowerCase()}. Change style`)}d();b.onclick=()=>{k=(k+1)%3;d();say.textContent=`${H[i][k][0]} for ${i===2?'the kid':p[0]}.`};fam.append(b)});</script></body></html>

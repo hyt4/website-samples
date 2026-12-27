@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Rocky & Son Hairstyling, Binghamton NY</title><meta name="description" content="Haircuts at 509 Chenango Street, Binghamton. Tuesday to Saturday.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Karla:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--mar:#6d1230;--blu:#bcd9ea}
+body{background:var(--blu);color:var(--mar);font-family:Karla,sans-serif;font-size:1.15rem}
+h1,h2{font-family:Limelight,serif;font-weight:400;line-height:.95}h1{font-size:clamp(4rem,14vw,11rem)}h1 span{display:block;font-size:.5em;margin-left:1.6em}h2{font-size:clamp(1.8rem,3.8vw,2.8rem)}
+.hero{padding:2.5rem 0 3rem}.hero p{font-size:1.25rem;margin-top:1rem}
+.comb{background:var(--mar);color:#fff;padding:2.5rem 0 3rem}.comb label{font-weight:700;font-size:1.25rem}.comb svg{width:100%;height:auto;margin:1rem 0}.comb input{width:100%;height:2.4rem;accent-color:var(--blu)}#say{font-weight:700;min-height:1.6em}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><h1>Rocky <span>&amp; Son</span></h1><p>Hairstyling on Chenango Street. <b data-status></b>.</p></section>
+<section class="comb"><div class="wrap"><label for="r">Drag the comb</label><svg viewBox="0 0 1000 300" role="img" aria-label="Messy hair that straightens as the comb passes"><g id="hair" fill="none" stroke="#bcd9ea" stroke-width="6" stroke-linecap="round"></g><g id="cm"><rect x="-22" y="0" width="30" height="300" rx="9" fill="#fff"/><path id="teeth" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g></svg><input id="r" type="range" min="0" max="100" value="38"><p id="say" aria-live="polite"></p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[8.5,17],[8.5,17],[8.5,17],[8.5,17],[7.5,12]]'></table></div><div><h2>Find the shop</h2><p>509 Chenango Street<br>Binghamton, NY 13901</p><a href="https://www.google.com/maps/search/?api=1&query=Rocky+and+Son+Hairstyling+509+Chenango+St+Binghamton+NY">Get directions</a><a href="tel:+16077246818">Call 607-724-6818</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let t='';for(let y=8;y<300;y+=13)t+=`M4 ${y}h52`;teeth.setAttribute('d',t);
+function draw(){const c=+r.value*9.4+20;cm.setAttribute('transform',`translate(${c} 0)`);let h='';for(let i=0;i<15;i++){const y=14+i*19.4;let d='';for(let x=0;x<=1000;x+=10){const m=Math.min(1,Math.max(0,(x-c)/90)),w=m*(15*Math.sin(x/27+i*1.9)+11*Math.sin(x/61+i*3.1));d+=(x?'L':'M')+x+' '+(y+w).toFixed(1)}h+=`<path d="${d}"/>`}hair.innerHTML=h;say.textContent=+r.value>92?'There. That\'s better.':+r.value<8?'Rough morning?':'Keep going.'}r.oninput=draw;draw();</script></body></html>

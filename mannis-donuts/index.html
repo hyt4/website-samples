@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Manni's Donuts and Diner, Binghamton NY</title><meta name="description" content="Donuts made fresh daily, plus breakfast and lunch, at 1185 Vestal Avenue, Binghamton.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chewy&family=Rubik:wght@400;600&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--pink:#ff9ec4;--choc:#4b1f1c;--mint:#c9f0df}
+body{background:var(--pink);color:var(--choc);font-family:Rubik,sans-serif;font-size:1.1rem}
+h1,h2{font-family:Chewy,cursive;font-weight:400;line-height:.95}h1{font-size:clamp(4rem,12vw,9.5rem)}h2{font-size:clamp(2rem,4.2vw,3.1rem)}
+.hero{padding:2.2rem 0 4rem}.top{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}.top p{max-width:28ch;font-size:1.2rem}
+.shop{display:grid;grid-template-columns:.75fr 1.25fr;gap:2.5rem;margin-top:2rem;align-items:start}
+#case button{display:flex;align-items:center;gap:.8rem;width:100%;background:none;border:0;border-bottom:2px solid var(--choc);padding:.45rem 0;font-weight:600;text-align:left}#case svg{width:46px;flex:none}
+.box{background:#fff;padding:1.2rem;border-bottom:16px solid #e5d9d3;border-radius:6px}.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}.slots button{aspect-ratio:1;border:2px dashed #d9b9c6;border-radius:50%;background:none;padding:0}.slots button.on{border-color:transparent}
+#say{font-weight:600;margin-top:1rem;min-height:4.7em}#cl{background:none;border:0;padding:.3rem 0;text-decoration:underline;font-weight:600}
+.din{background:var(--choc);color:#fff;padding:4rem 0}.din p{font-size:1.25rem;max-width:48ch;margin-top:.8rem}.din h2{color:var(--pink)}
+@media(max-width:800px){.shop{grid-template-columns:1fr}#case{columns:2;column-gap:1rem}#case button{break-inside:avoid;font-size:.95rem;gap:.5rem}#case svg{width:34px}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><div class="top"><h1>Manni's Donuts</h1><p>Made fresh daily on Vestal Avenue. <b data-status></b>.</p></div><div class="shop"><div><h2>Fill a box</h2><div id="case"></div></div><div class="box"><div class="slots" id="slots"></div><p id="say" aria-live="polite"></p><button id="cl">Empty the box</button></div></div></section>
+<section class="din"><div class="wrap"><h2>It's a diner, too</h2><p>Egg sandwiches, hash and toast, Philly cheese steaks and grilled cheese. Get the homemade donut grilled if you've never tried it.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[6,14],[5.5,13],[5.5,13],[5.5,13],[5.5,13],[5.5,13],[6,14]]'></table></div><div><h2>Find us</h2><p>1185 Vestal Avenue<br>Binghamton, NY 13903</p><a href="https://www.google.com/maps/search/?api=1&query=Mannis+Donuts+1185+Vestal+Ave+Binghamton+NY">Get directions</a><a href="tel:+16077232217">Call 607-723-2217</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const D={'Boston cream':['#4b1f1c',0],'Red velvet':['#a81e35',1],'Peanut butter':['#c98f4a',1],'Jam filled':['#f6e9df',0],'Salted caramel':['#d9862f',1],'Cinnamon twist':['#b56a34',2]};
+const pic=n=>{const[c,t]=D[n];return t===2?'<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M22 84Q12 58 42 48T72 14M46 90Q80 74 58 50T36 16" fill="none" stroke="#e0a35c" stroke-width="20" stroke-linecap="round"/><path d="M22 84Q12 58 42 48T72 14" fill="none" stroke="#b56a34" stroke-width="8" stroke-linecap="round"/></svg>':`<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="52" r="45" fill="#e0a35c"/><path d="M50 12c26 0 39 18 38 39s-12 24-22 32-24 2-34 3S11 70 12 50 25 12 50 12z" fill="${c}"/>${t?'<circle cx="50" cy="51" r="14" fill="#fff"/>':n[0]==='J'?'<circle cx="50" cy="51" r="9" fill="#c4163a"/>':''}</svg>`};
+let box=['Boston cream','Red velvet','Boston cream'];function draw(){slots.innerHTML='';for(let i=0;i<12;i++){const b=document.createElement('button'),n=box[i];if(n){b.className='on';b.innerHTML=pic(n);b.setAttribute('aria-label','Take out '+n);b.onclick=()=>{box.splice(i,1);draw()}}else{b.disabled=true;b.setAttribute('aria-label','Empty space')}slots.append(b)}const c={};box.forEach(n=>c[n]=(c[n]||0)+1);const l=Object.keys(c).map(n=>c[n]+' '+n.replace(/^[A-Z]/,x=>n[0]==='B'?x:x.toLowerCase()));say.textContent=box.length?(box.length===12?'That\'s a dozen. Call it in: ':'So far: ')+l.join(', ')+'.':'An empty box is a sad box. Pick a donut.';cl.hidden=!box.length}
+for(const n in D){const b=document.createElement('button');b.innerHTML=pic(n)+n;b.onclick=()=>{if(box.length<12){box.push(n);draw()}};document.getElementById('case').append(b)}cl.onclick=()=>{box=[];draw()};draw();</script></body></html>

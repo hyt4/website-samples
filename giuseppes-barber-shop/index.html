@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Giuseppe's Barber Shop, North Kingstown RI</title><meta name="description" content="A barber shop at 135 Frenchtown Road, North Kingstown.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playball&family=Mulish:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--ox:#7a1f2b;--tile:#dfe8df;--ol:#5c6b2f}
+body{background-color:var(--tile);background-image:conic-gradient(#cddacd 25%,transparent 0 50%,#cddacd 0 75%,transparent 0);background-size:72px 72px;color:#2a1c1c;font-family:Mulish,sans-serif;font-size:1.12rem}
+h1{font:400 clamp(3.6rem,11vw,9rem)/1 Playball,cursive;color:#fff}h2{font:400 clamp(2rem,4.4vw,3.2rem)/1.1 Playball,cursive;color:var(--ox)}
+.hero{background:var(--ox);color:#fff;padding:2.5rem 0}.hero p{font-size:1.25rem;margin-top:.8rem}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;padding-top:2.5rem}.ch p{margin-top:.8rem;font-size:1.15rem;max-width:36ch}.ch button{background:var(--ol);color:#fff;border:0;padding:.8rem 1.4rem;font-weight:700;margin-top:1.2rem;border-radius:4px}#say{font-weight:700;min-height:3em}
+#seat,#post{transition:transform .35s ease-out}
+.visit{background:#fff;padding-inline:2.5rem!important;margin-bottom:3rem}
+@media(max-width:800px){.ch{grid-template-columns:1fr}.ch svg{max-width:300px;margin:auto}.visit{padding-inline:1.25rem!important}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Giuseppe's</h1><p>Barber shop on Frenchtown Road, North Kingstown.</p></div></section>
+<section class="wrap ch"><div style="padding-bottom:3rem"><h2>Have a seat</h2><p>Men's haircuts from a neighborhood barber. Pump the chair while you wait.</p><button id="pu">Pump the chair</button><p id="say" aria-live="polite">All the way down.</p></div>
+<svg viewBox="0 0 420 460" role="img" aria-label="A barber chair that rises as you pump it"><ellipse cx="200" cy="436" rx="110" ry="20" fill="#8d989b"/><rect x="180" y="290" width="40" height="145" fill="#c2ccce"/><g id="seat"><rect x="172" y="300" width="56" height="60" fill="#a4b0b3"/><rect x="112" y="256" width="180" height="46" rx="18" fill="#7a1f2b"/><path d="M126 262V140q0-26 26-26h72q26 0 26 26v122z" fill="#7a1f2b"/><rect x="152" y="76" width="72" height="36" rx="14" fill="#7a1f2b"/><path d="M112 214H90v42h30M264 214h40v42h-26M282 300l46 52h50" fill="none" stroke="#5c6b2f" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></g></svg></section>
+<section class="wrap visit"><div><h2>Hours</h2><p>Open Tuesday to Saturday. Call for today&#39;s hours.</p></div><div><h2>Find the shop</h2><p>135 Frenchtown Road<br>North Kingstown, RI 02852</p><a href="https://www.google.com/maps/search/?api=1&query=Giuseppes+Barber+Shop+135+Frenchtown+Rd+North+Kingstown+RI">Get directions</a><a href="tel:+14018841582">Call 401-884-1582</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let n=0;const S=['All the way down.','Up a little.','Getting there.','Perfect height. Same as last time?'];pu.onclick=()=>{n=(n+1)%4;seat.setAttribute('style',`transform:translateY(${-n*24}px)`);say.textContent=S[n];pu.textContent=n===3?'Let it down':'Pump the chair'};</script></body></html>

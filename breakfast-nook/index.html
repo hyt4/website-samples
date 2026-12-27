@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Breakfast Nook, North Kingstown RI</title><meta name="description" content="Breakfast on Post Road in North Kingstown, with real coffee milk.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gluten:wght@600;800&family=Sora:wght@400;600&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--cob:#1747b5;--milk:#e9c9a1;--sun:#ffd23f}
+body{background:var(--cob);color:#fff;font-family:Sora,sans-serif;font-size:1.08rem}
+h1,h2{font-family:Gluten,cursive;font-weight:800;line-height:1}h1{font-size:clamp(3.2rem,9.5vw,8rem)}h2{font-size:clamp(1.7rem,3.6vw,2.7rem)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center;padding:2.5rem 0 4rem}.hero p{margin-top:1rem;font-size:1.15rem}
+.hero label{display:block;font-weight:600;margin-top:1.8rem}.hero input{width:min(26rem,100%);height:2.4rem;accent-color:var(--sun)}#say{color:var(--sun);font-weight:600;min-height:3.2em}
+.fav{background:var(--sun);color:#1a2340;padding:4rem 0}.fav ul{margin-top:1.1rem;font:600 clamp(1.4rem,3.2vw,2.3rem)/1.35 Gluten,cursive}.fav p{margin-top:1.2rem;max-width:50ch}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero svg{max-width:230px;margin:auto}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><div><h1>Breakfast Nook</h1><p>Post Road, North Kingstown. <b data-status></b>.</p><label for="r">How do you like your coffee milk?</label><input id="r" type="range" min="0" max="100" value="45"><p id="say" aria-live="polite"></p></div>
+<svg viewBox="0 0 300 440" role="img" aria-label="A glass of coffee milk that darkens as you add syrup"><path d="M196 70 236 0" stroke="#ff5a4e" stroke-width="15" stroke-linecap="round"/><path id="m" d="M56 110H244L222 410Q220 424 206 424H94Q80 424 78 410z" fill="#d9ad7c"/><path d="M196 110 178 190" stroke="#ff5a4e" stroke-width="15" stroke-opacity=".45"/><path d="M46 60H254L228 412Q226 432 206 432H94Q74 432 72 412z" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><path d="M86 140 100 380" stroke="#fff" stroke-width="10" stroke-opacity=".5" stroke-linecap="round"/></svg></section>
+<section class="fav"><div class="wrap"><h2>People order</h2><ul><li>The massive Nook Special omelette</li><li>Banana pancakes</li><li>Two over easy with home fries</li><li>Silver dollar pancakes</li></ul><p>It's a small room and a popular one, so expect good company.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[7,14],[7,14],[7,14],[7,14],[7,14],[7,14],[7,14]]'></table></div><div><h2>Find the Nook</h2><p>6130 Post Road<br>North Kingstown, RI 02852</p><a href="https://www.google.com/maps/search/?api=1&query=Breakfast+Nook+6130+Post+Rd+North+Kingstown+RI">Get directions</a><a href="tel:+14018846108">Call 401-884-6108</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+function d(){const v=+r.value,a=[255,250,242],b=[214,166,115],c=[110,62,30],t=v/100,q=t<.5?a.map((x,i)=>x+(b[i]-x)*t*2):b.map((x,i)=>x+(c[i]-x)*(t-.5)*2);m.setAttribute('fill','rgb('+q.map(Math.round)+')');say.textContent=v<12?'That\'s just milk. Are you from out of state?':v<40?'Easy on the syrup. A gentle start.':v<70?'Just right. Very Rhode Island.':v<92?'Extra syrup. Bold.':'That\'s mostly syrup. We won\'t tell.'}r.oninput=d;d();</script></body></html>
