@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Lincoln Street Diner, Ithaca NY</title><meta name="description" content="Breakfast and lunch at 309 East Lincoln Street on the north side of Ithaca.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Rubik:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--red:#c5281c;--yolk:#ffc021;--steel:#5d666d;--sky:#e3f0f5;--ink:#2a2523}
+body{background:var(--sky);color:var(--ink);font-family:Rubik,sans-serif;font-size:1.1rem}
+h1,h2{font-family:Shrikhand,serif;font-weight:400;line-height:1.05;color:var(--red)}h1{font-size:clamp(2.9rem,7.4vw,6rem)}h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+.top{padding:2.75rem 0 1.75rem;display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:end}.top p{max-width:36ch;margin-top:.6rem}
+.grill{background:var(--steel);border-top:16px solid #3c4348;border-bottom:34px solid #3c4348;padding:1.5rem 0 2rem}
+#g{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;min-height:290px;align-content:flex-start}#g svg{width:140px;height:130px}@media(max-width:800px){#g{gap:.4rem;min-height:230px}#g svg{width:102px;height:95px}}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}.btns button{background:var(--yolk);border:0;border-radius:6px;font-weight:700;padding:.65rem 1rem}
+.btns .clr{background:none;color:#fff;text-decoration:underline}
+#say{color:#fff;font-weight:600;font-size:1.25rem;margin-top:1rem}
+.it{animation:drop .3s ease-out}@keyframes drop{from{opacity:0;transform:translateY(-24px)}}
+.ziffy{background:var(--red);color:#fff;padding:4.5rem 0}.ziffy h2{color:var(--yolk)}.ziffy p{font-size:1.35rem;max-width:46ch;margin-top:1rem}
+@media(max-width:800px){.top{grid-template-columns:1fr}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap top"><h1>Lincoln Street Diner</h1><div><p>Breakfast, burgers and homestyle specials on the north side of Ithaca.</p><p><b data-status></b></p></div></section>
+<section class="grill" aria-label="Build a breakfast"><div class="wrap"><div class="btns" id="bt"></div><div id="g" role="img" aria-label="The flat-top grill with what you ordered on it"></div><p id="say" aria-live="polite"></p></div></section>
+<section class="ziffy"><div class="wrap"><h2>Order the Ziffy</h2><p>Home fries and corn bread smothered in sausage gravy, or Cajun gravy if you like it hot. The diner itself used to be called Ziffy's.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[6.5,13.5],[6.5,13.5],[6.5,13.5],[6.5,13.5],[7,12]]'></table></div><div><h2>Find us</h2><p>309 East Lincoln Street<br>Ithaca, NY 14850</p><a href="https://www.google.com/maps/search/?api=1&query=Lincoln+Street+Diner+Ithaca+NY">Get directions</a><a href="tel:+16072161616">Call 607-216-1616</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const A={'Eggs':'<path d="M-62 6C-70-36-30-52 2-46 40-58 74-30 64 6 72 40 34 50 4 44-30 58-64 40-62 6z" fill="#fff"/><circle cx="-18" cy="-4" r="19" fill="#ffc021"/><circle cx="26" cy="4" r="19" fill="#ffc021"/>',
+'Pancakes':'<ellipse rx="66" ry="60" fill="#b8702a"/><ellipse rx="55" ry="50" fill="#e2a04c"/><rect x="-15" y="-14" width="30" height="26" rx="4" fill="#ffe88f"/>',
+'Home fries':'<g fill="#e8a93a" stroke="#a4661a" stroke-width="4"><rect x="-58" y="-30" width="34" height="30" rx="6"/><rect x="-14" y="-46" width="34" height="32" rx="6" transform="rotate(14)"/><rect x="24" y="-18" width="34" height="32" rx="6"/><rect x="-40" y="10" width="34" height="32" rx="6" transform="rotate(-9)"/><rect x="4" y="16" width="34" height="30" rx="6"/></g>',
+'Bacon':'<g fill="none" stroke-linecap="round"><path d="M-60-22q20-20 40 0t40 0 40 0M-60 24q20-20 40 0t40 0 40 0" stroke="#98261b" stroke-width="26"/><path d="M-60-22q20-20 40 0t40 0 40 0M-60 24q20-20 40 0t40 0 40 0" stroke="#f0b49b" stroke-width="7"/></g>',
+'A burger':'<circle r="52" fill="#5a2f1f"/><path d="M-46-44 44-46 48 42-42 46z" fill="#ffb52e"/><circle r="22" fill="#e8d9f0" stroke="#9c6fb5" stroke-width="5"/>',
+'Hash':'<path d="M-60 0q6-46 58-42t62 40-52 44-68-42z" fill="#8c3b2a"/><g fill="#f0cf86"><rect x="-34" y="-20" width="15" height="13"/><rect x="2" y="-26" width="15" height="13"/><rect x="22" y="2" width="15" height="13"/><rect x="-14" y="10" width="15" height="13"/><rect x="-42" y="6" width="13" height="12"/></g>'};
+let on=['Eggs','Home fries','Pancakes','Bacon','Eggs','Hash','A burger','Home fries'];
+function draw(){g.innerHTML=on.map((n,i)=>`<svg class="${i===on.length-1?'it':''}" viewBox="-75 -70 150 140">${A[n]}</svg>`).join('');
+const c={};on.forEach(n=>c[n]=(c[n]||0)+1);const l=Object.entries(c).map(([n,k])=>(k>1?k+' orders of '+n.toLowerCase().replace(/^a /,'')+(n==='A burger'?'s':''):n.toLowerCase()));say.textContent=on.length?'On the grill: '+l.join(', ')+(on.length===12?'. The grill is full.':'.'):'The grill is hot. What are you having?'}
+Object.keys(A).forEach(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{if(on.length<12){on.push(n);draw()}};bt.append(b)});const x=document.createElement('button');x.className='clr';x.textContent='Clear the grill';x.onclick=()=>{on=[];draw()};bt.append(x);draw();</script></body></html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Bruce's Pit Stop, oil changes and tires in Ithaca NY</title><meta name="description" content="Oil changes and tires at 334 Elmira Road, Ithaca, New York.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&family=Barlow:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--or:#ff6a13;--asph:#4a4f57;--line:#fff;--bl:#0b4fa0}
+body{background:#fff;color:#1d2733;font-family:Barlow,sans-serif;font-size:1.18rem}
+h1,h2{font-family:"Racing Sans One",sans-serif;font-weight:400;line-height:1}h1{font-size:clamp(3.3rem,10.5vw,8.6rem)}h2{font-size:clamp(1.9rem,4vw,3rem)}
+.hero{background:var(--or);padding:2.75rem 0 0}.hero p{font-size:1.35rem;margin:.9rem 0 1.5rem;max-width:36ch;font-weight:600}
+.btn{display:inline-block;background:var(--bl);color:#fff;font-weight:700;text-decoration:none;padding:.8rem 1.4rem;margin-bottom:2rem}
+.chk{height:44px;background:repeating-conic-gradient(#fff 0 25%,#1d2733 0 50%) 0 0/44px 44px}
+.odo{background:var(--asph);color:#fff;padding:4rem 0}.odo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.dig{display:flex;gap:5px;background:#1d2733;padding:12px;border-radius:8px;width:max-content;max-width:100%}
+.dig span{height:88px;width:58px;overflow:hidden;background:#f3f4f1;color:#1d2733;font:700 64px/88px Barlow;text-align:center;border-radius:3px}.dig span:last-child{background:var(--or)}
+.dig i{display:block;font-style:normal;transition:transform .5s}
+input[type=range]{width:100%;accent-color:var(--or);margin-top:1.5rem;height:2rem}label{font-weight:700;display:block;margin-top:1rem}
+#say{font-size:1.4rem;font-weight:700;margin-top:1rem;min-height:3.2em}
+.do{padding:4.5rem 0 0}.do div{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;margin-top:1rem}
+@media(max-width:800px){.odo .wrap,.do div{grid-template-columns:1fr;gap:1.75rem}.dig span{width:50px;height:76px;font-size:54px;line-height:76px}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Bruce's Pit Stop</h1><p>Oil changes and tires on Elmira Road. <span data-status></span>.</p><a class="btn" href="tel:+16072721179">Call 607-272-1179</a></div><div class="chk"></div></section>
+<section class="odo"><div class="wrap"><div><h2>Are you due?</h2><label for="r">Miles since your last oil change</label><input id="r" type="range" min="0" max="12000" step="250" value="4500"><p id="say" aria-live="polite"></p></div><div class="dig" id="dg" role="img"></div></div></section>
+<section class="wrap do"><h2>In the bays</h2><div><p><b>Oil changes.</b> Tell us the car and we'll check what it takes. If you want fluids topped up or tire pressure checked, say so when you pull in.</p><p><b>Tires.</b> Mounting, balancing and rotation. Bring the size from the sidewall when you call and we can tell you what's on hand.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,[8.5,17.5],[8.5,17.5],[8.5,17.5],[8.5,17.5],[8.5,17.5],null]'></table><p style="margin-top:.8rem">Call to ask about Saturdays.</p></div><div><h2>Pull in</h2><p>334 Elmira Road<br>Ithaca, NY 14850</p><a href="https://www.google.com/maps/search/?api=1&query=Bruces+Pit+Stop+334+Elmira+Rd+Ithaca+NY">Get directions</a><a href="tel:+16072721179">Call 607-272-1179</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+dg.innerHTML='<span><i></i></span>'.repeat(5);[...dg.querySelectorAll('i')].forEach(i=>i.innerHTML='0123456789'.split('').join('<br>'));
+function rd(){const v=+r.value;String(v).padStart(5,'0').split('').forEach((d,i)=>dg.querySelectorAll('i')[i].style.transform=`translateY(-${d*10}%)`);dg.setAttribute('aria-label',v+' miles');say.textContent=v<3000?'Probably fine for now. Your owner\'s manual has the exact interval.':v<7500?'Check your manual. Many cars are due somewhere in this range.':'Likely overdue. Check your manual, then come in.'}r.oninput=rd;rd();</script></body></html>

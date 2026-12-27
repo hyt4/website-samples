@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Pho Time, Vietnamese food in Collegetown, Ithaca</title><meta name="description" content="Pho, vermicelli, rice plates and Vietnamese coffee at 208 Dryden Road, Ithaca NY.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--jade:#0c6b52;--lime:#c9e265;--broth:#c98a3f;--bowl:#fff;--pale:#eaf5ea}
+body{background:var(--lime);color:#123d31;font-family:"Be Vietnam Pro",sans-serif;font-size:1.08rem}
+h1,h2{font-family:"Dela Gothic One",sans-serif;font-weight:400;line-height:1.05}h1{font-size:clamp(3.4rem,10vw,8.2rem)}h2{font-size:clamp(1.6rem,3.4vw,2.4rem)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;padding:3rem 0 4rem}.hero p{font-size:1.2rem;margin-top:1.2rem;max-width:32ch}
+#say{font-weight:700}
+.menu{background:var(--jade);color:#fff;padding:4.5rem 0}.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem 4rem;margin-top:1.75rem}
+.cols dt{font-weight:700;font-size:1.3rem;color:var(--lime)}.cols dd{margin:0}
+@media(max-width:800px){.hero,.cols{grid-template-columns:1fr}.hero svg{max-width:340px;margin:auto}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><div><h1>Pho Time</h1><p id="say"></p><p>Vietnamese cooking on Dryden Road. <span data-status></span>.</p></div>
+<svg viewBox="0 0 500 500" role="img" aria-label="A clock made from a bowl of pho, with chopsticks for hands"><circle cx="250" cy="250" r="240" fill="#0c6b52"/><circle cx="250" cy="250" r="226" fill="#fff"/><circle cx="250" cy="250" r="192" fill="#c98a3f"/><g fill="none" stroke="#fff6dc" stroke-width="9" stroke-linecap="round"><path d="M120 280q40-60 90-20t100-20 80 30M130 310q50-50 100-10t90-10 70 10M150 340q40-40 90-6t100-14"/></g><g fill="#a8443a"><path d="M170 150q40-30 76 0t-20 54-66-10z"/><path d="M270 140q50-14 64 22t-40 44-44-30z"/></g><g fill="#4f9a3c"><ellipse cx="345" cy="235" rx="30" ry="14" transform="rotate(35 345 235)"/><ellipse cx="150" cy="225" rx="28" ry="13" transform="rotate(-30 150 225)"/><circle cx="235" cy="365" r="11"/><circle cx="275" cy="378" r="11"/><circle cx="312" cy="352" r="11"/></g><path d="M330 330a42 42 0 0 1 70-46z" fill="#d6ea7b" stroke="#5f9a2c" stroke-width="7"/><g id="tk"></g><g id="hh"><path d="M243 262 246 130H254L257 262z" fill="#2b0f0b" stroke="#fff" stroke-width="4"/></g><g id="mh"><path d="M245 270 247 74H253L255 270z" fill="#2b0f0b" stroke="#fff" stroke-width="4"/></g><circle cx="250" cy="250" r="11" fill="#fff"/></svg></section>
+<section class="menu"><div class="wrap"><h2>What to order</h2><dl class="cols"><div><dt>House pho</dt><dd>Rare eye round, brisket, tripe, tendon and meatball in beef broth</dd></div><div><dt>Chicken pho</dt><dd>Chicken in chicken broth</dd></div><div><dt>Fried tofu pho</dt><dd>With your choice of chicken or vegetable broth</dd></div><div><dt>Summer rolls</dt><dd>Chicken, poached shrimp, shredded pork or tofu, with house peanut sauce</dd></div><div><dt>Vietnamese pancake</dt><dd>Crispy rice flour pancake with bean sprouts, scallions and shrimp or tofu</dd></div><div><dt>Vietnamese coffee</dt><dd>Hot or iced</dd></div></dl></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[11.5,22],[11,22],[11,22],[11,22],[11,22],[11,22.5],[11,22.5]]'></table></div><div><h2>Find us</h2><p>208 Dryden Road, Suite B<br>Ithaca, NY 14850</p><a href="https://www.google.com/maps/search/?api=1&query=Pho+Time+208+Dryden+Rd+Ithaca+NY">Get directions</a><a href="tel:+16072735030">Call 607-273-5030</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+tk.innerHTML=Array.from({length:12},(_,i)=>`<circle cx="250" cy="41" r="${i%3?5:9}" fill="#0c6b52" transform="rotate(${i*30} 250 250)"/>`).join('');
+function tick(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()),v=t=>+p.find(x=>x.type===t).value,h=v('hour'),m=v('minute');hh.setAttribute('transform',`rotate(${h%12*30+m/2} 250 250)`);mh.setAttribute('transform',`rotate(${m*6} 250 250)`);
+const t=(h%12||12)+':'+String(m).padStart(2,'0')+(h<12?' am':' pm');say.textContent=`It's ${t} in Ithaca. ${h<11?'Start planning lunch.':h<15?'Time for lunch.':h<17?'Time for an iced coffee.':h<22?'Time for dinner.':'Time to plan tomorrow\'s bowl.'}`}tick();setInterval(tick,15000);</script></body></html>

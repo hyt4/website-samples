@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>De Tasty Hot Pot, Ithaca NY</title><meta name="description" content="Hot pot, dumplings and spicy stews at 422 Eddy Street in Collegetown, Ithaca.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--chili:#d4210f;--deep:#6d0f0a;--milk:#fff1cf;--blue:#23408e}
+body{background:var(--blue);color:#fff;font-family:"Baloo 2",sans-serif;font-weight:500;font-size:1.2rem}
+h1,h2{font-weight:800;line-height:.98}h1{font-size:clamp(3.2rem,9vw,7.2rem)}h2{font-size:clamp(1.9rem,4vw,3rem)}
+.hero{padding:2.5rem 0 4rem;text-align:center}.hero p{margin-top:.5rem}
+#pot{max-width:620px;margin:1.5rem auto 0}#br{transition:fill .5s}
+.f{animation:plop .45s cubic-bezier(.3,1.5,.5,1)}@keyframes plop{from{transform:scale(0)}}.f{transform-box:fill-box;transform-origin:center}
+.ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.3rem}.ctl button{border:3px solid #fff;background:none;border-radius:10px;padding:.35rem 1rem;font-weight:700}.ctl button[aria-pressed=true]{background:#fff;color:var(--blue)}
+#say{font-weight:700;font-size:1.35rem;max-width:36ch;margin:1.2rem auto 0;min-height:3.2em}
+.also{background:var(--chili);padding:4rem 0}.also ul{columns:2;margin-top:1.2rem;font-size:1.4rem;font-weight:700}
+@media(max-width:800px){.also ul{columns:1}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><h1>De Tasty Hot Pot</h1><p>Sit down, light the burner, start dropping things in. <span data-status></span>.</p>
+<svg id="pot" viewBox="0 0 620 420" role="img" aria-label="A hot pot with the ingredients you pick"><path d="M20 190h52M548 190h52" stroke="#c9cfdb" stroke-width="30" stroke-linecap="round"/><path d="M60 170Q60 400 310 400T560 170z" fill="#9aa3b5"/><ellipse cx="310" cy="170" rx="256" ry="138" fill="#dfe4ee"/><ellipse id="br" cx="310" cy="172" rx="230" ry="118" fill="#d4210f"/><g id="it"></g></svg>
+<div class="ctl" role="group" aria-label="Broth"><button id="s" aria-pressed="true">Spicy broth</button><button id="m" aria-pressed="false">Mild broth</button></div><div class="ctl" id="ig" role="group" aria-label="Ingredients"></div><p id="say" aria-live="polite"></p></section>
+<section class="also"><div class="wrap"><h2>Also from the kitchen</h2><ul><li>Steamed or pan fried dumplings</li><li>Dan dan noodles with minced pork</li><li>Scallion pancakes</li><li>Dry hot pot</li><li>Hot and spicy stews</li><li>Kung pao lotus</li></ul></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[11,21.5],[11,21.5],null,[11,21.5],[11,21.5],[11,21.5],[11,21.5]]'></table></div><div><h2>Find us</h2><p>422 Eddy Street<br>Ithaca, NY 14850</p><a href="https://www.google.com/maps/search/?api=1&query=De+Tasty+Hot+Pot+422+Eddy+St+Ithaca+NY">Get directions</a><a href="tel:+16078212312">Call 607-821-2312</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const I={Beef:'<path d="M-34 4q4-30 34-26t32 18-20 26-46-18z" fill="#a8483f" stroke="#ffe3da" stroke-width="4"/><path d="M-20 0q18-14 40 0" stroke="#f6cfc4" stroke-width="6" fill="none"/>',Fish:'<path d="M-34-10q34-16 66 4l-6 22q-34-14-58 0z" fill="#fff" stroke="#e5c9b5" stroke-width="4"/>',Prawns:'<path d="M22-20a28 28 0 1 0 6 32" fill="none" stroke="#ff8a5c" stroke-width="17" stroke-linecap="round"/>',Tofu:'<rect x="-24" y="-20" width="46" height="38" rx="6" fill="#fff6de" stroke="#e0c890" stroke-width="4"/>',Lotus:'<circle r="28" fill="#f7e6c8" stroke="#c9a26a" stroke-width="4"/><g fill="#b98d55"><circle r="5"/><circle cx="13" cy="-7" r="5"/><circle cx="-13" cy="-7" r="5"/><circle cx="8" cy="13" r="5"/><circle cx="-8" cy="13" r="5"/></g>',Cabbage:'<path d="M-32 10q-8-36 30-32 40-6 34 28-14 18-32 8-20 12-32-4z" fill="#a7d06a"/><path d="M-2-16v28" stroke="#fff" stroke-width="6"/>',Potato:'<ellipse rx="32" ry="21" fill="#f3cf6c" stroke="#c99a35" stroke-width="4"/>'};
+const P=[[210,120],[310,92],[410,122],[160,180],[460,184],[262,186],[362,196]];let on=['Beef','Tofu','Lotus'],hot=true;
+function draw(l){it.innerHTML=Object.keys(I).map((n,i)=>on.includes(n)?`<g transform="translate(${P[i]}) scale(1.25)"><g class="${n===l?'f':''}">${I[n]}</g></g>`:'').join('');br.setAttribute('fill',hot?'#d4210f':'#fff1cf');s.setAttribute('aria-pressed',hot);m.setAttribute('aria-pressed',!hot);[...ig.children].forEach(b=>b.setAttribute('aria-pressed',on.includes(b.textContent)));say.textContent=on.length?`Your pot: ${hot?'spicy':'mild'} broth with ${on.map(x=>x.toLowerCase()).join(', ')}.`:'The broth is ready. Pick something to drop in.'}
+Object.keys(I).forEach(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{const h=on.includes(n);on=h?on.filter(x=>x!==n):[...on,n];draw(h?'':n)};ig.append(b)});s.onclick=()=>{hot=true;draw()};m.onclick=()=>{hot=false;draw()};draw();</script></body></html>

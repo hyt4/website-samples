@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Honeyduke Confections, bakery in Elmira NY</title><meta name="description" content="A family-owned, allergen-friendly bakery at 1849 West Water Street, Elmira, New York.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--plum:#5a1e5c;--lilac:#d9c2f0;--butter:#ffe27a;--mint:#bfe6cf;--crust:#c47a35}
+body{background:var(--lilac);color:#3b123d;font-family:Figtree,sans-serif;font-size:1.12rem}
+h1,h2{font-family:Caprasimo,serif;font-weight:400;line-height:1.02;color:var(--plum)}h1{font-size:clamp(2.9rem,8vw,6.4rem)}h2{font-size:clamp(1.8rem,4vw,2.9rem)}
+.hero{padding:3rem 0 0;text-align:center}.hero p{font-size:1.25rem;max-width:42ch;margin:1rem auto 0}
+.shelf{margin-top:2rem}.ask{background:var(--butter);padding:4.25rem 0}.ask .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}.ask p{margin-top:.9rem}
+.tick{display:flex;flex-wrap:wrap;gap:.6rem}.tick label{background:#fff;border-radius:99px;padding:.55rem 1.1rem;font-weight:600;display:flex;gap:.5rem;align-items:center}.tick label:has(:checked){background:var(--plum);color:#fff}
+#say{font-size:1.4rem;font-weight:800;color:var(--plum);min-height:4.4em}
+.case{background:var(--plum);color:#fff;padding:4.25rem 0}.case h2{color:var(--butter)}.case p{font-size:1.3rem;max-width:50ch;margin-top:.9rem}
+@media(max-width:800px){.ask .wrap{grid-template-columns:1fr;gap:1.75rem}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Honeyduke Confections</h1><p>A mom and pop bakery in Elmira where everything is made from scratch, including plenty for people who usually get left out.</p><p><b data-status></b></p></div>
+<svg class="shelf" viewBox="0 0 1200 300" width="100%" role="img" aria-label="A bakery shelf with bread, a cinnamon roll, a cake, a croissant and a cookie"><g stroke="#5a1e5c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M70 256V170Q60 110 130 108H250Q316 112 306 170V256z" fill="#c47a35"/><path d="M130 142l22 36M178 138l22 36M226 142l22 36" fill="none"/><circle cx="430" cy="180" r="76" fill="#e5a85c"/><path d="M430 180q0-22 22-20t20 34-46 34-50-46 58-54 62 40" fill="none"/><path d="M385 118q20 30 44 12t50 10q10-22-12-30-46-22-82 8z" fill="#fff"/><path d="M570 256V160H770V256z" fill="#bfe6cf"/><path d="M570 160q0-34 100-34t100 34q-10 30-32 6-16 34-38 4-20 30-42 0-22 32-40-4-24 24-48-6z" fill="#fff"/><path d="M670 126V96" fill="none"/><circle cx="670" cy="86" r="11" fill="#e5566d"/><path d="M826 246Q820 130 916 128T1010 246Q986 262 968 226 916 180 866 226 850 262 826 246z" fill="#e5a85c"/><path d="M880 140l-12 74M952 140l12 74M916 130v62" fill="none"/><circle cx="1106" cy="196" r="60" fill="#d9954c"/></g><g fill="#5a1e5c"><circle cx="1086" cy="176" r="9"/><circle cx="1124" cy="186" r="9"/><circle cx="1096" cy="218" r="9"/><circle cx="1130" cy="222" r="8"/></g><path d="M0 256H1200V300H0z" fill="#5a1e5c"/></svg></section>
+<section class="ask"><div class="wrap"><div><h2>What do you avoid?</h2><p>Tick what applies and take the question with you. The bakery isn't a dedicated gluten-free kitchen, so always ask how an item was made.</p></div><div><div class="tick" id="tk"></div><p id="say" aria-live="polite"></p></div></div></section>
+<section class="case"><div class="wrap"><h2>In the case</h2><p>Gluten-free loaves, vegan cinnamon rolls and croissants, breakfast paninis, cakes and drinks, next to traditional bakes. The day's selection changes, so call if you have your heart set on something.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[9,16],[7,16],[7,16],[7,17],[9,15]]'></table></div><div><h2>Find the bakery</h2><p>1849 West Water Street, Unit 7<br>Elmira, NY 14905</p><a href="https://www.google.com/maps/search/?api=1&query=Honeyduke+Confections+1849+W+Water+St+Elmira+NY">Get directions</a><a href="tel:+16072152183">Call 607-215-2183</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+['Gluten','Dairy','Eggs','Nuts','Soy'].forEach(n=>{const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.value=n.toLowerCase();c.checked=n==='Gluten';c.onchange=rd;l.append(c,n);tk.append(l)});
+function rd(){const v=[...tk.querySelectorAll(':checked')].map(x=>x.value);say.textContent=v.length?`"What do you have today without ${v.length>1?v.slice(0,-1).join(', ')+' or '+v.at(-1):v[0]}, and could it have touched any?"`:'"What came out of the oven most recently?"'}rd();</script></body></html>

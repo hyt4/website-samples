@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Gary's Barber Shop, Ithaca NY</title><meta name="description" content="A small walk-in barber shop at 902 West Seneca Street, Ithaca.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Cabin:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--tonic:#0f7f86;--talc:#f4f7f6;--rose:#f3b7b0;--hair:#5b3320;--ink:#13353a}
+body{background:var(--rose);color:var(--ink);font-family:Cabin,sans-serif;font-size:1.15rem}
+h1,h2{font-family:"Yeseva One",serif;font-weight:400;line-height:1.05}h1{font-size:clamp(3rem,7.6vw,6rem)}h2{font-size:clamp(1.8rem,3.8vw,2.7rem)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:3rem 0 0}.hero p{margin-top:1rem;max-width:36ch;font-size:1.25rem}
+label{display:block;font-weight:700;margin-top:1.75rem}input[type=range]{width:100%;max-width:26rem;accent-color:var(--tonic);height:2.2rem}
+#say{font-weight:700;min-height:3.2em}#hr path{transition:stroke-width .25s}
+.hero svg{max-width:430px;margin:auto}
+.walk{background:var(--tonic);color:#fff;padding:4rem 0}.walk p{font-size:1.35rem;max-width:44ch;margin-top:.9rem}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:1.5rem}.hero svg{max-width:300px}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="wrap hero"><div><h1>Gary's Barber Shop</h1><p>A small, friendly shop on West Seneca Street. <span data-status></span>.</p><label for="r">How short on the sides?</label><input id="r" type="range" min="0" max="8" value="3"><p id="say" aria-live="polite"></p></div>
+<svg viewBox="0 0 400 470" role="img" aria-label="A customer whose side hair gets longer or shorter as you move the slider"><path d="M40 470Q50 350 200 345T360 470z" fill="#f4f7f6"/><path d="M160 290h80v70q-40 34-80 0z" fill="#d99a78"/><g id="hr" fill="none" stroke="#5b3320" stroke-linecap="round"><path d="M112 232Q100 170 122 128"/><path d="M288 232Q300 170 278 128"/></g><path d="M110 170Q110 80 200 80T290 170V230Q286 318 200 322 114 318 110 230z" fill="#ecb492"/><path d="M106 150Q96 58 178 46 262 24 292 84 306 116 294 152 280 112 238 112 190 122 150 108 118 116 106 150z" fill="#5b3320"/><ellipse cx="106" cy="212" rx="14" ry="26" fill="#ecb492"/><ellipse cx="294" cy="212" rx="14" ry="26" fill="#ecb492"/><path d="M146 184q18-12 36 0M218 184q18-12 36 0" stroke="#5b3320" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="165" cy="208" r="7" fill="#13353a"/><circle cx="236" cy="208" r="7" fill="#13353a"/><path d="M200 212l-9 34h16" fill="none" stroke="#c07c5c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M168 276q32 24 64 0" fill="none" stroke="#8f3d33" stroke-width="7" stroke-linecap="round"/></svg></section>
+<section class="walk"><div class="wrap"><h2>No appointment? Come in</h2><p>Walk-ins are welcome. If you want to know how long the wait is, call the shop.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[8.5,15.5],[8.5,15.5],[8.5,15.5],[8.5,15.5],[8,12]]'></table></div><div><h2>Find the shop</h2><p>902 West Seneca Street<br>Ithaca, NY 14850</p><a href="https://www.google.com/maps/search/?api=1&query=Garys+Barber+Shop+902+W+Seneca+St+Ithaca+NY">Get directions</a><a href="tel:+16072793831">Call 607-279-3831</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+function rd(){const v=+r.value;document.querySelectorAll('#hr path').forEach(p=>{p.setAttribute('stroke-width',4+v*5)});say.textContent=v?`Ask for a number ${v} on the sides. That leaves about ${v%8===0?'1 inch':({1:'1/8',2:'1/4',3:'3/8',4:'1/2',5:'5/8',6:'3/4',7:'7/8'})[v]+' inch'}.`:'No guard. That is right down to stubble.'}r.oninput=rd;rd();</script></body></html>
