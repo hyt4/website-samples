@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>The Middle of Nowhere Diner, Exeter RI</title><meta name="description" content="All-day breakfast and big portions at 222 Nooseneck Hill Road, Exeter, Rhode Island.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Asap:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--sky:#cfe3e6;--pine:#123f3a;--red:#e2362b}
+body{background:var(--sky);color:var(--pine);font-family:Asap,sans-serif;font-size:1.15rem}
+h1,h2{font-family:Bungee,sans-serif;font-weight:400;line-height:1}h1{font-size:clamp(2.1rem,7.2vw,5.9rem)}h2{font-size:clamp(1.5rem,3.2vw,2.4rem)}
+.hero{padding:2.3rem 0 0}.hero p{margin-top:.8rem;font-size:1.2rem}.hero label{display:block;font-weight:700;margin-top:1rem}.hero input{width:min(30rem,100%);height:2.4rem;accent-color:var(--red)}
+#say{font:400 1.25rem/1.3 Bungee,sans-serif;color:#b3241b;min-height:2.7em}
+.road svg{width:100%;height:clamp(250px,34vw,400px)}
+.eat{background:var(--red);color:#fff;padding:3.8rem 0}.eat p{font-size:1.3rem;font-weight:700;max-width:46ch;margin-top:.8rem}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>The Middle of Nowhere Diner</h1><p>Nooseneck Hill Road, Exeter. <b data-status></b>.</p><label for="r">Keep driving</label><input id="r" type="range" min="0" max="100" value="0"><p id="say" aria-live="polite"></p></div>
+<div class="road"><svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A car driving past trees until a diner appears"><g id="far" fill="#8fb5b3"></g><path d="M0 322h1200v78H0z" fill="#3c4648"/><g id="w"></g><g id="ln" fill="#fff"></g><g transform="translate(520 292)"><path d="M0 50V26q0-8 10-9l26-3 22-24q4-4 10-4h52q7 0 11 6l16 24 22 4q9 2 9 11v19z" fill="#fff"/><path d="M48 14 64-4h22v18zM94-4h22l12 18H94z" fill="#123f3a"/><circle cx="40" cy="52" r="16" fill="#1b2324"/><circle cx="140" cy="52" r="16" fill="#1b2324"/><circle cx="40" cy="52" r="6" fill="#cfe3e6"/><circle cx="140" cy="52" r="6" fill="#cfe3e6"/></g></svg></div></section>
+<section class="eat"><div class="wrap"><h2>Worth the drive</h2><p>All-day breakfast, eggs Benedict, banana pancakes, apple cinnamon pancakes and portions you may be taking home.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[6,15],[6,16],[6,16],[6,16],[6,16],[6,20],[6,20]]'></table></div><div><h2>Find nowhere</h2><p>222 Nooseneck Hill Road<br>Exeter, RI 02822</p><a href="https://www.google.com/maps/search/?api=1&query=Middle+of+Nowhere+Diner+222+Nooseneck+Hill+Rd+Exeter+RI">Get directions</a><a href="tel:+14013978855">Call 401-397-8855</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const tree=(x,b,h)=>`<path d="M${x} ${b-h}l${h*.3} ${h*.5}h-${h*.12}l${h*.2} ${h*.4}H${x-h*.38}l${h*.2} -${h*.4}h-${h*.12}z"/>`;let z=5;const R=()=>(z=(z*16807)%2147483647)/2147483647;let a='',b='';for(let x=-50;x<2000;x+=62)a+=tree(x+R()*30,322,120+R()*80);for(let x=-60;x<2750;x+=105)b+=tree(x+R()*50,324,170+R()*100);far.innerHTML=a;
+w.innerHTML=`<g fill="#123f3a">${b}</g><g transform="translate(3020 0)"><path d="M0 322V206h380v116z" fill="#fff"/><path d="M-16 206q0-34 34-34h344q34 0 34 34z" fill="#e2362b"/><path d="M0 286h380v16H0z" fill="#e2362b"/><g fill="#ffd76a"><path d="M24 226h62v46H24zM102 226h62v46h-62zM238 226h50v46h-50zM304 226h54v46h-54z"/></g><path d="M178 222h46v100h-46z" fill="#123f3a"/><path d="M186 172V96h10v76z" fill="#123f3a"/><rect x="86" y="42" width="210" height="66" rx="10" fill="#e2362b"/><text x="191" y="90" text-anchor="middle" font-family="Bungee,sans-serif" font-size="44" fill="#fff">EAT</text></g><g fill="#123f3a">${tree(3560,324,220)+tree(3680,324,180)}</g>`;
+let l='';for(let x=0;x<4200;x+=120)l+=`<rect x="${x}" y="368" width="64" height="8"/>`;ln.innerHTML=l;
+function d(){const v=+r.value,x=v*26.4;w.setAttribute('transform',`translate(${-x} 0)`);ln.setAttribute('transform',`translate(${-x} 0)`);far.setAttribute('transform',`translate(${-x*.25} 0)`);say.textContent=v<12?'Nothing out here.':v<35?'Trees.':v<58?'More trees.':v<80?'Are we lost?':v<95?'Wait. Is that a sign?':'You made it. Hope you\'re hungry.'}r.oninput=d;d();</script></body></html>
