@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Caruso's Pastry Shop, Utica NY</title><meta name="description" content="Cannoli, cookies and Italian pastry at 707 Bleecker Street, Utica, since 1925.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--c:#3b1c10;--p:#ffc2d1}
+body{background:var(--c);color:#fff;font-family:"Josefin Sans",sans-serif;font-size:1.25rem}
+h1,h2{font-family:Limelight,serif;font-weight:400;line-height:.95}h1{font-size:clamp(4rem,15.5vw,13rem);color:var(--p)}h2{font-size:clamp(2.1rem,4.6vw,3.5rem);color:var(--p)}
+.hero{padding-top:2rem;text-align:center}.hero p{font-size:1.35rem;margin-top:.5rem}.bt{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.1rem}.bt button{font:inherit;font-weight:700;border:0;padding:.9rem 1.4rem .75rem;border-radius:4px;background:#fff;color:var(--c);cursor:pointer}.bt button:first-child{background:#9fd18b}
+.hero svg{width:min(860px,100%);margin:0 auto;display:block}.cr{transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+.ol{background:var(--p);color:var(--c);padding:3.8rem 0 3.4rem}.ol h2{color:var(--c)}.ol p{font-size:1.42rem;max-width:44ch;margin-top:.8rem}.visit a{color:#fff}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Caruso's</h1><p id="say" aria-live="polite">An empty shell. Let's fix that.</p><div class="bt"><button id="b">Fill it</button><button data-t="n">Pistachios</button><button data-t="k">Chocolate chips</button></div></div>
+<svg viewBox="0 0 860 380" role="img" aria-label="A cannoli being filled"><ellipse cx="430" cy="332" rx="380" ry="34" fill="#fff"/><ellipse cx="430" cy="326" rx="300" ry="20" fill="#f3e2e6"/><ellipse cx="208" cy="246" rx="34" ry="62" fill="#e0a05a"/><ellipse cx="652" cy="246" rx="34" ry="62" fill="#e0a05a"/><ellipse cx="204" cy="246" rx="23" ry="49" fill="#24100a"/><ellipse cx="656" cy="246" rx="23" ry="49" fill="#24100a"/><g id="L" class="cr" style="transform:translateX(120px);opacity:0"><path d="M222 196q-40-34-72-6-40-8-40 28-28 28 0 56 4 36 42 30 36 22 70-10z" fill="#fffaf0"/><g id="tl"></g></g><g id="Rr" class="cr" style="transform:translateX(-120px);opacity:0"><path d="M638 196q40-34 72-6 40-8 40 28 28 28 0 56-4 36-42 30-36 22-70-10z" fill="#fffaf0"/><g id="tr"></g></g><path d="M208 184h444q-36 62 0 124H208q36-62 0-124z" fill="#c67a34"/><path d="M226 196q200-10 408 0" stroke="#e0a05a" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M350 184q96 44 150 124" stroke="#8f4f1a" stroke-width="10" fill="none"/><g fill="#a9622a"><circle cx="282" cy="226" r="9"/><circle cx="318" cy="280" r="7"/><circle cx="392" cy="254" r="10"/><circle cx="590" cy="240" r="8"/><circle cx="560" cy="282" r="6"/><circle cx="486" cy="232" r="8"/></g><g id="su" fill="#fff" opacity="0"></g></svg></section>
+<section class="ol"><div class="wrap"><h2>On Bleecker Street since 1925</h2><p>Cannoli, cream puffs, eclairs, lobster tails, biscotti and cookies by the tray. Family recipes, still made by the family.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><p style="margin-top:1rem">Mornings into early afternoon. Call for today's hours.</p></div><div><h2>Find us</h2><p>707 Bleecker Street<br>Utica, NY 13501</p><a href="https://www.google.com/maps/search/?api=1&query=Carusos+Pastry+Shop+707+Bleecker+St+Utica+NY">Get directions</a><a href="tel:+13157359712">Call 315-735-9712</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let q=4;const R=()=>(q=q*16807%2147483647)/2147483647;let h='';for(let i=0;i<70;i++)h+=`<circle cx="${246+R()*368}" cy="${188+R()*50}" r="${2+R()*3}"/>`;su.innerHTML=h;su.style.transition='opacity .6s';let f=0;
+function tops(t){const g=x0=>{let s='';for(let i=0;i<20;i++){const x=x0+R()*62,y=206+R()*78;s+=t=='n'?`<circle cx="${x}" cy="${y}" r="${4+R()*4}" fill="#7fb04f"/>`:`<path d="M${x-7} ${y+6}l7-14 7 14z" fill="#3b1c10"/>`}return s};tl.innerHTML=g(124);tr.innerHTML=g(674)}
+function fill(){L.style.transform=Rr.style.transform='none';L.style.opacity=Rr.style.opacity=1;su.style.opacity=1;f=1;b.textContent='Eat it'}
+b.onclick=()=>{if(!f){fill();say.textContent='Filled fresh. That\'s how it\'s done.'}else{f=0;L.style.transform='translateX(120px)';Rr.style.transform='translateX(-120px)';L.style.opacity=Rr.style.opacity=0;su.style.opacity=0;tl.innerHTML=tr.innerHTML='';b.textContent='Fill it';say.textContent='Gone already? Have another.'}};
+document.querySelectorAll('[data-t]').forEach(x=>x.onclick=()=>{if(!f)fill();tops(x.dataset.t);say.textContent=x.dataset.t=='n'?'Pistachios. Very elegant.':'Chocolate chips. Nobody\'s arguing.'});</script></body></html>

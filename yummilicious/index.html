@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Yummilicious Cafe and Bakery, Utica NY</title><meta name="description" content="Custom cakes, Bosnian breakfast and more at 1600 Rutger Street, Utica.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chicle&family=Quicksand:wght@500;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--g:#bfe08a;--r:#b3124f}
+body{background:var(--g);color:#3d0a1e;font-family:Quicksand,sans-serif;font-weight:500;font-size:1.18rem}
+h1,h2{font-family:Chicle,serif;font-weight:400;line-height:.92}h1{font-size:clamp(4.2rem,13.5vw,11rem);color:var(--r)}h2{font-size:clamp(2.4rem,5vw,3.8rem);color:var(--r)}
+.top{padding-top:1.6rem}.ds{display:grid;grid-template-columns:1fr 1.05fr;gap:2.2rem;align-items:end;margin-top:.8rem}
+fieldset{border:0;padding:0;margin:0 0 1.1rem}legend{font-weight:700;margin-bottom:.45rem;padding:0}.o{display:flex;flex-wrap:wrap;gap:.5rem}.o button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:.65rem 1.1rem;background:#fff;color:inherit;cursor:pointer}.o [aria-pressed=true]{background:var(--r);color:#fff}
+#say{font-weight:700;min-height:3em}.ds svg{width:100%;max-height:560px}
+.bk{background:var(--r);color:#fff;padding:3.6rem 0}.bk h2{color:#fff}.bk p{font-size:1.32rem;max-width:48ch;margin-top:.7rem}
+@media(max-width:800px){.ds{grid-template-columns:1fr;gap:0}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="top"><div class="wrap"><h1>Yummilicious</h1><p style="font-size:1.3rem">Family-owned on Rutger Street. Design a cake, then call to talk it over.</p><div class="ds"><div><fieldset><legend>How many tiers?</legend><div class="o" id="t"></div></fieldset><fieldset><legend>Which frosting?</legend><div class="o" id="f"></div></fieldset><fieldset><legend>What color?</legend><div class="o" id="c"></div></fieldset><fieldset><legend>What goes on top?</legend><div class="o" id="p"></div></fieldset><p id="say" aria-live="polite"></p></div><svg id="ck" viewBox="0 0 520 560" role="img" aria-label="Your cake"></svg></div></div></section>
+<section class="bk"><div class="wrap"><h2>Dobro došli</h2><p>Stay for breakfast, Bosnian or Turkish, with fresh homemade bread. Ask your questions in English or in Bosnian, Croatian or Serbian.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[10,16],null,null,null,[16,21],[16,21],[10,16]]'></table></div><div><h2>Find us</h2><p>1600 Rutger Street<br>Utica, NY 13501</p><a href="https://www.google.com/maps/search/?api=1&query=Yummilicious+Cafe+Bakery+1600+Rutger+St+Utica+NY">Get directions</a><a href="tel:+13158643197">Call 315-864-3197</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const O={t:['One','Two','Three'],f:['Buttercream','Whipped cream','Fondant'],c:['Pink','White','Chocolate','Blue'],p:['Berries','Candles','Flowers']},K={Pink:['#ff9cc2','#e8568f'],White:['#fffdf7','#ffd9e6'],Chocolate:['#6b3a22','#f3d3b0'],Blue:['#8ec9f2','#fff']},v={t:'Two',f:'Buttercream',c:'Pink',p:'Berries'};
+for(const g in O)O[g].forEach(x=>{const b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=()=>{v[g]=x;d()};document.getElementById(g).append(b)});
+function d(){for(const g in O)[...document.getElementById(g).children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==v[g]));const n=O.t.indexOf(v.t)+1,[a,z]=K[v.c];let y=500,h='<path d="M210 500h100l16 50H194z" fill="#b3124f"/><ellipse cx="260" cy="502" rx="238" ry="20" fill="#fff"/>';
+for(let i=0;i<n;i++){const w=380-i*110,H=118,x=260-w/2;y-=H;h+=`<rect x="${x}" y="${y}" width="${w}" height="${H}" rx="${v.f=='Fondant'?20:9}" fill="${a}"/>`;const c=Math.round(w/34);for(let j=0;j<c;j++){const X=x+w/c*(j+.5),r=w/c/2;h+=v.f=='Buttercream'?`<circle cx="${X}" cy="${y+H-9}" r="${r*.82}" fill="${z}"/><circle cx="${X}" cy="${y+4}" r="${r*.82}" fill="${z}"/>`:v.f=='Whipped cream'?`<path d="M${X-r} ${y-4}h${r*2}v${26+(j*17)%38}a${r} ${r} 0 0 1-${r*2} 0z" fill="${z}"/>`:''}if(v.f=='Fondant')h+=`<path d="M${x} ${y+H-26}h${w}v18h-${w}z" fill="${z}"/><path d="M260 ${y+H-17}l-34-20v40zM260 ${y+H-17}l34-20v40z" fill="${z}"/>`}
+const q=v.p,W=380-(n-1)*110;for(let j=-2;j<3;j++){const X=260+j*(W/6.4),Y=y-(v.f=='Buttercream'?8:2);h+=q=='Berries'?`<circle cx="${X}" cy="${Y-10}" r="15" fill="${j%2?'#3f3a9c':'#d3163c'}"/>`:q=='Candles'?`<path d="M${X-4} ${Y-44}h8v44h-8z" fill="#7a3ff2"/><path d="M${X} ${Y-68}q14 16 0 23-14-7 0-23z" fill="#ff8a00"/>`:[0,1,2,3,4].map(k=>`<circle cx="${X+Math.cos(k*1.257)*10}" cy="${Y-12+Math.sin(k*1.257)*10}" r="8.5" fill="#fff" stroke="#e8568f" stroke-width="2"/>`).join('')+`<circle cx="${X}" cy="${Y-12}" r="7" fill="#ffb000"/>`}
+ck.innerHTML=h;say.textContent=`${v.t} ${n>1?'tiers':'tier'} in ${v.c.toLowerCase()} ${v.f.toLowerCase()}, with ${v.p.toLowerCase()} on top. Lovely.`}d();</script></body></html>

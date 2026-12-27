@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Wade's Diner, Oswego NY</title><meta name="description" content="Breakfast at 176 East 9th Street, Oswego, since 1937.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Albert+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--t:#12b0ac;--k:#062b2d}
+body{background:var(--t);color:var(--k);font-family:"Albert Sans",sans-serif;font-size:1.2rem}
+h1,h2{font-family:Bungee,sans-serif;font-weight:400;line-height:.95}h1{font-size:clamp(3.6rem,10vw,8.4rem);color:#fff}h2{font-size:clamp(1.8rem,3.8vw,2.9rem)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;align-items:end;padding-top:2.2rem}.hero p{font-size:1.3rem;margin-top:.8rem}#b{margin:1.1rem 0 2.4rem;border:0;border-radius:8px;background:#ffec3d;color:var(--k);font:700 1.2rem "Albert Sans",sans-serif;padding:1rem 1.7rem;cursor:pointer}#b:disabled{opacity:.6;cursor:default}
+#say{min-height:3.2em}.hero svg{width:100%}#ts{transition:transform .28s cubic-bezier(.2,1.7,.5,1)}#lv{transition:transform .25s}.dn #ts{transform:translateY(165px)}.dn #lv{transform:translateY(96px)}.gl{opacity:0;transition:opacity .4s}.dn .gl{opacity:1}
+.eg{background:#ffec3d;padding:3.6rem 0}.eg p{font-size:1.35rem;max-width:44ch;margin-top:.8rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:0}#b{margin-bottom:.4rem}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero" id="hr"><div class="wrap"><div><h1>Wade's Diner</h1><p>Making breakfast here since 1937. <b data-status></b>.</p><p id="say" aria-live="polite">Start with the homemade cinnamon raisin toast.</p><button id="b">Push it down</button></div>
+<svg viewBox="0 0 600 520" role="img" aria-label="A chrome toaster with cinnamon raisin toast"><g id="ts"><g id="s1"></g><g id="s2"></g></g><path d="M70 500q-10-250 60-280 170-26 340 0 70 30 60 280z" fill="#e9eff1"/><path d="M120 246q180-26 360 0" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M140 216q160-22 320 0v16q-160-20-320 0z" fill="#062b2d"/><path class="gl" d="M150 221q150-20 300 0v7q-150-18-300 0z" fill="#ff5a1f"/><path d="M116 330h368M112 360h376M110 390h380" stroke="#b9c7cb" stroke-width="8"/><path d="M536 300h16v150h-16z" fill="#062b2d"/><rect id="lv" x="518" y="306" width="62" height="26" rx="10" fill="#062b2d"/><path d="M60 492h480v20H60z" fill="#062b2d"/></svg></div></section>
+<section class="eg"><div class="wrap"><h2>Breakfast is the whole job</h2><p>Ham and cheese omelets, Greek omelets, corned beef hash, eggs and pancakes. Come early. We close up around noon.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[7,13],[6,12],[6,12],[6,12],[6,12],[6,12],[6,13]]'></table></div><div><h2>Find us</h2><p>176 East 9th Street<br>Oswego, NY 13126</p><a href="https://www.google.com/maps/search/?api=1&query=Wades+Diner+176+E+9th+St+Oswego+NY">Get directions</a><a href="tel:+13153436429">Call 315-343-6429</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let q=6;const R=()=>(q=q*16807%2147483647)/2147483647;const N=['#f0c98a','#dda055','#c17a34'];function sl(x,c){let h=`<path d="M${x} 300V120q-26-60 60-66 86 6 60 66v180z" fill="${c}" stroke="#8a4d1c" stroke-width="9"/><path d="M${x+60} 180q-22-26 6-36 34-2 30 36-10 40-56 28-40-24-18-74" stroke="#8a4d1c" stroke-width="7" fill="none" stroke-linecap="round"/>`;for(let i=0;i<11;i++)h+=`<ellipse cx="${x+14+R()*92}" cy="${90+R()*150}" rx="7" ry="5" fill="#3a1a24"/>`;return h}
+const T=['Ding. Butter it while it\'s hot.','One slice each. Or don\'t share.','That smell is why people line up.','Fine, one more round.'];let i=0;function d(c){s1.innerHTML=sl(160,c);s2.innerHTML=sl(320,c)}d(N[1]);
+b.onclick=()=>{b.disabled=true;hr.classList.add('dn');say.textContent='Toasting...';setTimeout(()=>{d(N[1+i%2]);hr.classList.remove('dn');say.textContent=T[i%T.length];i++;b.disabled=false;b.textContent='Again'},1700)};</script></body></html>
