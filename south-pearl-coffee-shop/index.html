@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>South Pearl Coffee Shop, Albany NY</title><meta name="description" content="Breakfast all day at 265 South Pearl Street, Albany.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Outfit:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--b:#2456e6;--y:#ffc93c}
+body{background:var(--b);color:#fff;font-family:Outfit,sans-serif;font-size:1.2rem}
+h1,h2{font-family:"Titan One",sans-serif;font-weight:400;line-height:.98}h1{font-size:clamp(3rem,8vw,6.8rem)}h2{font-size:clamp(1.9rem,4vw,3rem)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:center;padding-top:2rem;padding-bottom:1.6rem}.hero p{font-size:1.3rem;margin-top:.9rem}
+#b{margin-top:1.1rem;background:var(--y);color:#2b1a00;border:0;border-radius:10px;padding:.9rem 1.8rem;font-weight:700;cursor:pointer}#say{min-height:3em}
+.hero svg{width:100%}#pk{transform-origin:270px 270px}.fl #pk{animation:f .7s ease-in-out}@keyframes f{45%{transform:translateY(-70px) scale(1.12,.06)}}
+.dy{background:var(--y);color:#2b1a00;padding:3.6rem 0}.dy p{font-size:1.35rem;max-width:44ch;margin-top:.7rem}.visit a{color:#fff}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:.6rem}}@media(prefers-reduced-motion:reduce){.fl #pk{animation:none}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero" id="hr"><div class="wrap"><div><h1>South Pearl Coffee Shop</h1><p>Breakfast all day. <b data-status></b>.</p><button id="b">Pour the batter</button><p id="say" aria-live="polite">Flip it when it's golden.</p></div>
+<svg viewBox="0 0 640 560" role="img" aria-label="A giant pancake in a frying pan"><path d="M500 300 640 356v52L486 346z" fill="#14161c"/><circle cx="270" cy="276" r="262" fill="#14161c"/><circle cx="270" cy="270" r="238" fill="#2e323d"/><g id="pk" opacity="0"><circle id="pc" cx="270" cy="270" r="206" fill="#fff0c2"/><circle id="pi" cx="270" cy="270" r="180" fill="#fff6d9"/><g id="bb" fill="#d9b25f"></g><path id="bt" opacity="0" d="M232 236l58-14 22 48-58 18z" fill="#ffe66d"/></g></svg></div></section>
+<section class="dy"><div class="wrap"><h2>Pancakes the size of the plate</h2><p>Eggs any way, home fries, grits, sausage and French toast. Coffee's on, and it won't cost you much.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,[6.5,13.5],[6.5,13.5],[6.5,13.5],[6.5,13.5],[6.5,13.5],[6.5,13.5]]'></table></div><div><h2>Find us</h2><p>265 South Pearl Street<br>Albany, NY 12202</p><a href="https://www.google.com/maps/search/?api=1&query=South+Pearl+Coffee+Shop+265+S+Pearl+St+Albany+NY">Get directions</a><a href="tel:+15184651368">Call 518-465-1368</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let q=3;const R=()=>(q=q*16807%2147483647)/2147483647;let h='';for(let i=0;i<34;i++){const a=R()*6.28,d=Math.sqrt(R())*165;h+=`<circle cx="${270+Math.cos(a)*d}" cy="${270+Math.sin(a)*d}" r="${4+R()*7}"/>`}bb.innerHTML=h;
+let t=0,c=0,s=0;const mix=(a,z,k)=>'rgb('+a.map((v,i)=>Math.round(v+(z[i]-v)*k))+')';function col(k){const e=k<.6?[[255,240,194],[232,166,62],k/.6]:[[232,166,62],[62,34,18],(k-.6)/.4];pc.setAttribute('fill',mix(...e));bb.style.opacity=Math.min(1,k*2.2)}
+b.onclick=()=>{if(s==0||s==2){s=1;c=0;pk.style.opacity=1;bt.style.opacity=0;pi.setAttribute('fill','#fff6d9');col(0);b.textContent='Flip it';say.textContent='Wait for it...';hr.classList.remove('fl');t=setInterval(()=>{c+=.012;col(Math.min(1,c));if(c>.42&&c<.44)say.textContent='Golden. Now!';if(c>.75&&c<.77)say.textContent='Do you smell that?';if(c>=1)end()},50)}else end()};
+function end(){clearInterval(t);s=2;hr.classList.add('fl');setTimeout(()=>{bb.style.opacity=0;pi.setAttribute('fill',c<.36?'#ffeab0':c<.75?'#d98f2f':'#3a2012');if(c>=.36&&c<.75)bt.style.opacity=1},330);say.textContent=c<.36?'Too soon. Still a bit pale.':c<.75?'Perfect. You\'re hired.':'Burnt. Maybe leave it to us.';b.textContent='Pour another'}pk.style.opacity=1;col(.6);bb.style.opacity=0;pi.setAttribute('fill','#d98f2f');bt.style.opacity=1;</script></body></html>

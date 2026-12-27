@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Mark's Texas Hots, Rochester NY</title><meta name="description" content="A late-night diner at 487 Monroe Avenue, Rochester.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--sky:#101b4d;--ink:#fff}
+body{background:var(--sky);color:var(--ink);font-family:Karla,sans-serif;font-size:1.2rem;transition:background .4s,color .4s}
+h1,h2{font-family:"Bowlby One",sans-serif;font-weight:400;line-height:1}h1{font-size:clamp(2.9rem,10.4vw,8.6rem)}h2{font-size:clamp(1.7rem,3.6vw,2.7rem)}
+.hero{padding-top:2.2rem}.hero p{font-size:1.3rem;margin-top:.6rem}.ck{margin-top:1.2rem;max-width:560px}.ck label{font-weight:700}#tm{font:400 2.4rem/1.1 "Bowlby One",sans-serif;display:block;margin-top:.2rem}input[type=range]{width:100%;height:2.6rem;accent-color:#e4002b;cursor:pointer}#say{min-height:3em}
+.st svg{width:100%;height:clamp(260px,36vw,460px);display:block}.sl{background:#e4002b;color:#fff;padding:3.6rem 0}.sl p{font-size:1.35rem;max-width:46ch;margin-top:.8rem}.visit a{color:inherit}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Mark's Texas Hots</h1><div class="ck"><label for="r">What time are you hungry?</label><output id="tm" for="r"></output><input type="range" id="r" min="0" max="47" value="5"><p id="say" aria-live="polite"></p></div></div>
+<div class="st"><svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The diner on Monroe Avenue as the day passes"><circle id="sun" r="44"/><path d="M0 390h1200v30H0z" fill="#2b2b33"/><path d="M330 200h540v190H330z" fill="#f3f3f3"/><path d="M306 176h588v40H306z" fill="#e4002b"/><g id="win"><path d="M362 246h110v78H362zM492 246h110v78H492zM728 246h110v78H728z"/></g><path d="M632 246h68v144h-68z" fill="#8c0019"/><path d="M330 340h270v14H330zM730 340h140v14H730z" fill="#e4002b"/><path d="M596 176v-34h8v34z" fill="#777"/><rect x="484" y="84" width="232" height="66" rx="33" fill="#f0b35a"/><rect x="468" y="98" width="264" height="36" rx="18" fill="#a83218"/><path d="M500 116q14-14 28 0t28 0 28 0 28 0 28 0 28 0 28 0" stroke="#ffd43b" stroke-width="8" fill="none" stroke-linecap="round"/></svg></div></section>
+<section class="sl"><div class="wrap"><h2>Get it sloppy</h2><p>Burgers, hots and breakfast, or pile it all up on a sloppy plate with meat sauce. No judgment at any hour.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><p style="margin-top:1rem">Open late, and into the early morning. Call for today's hours.</p></div><div><h2>Find us</h2><p>487 Monroe Avenue<br>Rochester, NY 14607</p><a href="https://www.google.com/maps/search/?api=1&query=Marks+Texas+Hots+487+Monroe+Ave+Rochester+NY">Get directions</a><a href="tel:+15854731563">Call 585-473-1563</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+function g(){const v=+r.value,H=v/2,h=Math.floor(H);tm.textContent=`${h%12||12}:${v%2?'30':'00'} ${h<12?'am':'pm'}`;const day=H>=7&&H<18.5,ed=(H>=5.5&&H<7)||(H>=18.5&&H<20.5);document.body.style.setProperty('--sky',day?'#8fd3ff':ed?'#ff9d5c':'#101b4d');document.body.style.setProperty('--ink',day||ed?'#16121f':'#fff');win.setAttribute('fill',day?'#bfe6f7':'#ffd43b');const a=((H-6+24)%24)/12,p=(a%1)*Math.PI;sun.setAttribute('cx',600-Math.cos(p)*500);sun.setAttribute('cy',250-Math.sin(p)*190);sun.setAttribute('fill',a<1?'#ffd43b':'#e9ecff');
+say.textContent=H<5?'Nothing good happens after midnight, except a sloppy plate.':H<11?'Ham, egg and cheese. Coffee. Quiet, please.':H<16?'A cheeseburger lunch. Very sensible.':H<21?'Dinner. Combo plate, extra napkins.':'The night is young. Eat something first.'}r.oninput=g;g();</script></body></html>

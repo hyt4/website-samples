@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Van's Vietnamese Restaurant, Albany NY</title><meta name="description" content="Pho, spring rolls and more at 307 Central Avenue, Albany.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Be+Vietnam+Pro:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--t:#0e7c7b;--l:#d4f06b}
+body{background:var(--l);color:#06302f;font-family:"Be Vietnam Pro",sans-serif;font-size:1.12rem}
+h1,h2{font-family:"Lilita One",sans-serif;font-weight:400;line-height:.92}h1{font-size:clamp(5rem,19vw,16rem);color:var(--t)}h2{font-size:clamp(2rem,4.4vw,3.2rem)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center;padding-top:1.4rem}.hero p{font-size:1.25rem;margin-top:.6rem;max-width:32ch}
+label{display:block;font-weight:700;margin-top:1.4rem}input[type=range]{width:min(340px,100%);height:2.6rem;accent-color:var(--t);cursor:pointer}#say{min-height:3em}
+.hero svg{width:100%;max-height:640px}.mn{background:var(--t);color:#fff;padding:3.6rem 0}.mn p{font-size:1.3rem;max-width:46ch;margin-top:.7rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:0}.hero svg{max-height:480px}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div><h1>Van's</h1><p>Vietnamese cooking on Central Avenue. <b data-status></b>.</p><label for="r">Lift the noodles</label><input type="range" id="r" min="0" max="100" value="35"><p id="say" aria-live="polite"></p></div>
+<svg viewBox="0 -20 480 600" role="img" aria-label="A bowl of pho with chopsticks lifting noodles"><path d="M60 400h360q-6 130-110 164H170Q66 530 60 400z" fill="#fff"/><path d="M72 440q168 44 336 0l-5 26q-163 40-326 0z" fill="#0e7c7b"/><ellipse cx="240" cy="400" rx="180" ry="44" fill="#fff"/><ellipse cx="240" cy="402" rx="164" ry="36" fill="#c9803a"/><g fill="none" stroke="#fff4d6" stroke-width="8" stroke-linecap="round"><path d="M130 404q40-22 80 0t80 0 60-6M150 420q50 14 100 0t90-4"/></g><g id="nd" fill="none" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"></g><g fill="#2f9e44"><ellipse cx="128" cy="392" rx="20" ry="8" transform="rotate(-20 128 392)"/><ellipse cx="346" cy="414" rx="20" ry="8" transform="rotate(18 346 414)"/><ellipse cx="322" cy="384" rx="16" ry="7"/></g><circle cx="150" cy="418" r="13" fill="#e03131"/><g id="ck" stroke="#7a2e12" stroke-width="12" stroke-linecap="round"><path d="M206 0 470-70M206 20 474-22"/></g></svg></div></section>
+<section class="mn"><div class="wrap"><h2>Pho, spring rolls and very good tofu</h2><p>Van's opened in 1999 and moved to Central Avenue in 2004. Ask for the vegetarian broth if you want your pho without meat.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[14,20],null,[12,20],[12,20],[12,20],[12,20],[12,20]]'></table></div><div><h2>Find us</h2><p>307 Central Avenue<br>Albany, NY 12206</p><a href="https://www.google.com/maps/search/?api=1&query=Vans+Vietnamese+Restaurant+307+Central+Ave+Albany+NY">Get directions</a><a href="tel:+15184361868">Call 518-436-1868</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const T=['Dip them back in. It\'s hot.','A polite bite.','A proper mouthful.','That is one long noodle.','Stand up if you have to.'];function g(){const v=+r.value,y=372-v*3;let h='';for(let i=0;i<9;i++){const x=214+i*9,w=(100-v)/9+3;h+=`<path d="M${x} ${y}C${x-w} ${y+(400-y)*.35} ${x+w} ${y+(400-y)*.7} ${x+(i-4)*3} 404"/>`}nd.innerHTML=h;ck.setAttribute('transform',`translate(0 ${y-6})`);say.textContent=T[Math.min(4,Math.floor(v/20.1))]}r.oninput=g;g();</script></body></html>

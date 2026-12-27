@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Abyssinia Restaurant, Rochester NY</title><meta name="description" content="Traditional Ethiopian food at 1657 Mount Hope Avenue, Rochester, since 2000.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Anek+Latin:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--v:#4b1d6b;--o:#ff9f1c}
+body{background:#fff;color:#2a0f3d;font-family:"Anek Latin",sans-serif;font-size:1.25rem}
+h1,h2{font-family:"Grenze Gotisch",serif;font-weight:700;line-height:.9}h1{font-size:clamp(4.6rem,15vw,12.5rem);color:var(--v)}h2{font-size:clamp(2.4rem,5vw,3.8rem);color:var(--v)}
+.hero{text-align:center;background:var(--o);padding:1.8rem 0 0}.hero p{font-size:1.35rem;margin-top:.4rem}
+#b{background:none;border:0;display:block;width:min(640px,100%);margin:0 auto;padding:0;cursor:pointer}#b svg{width:100%;display:block}#b:focus-visible{outline:4px solid var(--v);outline-offset:-6px}
+#lid{transition:transform .6s cubic-bezier(.4,1.3,.5,1)}.open #lid{transform:translate(0,-125px) rotate(-9deg)}#lid{transform-origin:320px 200px}
+#say{min-height:3em;padding:0 1rem}.ab{padding:3.4rem 0 0}.ab p{font-size:1.4rem;max-width:46ch;margin-top:.7rem}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Abyssinia</h1><p id="say" aria-live="polite">Lift the lid. Dinner's under it.</p></div><button id="b" aria-label="Lift the basket lid"><svg viewBox="0 -40 640 600" aria-hidden="true"><path d="M150 380h340l44 180H106z" fill="#4b1d6b"/><g id="wv"></g><ellipse cx="320" cy="372" rx="246" ry="66" fill="#8f2d56"/><ellipse cx="320" cy="362" rx="236" ry="60" fill="#e2c08d"/><g id="fd"></g><g id="lid"><path d="M66 352Q96 190 292 160h56q196 30 226 192-254 74-508 0z" fill="#d7263d"/><g id="lw"></g><path d="M298 164q-14-48 22-54 36 6 22 54z" fill="#4b1d6b"/></g></svg></button></section>
+<section class="wrap ab"><h2>From Ethiopia to Mount Hope Avenue</h2><p>Aster Mengsha and Daniel Tekilu have been cooking the food they grew up with here since 2000. Bring friends, and order plenty of injera.</p></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[12,21],null,[11,21],[11,21],[11,21],[11,22],[11,22]]'></table></div><div><h2>Find us</h2><p>1657 Mount Hope Avenue<br>Rochester, NY 14620</p><a href="https://www.google.com/maps/search/?api=1&query=Abyssinia+Restaurant+1657+Mt+Hope+Ave+Rochester+NY">Get directions</a><a href="tel:+15852623910">Call 585-262-3910</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let h='';for(let r=0;r<4;r++){const y=212+r*38,w=[86,150,196,226][r];for(let x=-w;x<w-10;x+=34)h+=`<path d="M${320+x} ${y+18+Math.cos(x/w*1.4)*10}l17-20 17 20-17 20z" fill="${['#ffe066','#fff','#2a9d8f','#ffe066'][r]}"/>`}lw.innerHTML=h;h='';for(let r=0;r<3;r++)for(let i=0;i<9-0;i++){const y=450+r*40,x=150+i*42-r*4;h+=`<path d="M${x-4} ${y}l17-15 17 15-17 15z" fill="${['#ff9f1c','#fff','#2a9d8f'][r]}"/>`}wv.innerHTML=h;
+const D=[['Kitfo. Finely chopped beef, a house favorite.',['#a4243b','#f4efe1']],['The vegetarian platter. A bit of everything.',['#e07a1f','#f2c230','#5f8d3a','#b33a1e','#9bbf4a']],['Beef sambusa, hot and crisp.',null],['Tikil gomen. Cabbage, cooked low and slow.',['#a9c957','#e88b2e','#a9c957']]];let i=-1,o=0;
+b.onclick=()=>{o=!o;if(o){i=(i+1)%D.length;const c=D[i][1];fd.innerHTML=c?c.map((k,j)=>{const x=320+(j-(c.length-1)/2)*(c.length>3?82:112),y=358+(j%2?14:-8);return `<ellipse cx="${x}" cy="${y}" rx="${c.length>3?44:58}" ry="20" fill="${k}"/><ellipse cx="${x-8}" cy="${y-6}" rx="22" ry="7" fill="#fff" opacity=".25"/>`}).join(''):[0,1,2,3].map(j=>`<path d="M${170+j*78} 382l34-54 34 54z" fill="#d98a2b" stroke="#a8611a" stroke-width="4" stroke-linejoin="round"/>`).join('');say.textContent=D[i][0]}else say.textContent='Lift it again. There\'s more.';b.classList.toggle('open',!!o);b.setAttribute('aria-label',o?'Close the basket lid':'Lift the basket lid')};</script></body></html>
