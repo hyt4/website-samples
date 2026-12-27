@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Dillinger's Celtic Pub & Eatery, Binghamton NY</title><meta name="description" content="A pub downstairs and a weekend dance floor upstairs at 77 State Street, Binghamton.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700;900&family=Grenze:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{--bg:#6b3d1e;--fg:#ffe9b8;--ac:#e0a83a}
+body{background:var(--bg);color:var(--fg);font-family:Grenze,serif;font-size:1.32rem;transition:background .5s}
+body.up{--bg:#4a1a8c;--fg:#fff;--ac:#ff5fb0}
+h1,h2{font-family:"Grenze Gotisch",serif;font-weight:900;line-height:.85}h1{font-size:clamp(4.4rem,16vw,13rem)}h2{font-size:clamp(2.2rem,4.8vw,3.6rem);font-weight:700}
+.hero{padding:2.2rem 0 0;text-align:center}.hero p{margin-top:.8rem}
+.sw{margin-top:1.1rem;background:var(--ac);color:#24102b;border:0;padding:.7rem 1.5rem;font-weight:700;border-radius:4px}
+.room{margin-top:1.8rem;border-top:10px solid var(--ac);border-bottom:10px solid var(--ac);background:#4b2811;transition:background .5s}.up .room{background:#250a52}.room svg{width:100%;height:clamp(230px,34vw,400px)}
+.a,.b{transition:opacity .5s}.b{opacity:0}.up .a{opacity:0}.up .b{opacity:1}
+.t rect{animation:g 4s ease-in-out infinite alternate}.t rect:nth-child(3n){animation-delay:-1.4s}.t rect:nth-child(3n+1){animation-delay:-2.8s}@keyframes g{to{opacity:.45}}
+.txt{padding:3.5rem 0 0}.txt p{max-width:46ch;margin-top:.7rem;font-size:1.45rem}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Dillinger's</h1><p>Celtic pub and eatery on State Street, Binghamton.</p><button class="sw" id="sw">Go upstairs</button></div>
+<div class="room"><svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The pub downstairs, or the dance floor upstairs"><g class="a"><path d="M0 285h1200v115H0z" fill="#8a5227"/><path d="M0 270h1200v24H0z" fill="#e0a83a"/><g fill="#e0a83a"><rect x="420" y="190" width="360" height="22" rx="8"/><path d="M460 212h26v60h-26zM714 212h26v60h-26z"/></g><g><path d="M500 80h28v112h-28z" fill="#2f7a48"/><path d="M586 80h28v112h-28z" fill="#ffe9b8"/><path d="M672 80h28v112h-28z" fill="#c9442e"/></g><g id="pints"></g></g><g class="b"><circle cx="600" cy="92" r="58" fill="#e7dcff"/><path d="M600 0v36M544 92h112M552 62h96M552 122h96M600 34q-46 58 0 116M600 34q46 58 0 116" stroke="#9f7fe0" stroke-width="5" fill="none"/><path d="M560 130 250 400H80zM640 130 950 400h170z" fill="#ff5fb0" opacity=".28"/><g class="t" id="tl"></g></g></svg></div></section>
+<section class="wrap txt"><h2 id="h">Downstairs</h2><p id="say" aria-live="polite">Draft beer, burgers, wings, pizza and barbecue in an old pub with plenty of wood and brass.</p></section>
+<section class="wrap visit"><div><h2>Hours</h2><p>Wednesday and Thursday, 9 pm to 1 am<br>Friday and Saturday, 9 pm to 3 am</p></div><div><h2>Find the pub</h2><p>77 State Street<br>Binghamton, NY 13901</p><a href="https://www.google.com/maps/search/?api=1&query=Dillingers+Celtic+Pub+77+State+St+Binghamton+NY">Get directions</a><a href="tel:+16077247779">Call 607-724-7779</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let p='';[230,310,860,940].forEach(x=>p+=`<path d="M${x} 168h58l-7 102h-44z" fill="#2a1208"/><path d="M${x-3} 154h64v24h-64z" fill="#fff3d6"/>`);pints.innerHTML=p;let q='';for(let i=0;i<2;i++)for(let j=0;j<12;j++)q+=`<rect x="${j*100+3}" y="${304+i*50}" width="94" height="44" fill="${['#ff5fb0','#ffd23f','#3fd0e0','#9b6bff'][(i*2+j)%4]}"/>`;tl.innerHTML=q;
+sw.onclick=()=>{const u=document.body.classList.toggle('up');sw.textContent=u?'Back downstairs':'Go upstairs';h.textContent=u?'Upstairs':'Downstairs';say.textContent=u?'The dance floor opens on weekends. There\'s a dress code, so look sharp.':'Draft beer, burgers, wings, pizza and barbecue in an old pub with plenty of wood and brass.'};</script></body></html>
