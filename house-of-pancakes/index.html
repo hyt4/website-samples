@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Mulholland's Augusta House of Pancakes</title><meta name="description" content="Pancakes, breakfast and comfort food at 100 Western Avenue, Augusta.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+body{background:#7a1022;color:#fff;font-family:Karla,sans-serif;font-size:1.22rem}h1,h2{font-family:"Bowlby One",sans-serif;font-weight:400;line-height:1.02}h1{font-size:clamp(2rem,5.6vw,4.9rem)}h1 span{display:block;font-size:.45em;margin-bottom:.3rem}h2{font-size:clamp(1.6rem,3.5vw,2.6rem)}
+.hero{background:#ffb1a3;color:#4a0712}.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:end;padding-top:2rem;min-height:600px}.tx{align-self:center;padding-bottom:2rem}.tx p{font-size:1.3rem;margin-top:.8rem;min-height:3.2em}#b{background:#7a1022;color:#fff;border:0;border-radius:99px;padding:.9rem 1.7rem;font-weight:700}
+#ho{width:100%;height:570px}.fl{animation:dr .4s cubic-bezier(.3,1.5,.6,1)}@keyframes dr{from{transform:translateY(-60px);opacity:0}}
+.mn{background:#ffc94a;color:#4a0712;padding:3.4rem 0}.mn p{font-size:1.34rem;max-width:44ch;margin-top:.8rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:0;min-height:0}.tx{padding-bottom:0}#ho{height:380px}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><div class="tx"><h1><span>Mulholland's</span>Augusta House of Pancakes</h1><p id="say" aria-live="polite"></p><button id="b">Add a floor</button></div><svg id="ho" viewBox="0 0 460 570" preserveAspectRatio="xMidYMax meet" role="img" aria-label="A house made of pancakes"></svg></div></section>
+<section class="mn"><div class="wrap"><h2>Come hungry, bring everyone</h2><p>Pancakes, corned beef hash, eggs Benedict and the rest of breakfast. Later in the week we stay open for dinner.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[6,14],[6,14],[6,14],[6,21],[6,21],[6,21],[6,21]]'></table></div><div><h2>Find us</h2><p>100 Western Avenue<br>Augusta, ME 04330</p><a href="https://www.google.com/maps/search/?api=1&query=Augusta+House+of+Pancakes+100+Western+Ave+Augusta+ME">Get directions</a><a href="tel:+12076239775">Call 207-623-9775</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const T=['','A studio. Cozy, and buttery.','Two floors. Now there\'s an upstairs.','Three floors. The blueberries have their own room.','Four floors. The neighbors are asking questions.','Five floors. Great view of the syrup.'];let n=2;
+function draw(){let s='<ellipse cx="230" cy="548" rx="224" ry="20" fill="#fff"/>',y=0;for(let i=0;i<n;i++){y=534-i*70;const last=i==n-1;s+=`<g class="${last?'fl':''}"><rect x="${50+i%2*8}" y="${y-62}" width="352" height="66" rx="32" fill="#a85a1a"/><rect x="${54+i%2*8}" y="${y-62}" width="344" height="48" rx="24" fill="#f0b45c"/>`;if(i==0)s+=`<path d="M206 ${y+4}v-46q24-24 48 0v46z" fill="#7a1022"/><circle cx="244" cy="${y-18}" r="4" fill="#ffc94a"/>`;[108,308].forEach(x=>s+=i==2?`<circle cx="${x+22}" cy="${y-34}" r="15" fill="#2d3f94"/><circle cx="${x+50}" cy="${y-30}" r="12" fill="#2d3f94"/>`:`<rect x="${x}" y="${y-50}" width="46" height="34" rx="5" fill="#fff6d6"/><path d="M${x+23} ${y-50}v34M${x} ${y-33}h46" stroke="#a85a1a" stroke-width="4"/>`);s+='</g>'}
+const t=y-62;s+=`<g class="fl"><path d="M66 ${t+10}q0-20 24-20h280q24 0 24 20v34q-12 22-24 0v-14q-14-14-24 0v44q-12 22-24 0v-46q-70-12-190 0v20q-12 22-24 0v-14q-14-10-22 0v30q-10 20-20 0z" fill="#6b2a0c"/><path d="M150 ${t-6}l80-62 80 62z" fill="#ffe27a"/><path d="M150 ${t-6}h160v14H150z" fill="#ffd23f"/><path d="M272 ${t-66}h22v44l-22-16z" fill="#7a1022"/></g>`;ho.innerHTML=s;say.textContent=T[n];b.textContent=n==5?'Eat it back down':'Add a floor'}b.onclick=()=>{n=n==5?1:n+1;draw()};draw();</script></body></html>

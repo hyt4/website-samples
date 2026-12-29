@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Everybody Eats, Batavia NY</title><meta name="description" content="A cafe in Batavia City Centre, with catering and private parties.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Outfit:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+body{background:#1637d8;color:#fff;font-family:Outfit,sans-serif;font-size:1.22rem}h1,h2{font-family:"Lilita One",sans-serif;font-weight:400;line-height:.95}h1{font-size:clamp(3rem,11.6vw,9.8rem)}h2{font-size:clamp(2rem,4.4vw,3.2rem)}
+.hero{padding-top:2rem}.ct{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;margin-top:.9rem}#say{font-size:1.32rem;flex:1 1 17rem;min-height:3.1em}#b{background:#ff8a1f;color:#1b0f00;border:0;border-radius:14px;padding:.95rem 1.7rem;font-weight:700}
+#tb{width:100%;height:clamp(230px,34vw,400px);margin-top:.6rem}.g{animation:up .45s cubic-bezier(.3,1.5,.6,1)}@keyframes up{from{transform:translateY(150px)}}
+.mn{background:#ff8a1f;color:#1b0f00;padding:3.4rem 0}.mn p{font-size:1.36rem;max-width:44ch;margin-top:.8rem}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Everybody Eats</h1><div class="ct"><p id="say" aria-live="polite"></p><button id="b">Pull up a chair</button></div></div><svg id="tb" role="img" aria-label="A cafe table that gets longer as guests arrive" preserveAspectRatio="xMidYMax meet"></svg></section>
+<section class="mn"><div class="wrap"><h2>One of you or a whole wedding</h2><p>Breakfast, lunch, coffee and smoothies in Batavia City Centre. We cater events and host private parties too.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,[7.5,18],[7.5,18],[7.5,18],[7.5,18],[7.5,18],[9,15]]'></table></div><div><h2>Find us</h2><p>1 Batavia City Centre, Unit 29<br>Inside the mall, past City Hall<br>Batavia, NY 14020</p><a href="https://www.google.com/maps/search/?api=1&query=Everybody+Eats+Batavia+City+Centre+Batavia+NY">Get directions</a><a href="tel:+15854833039">Call 585-483-3039</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const G=[['#ffd23f','You. Sit anywhere.'],['#ff7bac','Your friend who said they weren\'t hungry.'],['#59d99d','Your coworker. They smelled the coffee.'],['#c9a2ff','Your aunt. She has a story about this place.'],['#ff9d5c','Someone\'s kid. Whose kid is this?'],['#8fe3ff','A person who only came to the mall for socks.'],['#fff','Everybody. That was the whole idea.']];let n=1;
+function d(){const w=Math.max(620,n*150+120),x0=w/2-(n-1)*75;tb.setAttribute('viewBox',`0 0 ${w} 330`);let s='';for(let i=0;i<n;i++){const x=x0+i*150,c=G[i][0],h=[118,96,132,104,70,124,110][i],y=226-h;s+=`<g class="${i==n-1?'g':''}"><path d="M${x-50} 260V${y+44}q0-50 50-50t50 50V260z" fill="${c}"/><circle cx="${x-17}" cy="${y+40}" r="7" fill="#1b0f00"/><circle cx="${x+17}" cy="${y+40}" r="7" fill="#1b0f00"/>${i%3==1?`<circle cx="${x}" cy="${y+62}" r="9" fill="#1b0f00"/>`:`<path d="M${x-16} ${y+56}q16 18 32 0" stroke="#1b0f00" stroke-width="6" fill="none" stroke-linecap="round"/>`}</g>`}
+s+=`<path d="M${x0-100} 236h${(n-1)*150+200}v26H${x0-100}z" fill="#fff"/><path d="M${x0-76} 262h20v68h-20zM${x0+(n-1)*150+56} 262h20v68h-20z" fill="#fff"/>`;for(let i=0;i<n;i++){const x=x0+i*150;s+=i%2?`<path d="M${x-18} 200h34v36h-34z" fill="#ff8a1f"/><path d="M${x+16} 208h8q8 0 8 9t-8 9h-8" stroke="#ff8a1f" stroke-width="5" fill="none"/>`:`<ellipse cx="${x}" cy="234" rx="42" ry="7" fill="#c9d2ff"/><path d="M${x-28} 230q0-26 28-26t28 26z" fill="#d98b3a"/><path d="M${x-31} 224h62v6h-62z" fill="#3fae4c"/>`}tb.innerHTML=s;say.textContent=G[n-1][1];b.textContent=n==7?'Clear the table':'Pull up a chair'}b.onclick=()=>{n=n==7?1:n+1;d()};d();</script></body></html>

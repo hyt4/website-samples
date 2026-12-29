@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Countryside Diner, Augusta ME</title><meta name="description" content="Breakfast, dinner and homemade pie at 434 Eastern Avenue, Augusta.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Hind:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+body{background:#1f6b3a;color:#fff;font-family:Hind,sans-serif;font-size:1.22rem}h1,h2{font-family:Chango,sans-serif;font-weight:400;line-height:1.02}h1{font-size:clamp(2.35rem,8vw,6.6rem)}h2{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+.hero{background:#9bdcff;color:#12351f;padding-top:2rem;transition:background .8s}.hero p{font-size:1.32rem;margin-top:.7rem;max-width:36ch}#b{margin-top:1rem;background:#12351f;color:#fff;border:0;border-radius:10px;padding:.85rem 1.5rem;font-weight:700}
+#sc{width:100%;height:clamp(230px,34vw,430px);margin-top:1rem}#sc *{transition:fill .8s,opacity .8s,stroke .8s}.din{opacity:0}.hero.d{background:#ffd9a0}.d .din{opacity:1}.d .land{opacity:0}
+.h1{fill:#5cb85c}.h2{fill:#3f9c4b}.h3{fill:#2f7f3d}.rd{fill:#6d7480}.d .h1{fill:#fff3cf}.d .h2{fill:#f7e3ac}.d .h3{fill:#efd596}.d .rd{fill:#8a4a1c}
+.mn{background:#ffcf3f;color:#12351f;padding:3.4rem 0}.mn p{font-size:1.34rem;max-width:44ch;margin-top:.8rem}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero" id="he"><div class="wrap"><h1>Countryside Diner</h1><p id="say" aria-live="polite">Rolling hills, a winding road, a few nice trees.</p><button id="b">Look again, but hungry</button></div>
+<svg id="sc" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A country landscape that turns into a plate of dinner"><circle class="land" cx="860" cy="70" r="42" fill="#ffe14d"/><path class="din" d="M810 50h100l-16 38h-68z" fill="#ffd23f"/><path class="h1" d="M0 400V210q140-130 320-40 120-140 330-20 190-130 330 10 130-60 220 20v220z"/><path class="h2" d="M0 400V290q190-110 420-20 240-120 460 0 170-80 320 0v130z"/><path class="rd" d="M560 172q70 0 52 44-20 40-70 56-70 34 20 60 90 30 10 68h210q30-60-60-90-80-24-10-60 60-40 10-70-50-22-162-8z"/><path class="land" d="M640 196l-8 22M604 262l-18 24M616 332l28 26" stroke="#fff" stroke-width="8" fill="none"/>
+<g><path d="M400 250h26v90h-26z" fill="#8bc34a"/><g fill="#2e7d32"><circle cx="382" cy="232" r="34"/><circle cx="446" cy="232" r="34"/><circle cx="414" cy="206" r="40"/></g></g><g><path d="M868 262h26v90h-26z" fill="#8bc34a"/><g fill="#2e7d32"><circle cx="850" cy="244" r="34"/><circle cx="914" cy="244" r="34"/><circle cx="882" cy="218" r="40"/></g></g><g><path d="M738 320h20v60h-20z" fill="#8bc34a"/><g fill="#2e7d32"><circle cx="726" cy="308" r="25"/><circle cx="772" cy="308" r="25"/><circle cx="748" cy="288" r="30"/></g></g><path class="h3" d="M0 400v-40q300-50 540 0 300-40 660 0v40z"/></svg></section>
+<section class="mn"><div class="wrap"><h2>Leave room for pie</h2><p>Breakfast plates, burgers, brisket and pies made here. Want a whole pie? Order it ahead.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[[7,14],null,[7,20],[7,20],[7,20],[7,20],[7,20]]'></table></div><div><h2>Find us</h2><p>434 Eastern Avenue<br>Augusta, ME 04330</p><a href="https://www.google.com/maps/search/?api=1&query=Countryside+Diner+434+Eastern+Ave+Augusta+ME">Get directions</a><a href="tel:+12074801993">Call 207-480-1993</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+let d=0;b.onclick=()=>{d=!d;he.classList.toggle('d',d);say.textContent=d?'Mashed potatoes, a river of gravy, broccoli. Butter for a sun.':'Rolling hills, a winding road, a few nice trees.';b.textContent=d?'Back to the scenery':'Look again, but hungry'};</script></body></html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Queen B's Bakery, Richmond ME</title><meta name="description" content="A home-based bakery in Richmond, Maine, making cookies, cakes and other desserts.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chicle&family=Nunito:wght@400;800&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+body{background:#ffcb1f;color:#231500;font-family:Nunito,sans-serif;font-size:1.22rem}h1,h2{font-family:Chicle,serif;font-weight:400;line-height:.95}h1{font-size:clamp(4rem,13vw,10.5rem)}h2{font-size:clamp(2.3rem,5vw,3.6rem)}
+.hero{padding-top:1.6rem}.hero p{font-size:1.32rem;max-width:38ch;margin-top:.4rem}.pt{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem;align-items:center}.pt button{width:50px;height:50px;border-radius:50%;border:4px solid #fff;padding:0}.pt button[aria-pressed=true]{border-color:#231500}#cl{width:auto!important;border-radius:99px!important;padding:0 1.2rem!important;background:#231500;color:#fff;font-weight:800;border-color:#231500!important}
+#hc{width:100%;max-width:980px;margin:1rem auto 0;touch-action:manipulation}.hx{cursor:pointer;transition:fill .25s}.hx:focus-visible{outline:none;stroke:#231500;stroke-width:7}
+.mn{background:#231500;color:#ffcb1f;padding:3.4rem 0;margin-top:1.6rem}.mn p{font-size:1.36rem;max-width:44ch;margin-top:.7rem;color:#fff}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1>Queen B's Bakery</h1><p id="say" aria-live="polite">Every hive needs a decorator. Pick a frosting and tap the cookies.</p><div class="pt" id="pt"></div></div><svg id="hc" viewBox="0 0 980 372"></svg></section>
+<section class="mn"><div class="wrap"><h2>From a home kitchen in Richmond</h2><p>Cookies, cakes, cupcakes and other desserts, made to order. Tell us the occasion and we'll take it from there.</p></div></section>
+<section class="wrap visit"><div><h2>Orders</h2><p>Queen B's is a home bakery, so everything is by order. Message with your date, flavor and how many you're feeding.</p></div><div><h2>Find us</h2><p>Richmond, Maine<br>Pickup details come with your order.</p><a href="https://www.facebook.com/queenbsbakery/">Message on Facebook</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const F=[['Pink','#ff6fae'],['Mint','#4fd1b0'],['Blue','#4a90ff'],['White','#ffffff'],['Chocolate','#6b3a1d']],NS='http://www.w3.org/2000/svg';let c=0,k=0,cells=[];
+F.forEach((f,i)=>{const e=document.createElement('button');e.style.background=f[1];e.setAttribute('aria-label',f[0]+' frosting');e.setAttribute('aria-pressed',i==0);e.onclick=()=>{c=i;[...pt.querySelectorAll('[aria-pressed]')].forEach((x,j)=>x.setAttribute('aria-pressed',j==i))};pt.append(e)});const cl=document.createElement('button');cl.id='cl';cl.textContent='Fresh batch';pt.append(cl);
+const hex=(x,y,r)=>[0,1,2,3,4,5].map(a=>{const t=Math.PI/3*a+Math.PI/6;return(x+r*Math.cos(t)).toFixed(1)+','+(y+r*Math.sin(t)).toFixed(1)}).join(' ');
+function mk(t,a){const e=document.createElementNS(NS,t);for(const q in a)e.setAttribute(q,a[q]);hc.append(e);return e}
+[[7,72],[6,186],[7,300]].forEach(([n,y],r)=>{for(let i=0;i<n;i++){const x=490+(i-(n-1)/2)*132;mk('polygon',{points:hex(x,y,68),fill:'#b8702a'});const h=mk('polygon',{points:hex(x,y,54),fill:'#e6ab5c',class:'hx',tabindex:0,role:'button','aria-label':'Cookie '+(cells.length+1)});cells.push(h);const go=()=>{if(!h.dataset.f)k++;h.dataset.f=1;h.style.fill=F[c][1];say.textContent=k==20?'All twenty frosted. You\'re hired, busy bee.':k+(k==1?' cookie':' cookies')+' frosted, '+(20-k)+' to go.'};h.onclick=go;h.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go()}}}});
+const be=mk('g',{transform:'translate(490 186)','pointer-events':'none'});be.innerHTML='<ellipse cx="-16" cy="-24" rx="13" ry="22" fill="#fff" transform="rotate(-24 -16 -24)"/><ellipse cx="12" cy="-24" rx="13" ry="22" fill="#fff" transform="rotate(24 12 -24)"/><ellipse rx="34" ry="22" fill="#ffcb1f" stroke="#231500" stroke-width="5"/><path d="M-10-20v40M6-21v42" stroke="#231500" stroke-width="9"/><circle cx="22" cy="-4" r="4" fill="#231500"/><path d="M12-20l2-18 8 9 7-12 5 13 9-6-5 19z" fill="#ff6fae" stroke="#231500" stroke-width="3"/>';be.style.transition='transform .5s';cells.forEach((h,i)=>h.addEventListener('click',()=>{const g=h.getBBox();be.style.transform=`translate(${g.x+g.width/2}px,${g.y+g.height/2}px)`}));
+cl.onclick=()=>{k=0;cells.forEach(h=>{delete h.dataset.f;h.style.fill=''});say.textContent='Twenty plain cookies. Get to work.'};</script></body></html>

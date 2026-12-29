@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Kennedy Street Cafe, Bradford PA</title><meta name="description" content="An old-fashioned diner serving breakfast and lunch at 11 Kennedy Street, Bradford.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+body{background:#343d4a;color:#fff;font-family:Overpass,sans-serif;font-size:1.22rem}h1,h2{font-weight:900;line-height:1.02;letter-spacing:-.02em}h2{font-size:clamp(1.9rem,4vw,3rem)}
+.hero{padding-top:2.4rem;overflow:hidden}.sg{display:block;border:6px solid #fff;outline:8px solid #00703c;background:#00703c;border-radius:16px;color:#fff;text-align:center;font-weight:900;margin:8px auto}
+h1.sg{font-size:clamp(2.1rem,8.6vw,7rem);padding:.24em .3em .14em}#x{font-size:clamp(1.5rem,5.6vw,4.4rem);padding:.3em .6em .2em;width:min(92%,900px);transform-origin:50% 0;transition:transform .28s}#x.t{transform:scaleX(0)}.po{width:22px;height:46px;background:#aeb7c4;margin:0 auto}.po.l{height:120px}
+.ln{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}.ln p{font-size:1.3rem;max-width:34ch}#b{background:#ffd400;color:#222;border:0;border-radius:8px;padding:.95rem 1.5rem;font-weight:900}
+.rd{height:12px;background:repeating-linear-gradient(90deg,#ffd400 0 70px,transparent 70px 120px);margin-bottom:2rem}.mn{background:#ffd400;color:#222;padding:3.4rem 0}.mn p{font-size:1.36rem;max-width:44ch;margin-top:.7rem}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;padding:4.5rem 0}.visit h2{margin-bottom:1rem}.visit a{font-weight:700;display:inline-block;margin:1rem 1.2rem 0 0}
+@media(max-width:800px){.visit{grid-template-columns:1fr;gap:2.25rem;padding:3.5rem 0}}
+</style></head><body>
+<p class="concept">Unofficial design concept. This is not the business's website, and details still need the owner's OK.</p>
+<main><section class="hero"><div class="wrap"><h1 class="sg">Kennedy Street Cafe</h1><div class="po"></div><div id="x" class="sg" aria-live="polite">Pancake Blvd</div><div class="po l"></div><div class="ln"><p id="say">Turn left when you smell blueberries.</p><button id="b">Next corner</button></div></div><div class="rd"></div></section>
+<section class="mn"><div class="wrap"><h2>An <span style="white-space:nowrap">old-fashioned</span> diner</h2><p>Breakfast and lunch, eat in or pick up. <b data-status></b>.</p></div></section>
+<section class="wrap visit"><div><h2>Hours</h2><table class="hours" data-hours='[null,null,[6.5,14],[6.5,14],[6.5,14],[6.5,14],[7,13]]'></table></div><div><h2>Find us</h2><p>11 Kennedy Street<br>Bradford, PA 16701</p><a href="https://www.google.com/maps/search/?api=1&query=Kennedy+Street+Cafe+11+Kennedy+St+Bradford+PA">Get directions</a><a href="tel:+18145960085">Call 814-596-0085</a></div></section></main>
+<script src="../shared/hours.js"></script><script>
+const C=[['Pancake Blvd','Turn left when you smell blueberries.'],['Biscuit & Gravy','Slow down. This one takes a while.'],['Ham Scramble Ln','Eggs have the right of way.'],['Lunch Ave','You stayed through breakfast. It happens.']];let i=0;b.onclick=()=>{i=(i+1)%C.length;x.classList.add('t');setTimeout(()=>{x.textContent=C[i][0];say.textContent=C[i][1];x.classList.remove('t')},280)};</script></body></html>
